@@ -217,6 +217,13 @@ const config: any = {
             ]
           },
           {
+            text: '键圈资源库',
+            collapsed: false,
+            items: [
+              { text: '资源总览（按品牌）', link: '/zh/9_kebcircle/' }
+            ]
+          },
+          {
             text: 'WCH三模',
             collapsed: false,
             items: [
