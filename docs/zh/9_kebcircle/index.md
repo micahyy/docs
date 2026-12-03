@@ -3,13 +3,13 @@
 > 按品牌分类整理的客制化键盘圈资源记录：主体信息、产品线、价格带、渠道与每周动态。
 > 数据来源为公开渠道（zFrontier / geekhack / NGA / B站 / 品牌官网 / 聚合站），每周一自动更新。
 >
-> **最近更新：2026-12-03（初版建档）** ｜ 共收录 4 个品牌
+> **最近更新：2026-12-03（初版建档；增补上市时间列，新增 OwLab / Neo / Matrix）** ｜ 共收录 7 个品牌
 
 ## 品牌索引
 
 - [Swagkeys（韩国）](#swagkeys（韩国）)
 - [老周（vastlab 瓦斯特传媒 / DiMi Studio）](#老周（vastlab-瓦斯特传媒--dimi-studio）)
-- [KBDfans（美国）](#kbdfans（美国）)
+- [KBDfans（中国·深圳）](#kbdfans（中国深圳）)
 - [奶瓶外设工作室](#奶瓶外设工作室)
 
 ---
@@ -28,12 +28,12 @@
 ### 产品列表（按圈内热度排序）
 
 <table>
-  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_eave.png" width="110"></td><td style="white-space:nowrap"><a href="https://swagkeys.com/products/sw-eave65" target="_blank"><strong>EAVE65</strong></a></td><td>65% 铝套件</td><td>$239 起</td><td>在售</td><td>当家爆款：官网主打，B站打字音视频传播最广，zFrontier 二手出物频率高</td></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_transition.png" width="110"></td><td style="white-space:nowrap"><a href="https://divinikey.com/products/swagkeys-transition-lite-tkl-keyboard" target="_blank"><strong>Transition</strong></a></td><td>75% 铝套件</td><td>$299-399</td><td>在售</td><td>次旗舰，海外社区讨论度高</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>Shelby</strong></td><td>80% 铝套件</td><td>$300+ 档</td><td>在售</td><td>B站官方号主打展示款</td></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_swg_keycaps.png" width="110"></td><td style="white-space:nowrap"><a href="https://serpentkeys.co.uk/collections/vendors?q=Swagkeys" target="_blank"><strong>SWG 键帽</strong></a></td><td>键帽系列</td><td>$15 起</td><td>在售</td><td>Forest Cadet 等配色在 zFrontier 有售，二手流通活跃</td></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_integral.png" width="110"></td><td style="white-space:nowrap"><a href="https://swagkeys.com/products/swagkeys-x-jjw-integral" target="_blank"><strong>Integral</strong></a></td><td>套件</td><td>$60-200 档</td><td>在售</td><td>入门价位段</td></tr>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_eave.png" width="110"></td><td style="white-space:nowrap"><a href="https://swagkeys.com/products/sw-eave65" target="_blank"><strong>EAVE65</strong></a></td><td>65% 铝套件</td><td>$239 起</td><td style="white-space:nowrap">2025</td><td>在售</td><td>当家爆款：官网主打，B站打字音视频传播最广，zFrontier 二手出物频率高</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_transition.png" width="110"></td><td style="white-space:nowrap"><a href="https://divinikey.com/products/swagkeys-transition-lite-tkl-keyboard" target="_blank"><strong>Transition</strong></a></td><td>75% 铝套件</td><td>$299-399</td><td style="white-space:nowrap">2024</td><td>在售</td><td>次旗舰，海外社区讨论度高</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>Shelby</strong></td><td>80% 铝套件</td><td>$300+ 档</td><td style="white-space:nowrap">2022</td><td>在售</td><td>B站官方号主打展示款</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_swg_keycaps.png" width="110"></td><td style="white-space:nowrap"><a href="https://serpentkeys.co.uk/collections/vendors?q=Swagkeys" target="_blank"><strong>SWG 键帽</strong></a></td><td>键帽系列</td><td>$15 起</td><td style="white-space:nowrap">持续上新</td><td>在售</td><td>Forest Cadet 等配色在 zFrontier 有售，二手流通活跃</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_integral.png" width="110"></td><td style="white-space:nowrap"><a href="https://swagkeys.com/products/swagkeys-x-jjw-integral" target="_blank"><strong>Integral</strong></a></td><td>套件</td><td>$60-200 档</td><td style="white-space:nowrap">2024-10 公布</td><td>在售</td><td>入门价位段</td></tr>
 </table>
 
 ### 动态记录
@@ -64,13 +64,13 @@
 ### 产品列表（按圈内热度排序）
 
 <table>
-  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/dimi75.png" width="110"></td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/DrlGNzaP8gRZ" target="_blank"><strong>dimi75</strong></a></td><td>75% 铝套件（双模）</td><td>千元内</td><td>淘宝现货</td><td>圈内"穷哥们75"口碑爆款，B站评测视频数量同价位最多，NGA 高频推荐入门</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/V6ljabjVN8ww" target="_blank"><strong>dimi Alice</strong></a></td><td>Alice 配列铝套件</td><td>约 ¥950-1120</td><td>淘宝现货</td><td>被称为 Alice 配列性价比天花板，晋江姐妹市场一手口碑最多</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.bilibili.com/video/BV1mq421w7Ms" target="_blank"><strong>ff65 / ff75</strong></a></td><td>65%/75% 新版系列</td><td>千元内</td><td>开团/现货</td><td>青蛙标新版，B站 UP（PNKeyboard 等）持续追踪</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>报废65（Zhou65）</strong></td><td>65% 铝套件</td><td>约 ¥500</td><td>二手流通</td><td>"五百块的老周"出圈梗，二手好出</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>dbp75 / hy68 / zuna80</strong></td><td>其他马甲款</td><td>¥400-800 档</td><td>间歇开团</td><td>马甲产品线，群内开团为主</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>老周分体</strong></td><td>分体键盘（2025 新品）</td><td>待定</td><td>新发布</td><td>B站首发评测出现</td></tr>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/dimi75.png" width="110"></td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/DrlGNzaP8gRZ" target="_blank"><strong>dimi75</strong></a></td><td>75% 铝套件（双模）</td><td>千元内</td><td style="white-space:nowrap">2022</td><td>淘宝现货</td><td>圈内"穷哥们75"口碑爆款，B站评测视频数量同价位最多，NGA 高频推荐入门</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/V6ljabjVN8ww" target="_blank"><strong>dimi Alice</strong></a></td><td>Alice 配列铝套件</td><td>约 ¥950-1120</td><td style="white-space:nowrap">—</td><td>淘宝现货</td><td>被称为 Alice 配列性价比天花板，晋江姐妹市场一手口碑最多</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.bilibili.com/video/BV1mq421w7Ms" target="_blank"><strong>ff65 / ff75</strong></a></td><td>65%/75% 新版系列</td><td>千元内</td><td style="white-space:nowrap">2024</td><td>开团/现货</td><td>青蛙标新版，B站 UP（PNKeyboard 等）持续追踪</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>报废65（Zhou65）</strong></td><td>65% 铝套件</td><td>约 ¥500</td><td style="white-space:nowrap">约2021</td><td>二手流通</td><td>"五百块的老周"出圈梗，二手好出</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>dbp75 / hy68 / zuna80</strong></td><td>其他马甲款</td><td>¥400-800 档</td><td style="white-space:nowrap">hy68 2023</td><td>间歇开团</td><td>马甲产品线，群内开团为主</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>老周分体</strong></td><td>分体键盘（2025 新品）</td><td>待定</td><td style="white-space:nowrap">2025</td><td>新发布</td><td>B站首发评测出现</td></tr>
 </table>
 
 ### 动态记录
@@ -80,11 +80,11 @@
 
 ---
 
-## KBDfans（美国）
+## KBDfans（中国·深圳）
 
 <table>
   <tr><td rowspan="5" style="padding:8px 16px 8px 8px;vertical-align:top"><img src="/images/kebcircle/kbdfans_chamber.png" width="280" alt="kbdfans_chamber"><br><em style="font-size:12px;color:#909090">KBDfans Chamber TKL</em></td>
-<td style="white-space:nowrap"><strong>主体</strong></td><td>KBDfans，美国老牌客制化键盘商店（国内认知度最高的海外 vendor 之一）</td></tr>
+<td style="white-space:nowrap"><strong>主体</strong></td><td>KBDfans，中国深圳的老牌客制化键盘商店（官网 FAQ 自述 "We are a store in China"；国内认知度最高的品牌商店之一）</td></tr>
   <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>自有品牌套件（Chamber TKL 等）+ KBD75 / KBD67 系列延续款、键帽、轴体、工具配件；兼营社区团购</td></tr>
   <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>套件约 $100-300，配件覆盖全价位</td></tr>
   <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>官网 kbdfans.com（现货为主）、Discord、Reddit r/MechanicalKeyables 社区、Instagram、YouTube</td></tr>
@@ -94,11 +94,11 @@
 ### 产品列表（按圈内热度排序）
 
 <table>
-  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_kbd67lite.png" width="110"></td><td style="white-space:nowrap"><a href="https://mechanicalkeyboards.com/products/kbdfans-kbd67-lite-r3-mechanical-keyboard-diy-kit" target="_blank"><strong>KBD67 Lite</strong></a></td><td>65% 入门套件</td><td>约 $100-150</td><td>在售</td><td>圈内经典入门爆款，Reddit/NGA 新人推荐高频出现</td></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_chamber.png" width="110"></td><td style="white-space:nowrap"><a href="https://kbdfans.com/products/chamber-tkl" target="_blank"><strong>Chamber TKL</strong></a></td><td>TKL 声学套件</td><td>约 $200-300</td><td>现货在售</td><td>本周官网主推，声学结构卖点</td></tr>
-  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_kbd75.png" width="110"></td><td style="white-space:nowrap"><a href="https://keebsforall.com/products/kbdfans-kbd75-mechanical-keyboard-kit" target="_blank"><strong>KBD75</strong></a></td><td>75% 套件系列</td><td>约 $150-250</td><td>在售</td><td>老牌延续款，迭代多年</td></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://kbdfans.com/products/tofu60-3-0" target="_blank"><strong>TOFU 系列</strong></a></td><td>60% 套件</td><td>约 $100-200</td><td>在售</td><td>GH60 生态经典壳体</td></tr>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_kbd67lite.png" width="110"></td><td style="white-space:nowrap"><a href="https://mechanicalkeyboards.com/products/kbdfans-kbd67-lite-r3-mechanical-keyboard-diy-kit" target="_blank"><strong>KBD67 Lite</strong></a></td><td>65% 入门套件</td><td>约 $100-150</td><td style="white-space:nowrap">约2020</td><td>在售</td><td>圈内经典入门爆款，Reddit/NGA 新人推荐高频出现</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_chamber.png" width="110"></td><td style="white-space:nowrap"><a href="https://kbdfans.com/products/chamber-tkl" target="_blank"><strong>Chamber TKL</strong></a></td><td>TKL 声学套件</td><td>约 $200-300</td><td style="white-space:nowrap">2026</td><td>现货在售</td><td>本周官网主推，声学结构卖点</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_kbd75.png" width="110"></td><td style="white-space:nowrap"><a href="https://keebsforall.com/products/kbdfans-kbd75-mechanical-keyboard-kit" target="_blank"><strong>KBD75</strong></a></td><td>75% 套件系列</td><td>约 $150-250</td><td style="white-space:nowrap">约2018</td><td>在售</td><td>老牌延续款，迭代多年</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://kbdfans.com/products/tofu60-3-0" target="_blank"><strong>TOFU 系列</strong></a></td><td>60% 套件</td><td>约 $100-200</td><td style="white-space:nowrap">2017</td><td>在售</td><td>GH60 生态经典壳体</td></tr>
 </table>
 
 ### 动态记录
@@ -119,6 +119,85 @@
 - 2026-12-03：[GMK CYL Mictlan Rebirth – KBDfans® Mechanical Keyboards Store](https://kbdfans.com/collections/gmk-pre-order/products/gmk-cyl-mictlan-rebirth)
 - 2026-12-03：建档，资源库初版上线。本周官网 Chamber TKL 等款现货在售。
 <!-- dynamics:kbdfans:end -->
+
+---
+
+## OwLab（OW 欧文）
+
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>OwLab（欧文），2020 年由国内设计师 TT + Nomi 以 Voice65 起家；现属 Qwertykeys 官方生态三品牌之一（官网 About 页列名），韩国 Swagkeys 亦将其列为代理品牌</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>中高端铝坨坨套件 + 磁轴新品（OW60）；设计路线偏 experimental / artistic（官方描述）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>套件 $100-400 档（海外经销价）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>qwertykeys.com（海外总经销）、Wooting 商店分销 OW60；国内淘宝 / 微商、zFrontier 历史团帖</td></tr>
+  <tr><td style="white-space:nowrap"><strong>口碑</strong></td><td>Voice65 打字音经典（AndyVNguyen 等海外 UP 视频传播广）；早期国内预热即受关注</td></tr>
+</table>
+
+### 产品列表（按圈内热度排序）
+
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/emaQmlPb31B5" target="_blank"><strong>Voice65</strong></a></td><td>65% 铝套件</td><td style="white-space:nowrap">2020</td><td>绝版 / 二手流通</td><td>2020-09 国内预热开团、2021-01 海外 GB；打字音视频长期流传</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>Bear65</strong></td><td>65% 人体工学套件</td><td style="white-space:nowrap">2020</td><td>绝版</td><td>geekhack GB 2020-07-15 开团</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>OW60</strong></td><td>60% 磁轴套件</td><td style="white-space:nowrap">—</td><td>在售</td><td>Wooting 官网商店分销上架</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:owlab:start -->
+- 2026-12-03：建档，资源库初版上线。
+<!-- dynamics:owlab:end -->
+
+---
+
+## Neo（Qwertykeys 生态）
+
+<table>
+  <tr><td rowspan="5" style="padding:8px 16px 8px 8px;vertical-align:top"><img src="/images/kebcircle/qwertykeys_neo65.png" width="280" alt="qwertykeys_neo65"><br><em style="font-size:12px;color:#909090">Neo65（Divinikey 经销页）</em></td>
+<td style="white-space:nowrap"><strong>主体</strong></td><td>Qwertykeys，旗下三品牌生态（Qwertykeys / OwLab / Percent Studio）；"Neo 系列"为其现货性价比产品线</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>Neo 系列现货 / 预售套件（Neo65 / Neo80 / Neo60 / Neo98 / Neo65 Core Plus）+ QK 系列（QK65 Mk3 / QK80 Mk2 / HEX80 磁轴）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>Neo 系列 $105-260，磁轴 / 高配款更高</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>官网 qwertykeys.com + 全球经销商店（Divinikey / Mechboards / UniKeys 等）；韩国 Swagkeys 代理</td></tr>
+  <tr><td style="white-space:nowrap"><strong>定位</strong></td><td>现货制性价比路线，官网常年常驻库存，新人到进阶通吃</td></tr>
+</table>
+
+### 产品列表（按圈内热度排序）
+
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/qwertykeys_neo65.png" width="110"></td><td style="white-space:nowrap"><a href="https://www.qwertykeys.com/collections/neo-product-collection" target="_blank"><strong>Neo65</strong></a></td><td>65% 铝套件</td><td style="white-space:nowrap">约2023</td><td>现货 / 预售</td><td>聚合站 keeb-finder 记录 2023 年发布；Core Plus $105 档常年现货，经销商店铺货面广</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.qwertykeys.com/products/neo80-cu-custom-mechanical-keyboard" target="_blank"><strong>Neo80 Cu</strong></a></td><td>80% 铝套件</td><td style="white-space:nowrap">约2024</td><td>FINAL STOCK</td><td>官网收官库存在售，$259.99</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://unikeyboards.com/products/qwertykeys-qk65-mk3-custom-mechanical-keyboard" target="_blank"><strong>QK65 Mk3</strong></a></td><td>65% 套件</td><td style="white-space:nowrap">2025-11 GB</td><td>预售中</td><td>经销商 UniKeys：GB 2025-11-28 至 12-19</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>Neo60 / Neo98</strong></td><td>60% / 98% 套件</td><td style="white-space:nowrap">—</td><td>在售</td><td>官网 Neo 系列常驻，Neo60 收官库存</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:neo:start -->
+- 2026-12-03：建档，资源库初版上线。
+<!-- dynamics:neo:end -->
+
+---
+
+## Matrix Lab（Matrix）
+
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>Matrix Lab，国内高端客制化品牌（约 2020 年起活跃至今）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>高端限量铝坨坨（Noah / 8XV2.0 等），以社群开团 + geekhack 国际 GB 发售</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>数千元档</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>国内社群开团、geekhack；zFrontier 有历史团帖与晒物</td></tr>
+  <tr><td style="white-space:nowrap"><strong>定位</strong></td><td>限量开团 + 高工艺溢价路线，代表作开团即售罄</td></tr>
+</table>
+
+### 产品列表（按圈内热度排序）
+
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://geekhack.org/index.php?topic=102300.250" target="_blank"><strong>Noah</strong></a></td><td>65% 高端套件</td><td style="white-space:nowrap">2020</td><td>绝版</td><td>geekhack IC 阅读 27.6 万次，GB 2020-07-27 开团</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>8XV2.0</strong></td><td>高端套件</td><td style="white-space:nowrap">约2020</td><td>绝版</td><td>B站 2020-09 开箱"开团近半年"，圈内讨论度持续</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:matrix:start -->
+- 2026-12-03：建档，资源库初版上线。
+<!-- dynamics:matrix:end -->
 
 ---
 
@@ -145,7 +224,7 @@
 ## 收录说明
 
 - 本页由脚本每周一上午自动更新：搜集本周键圈公开动态（新 IC / 开团 GB / 现货发售 / 工作室动态 / 资源库更新），按品牌归类追加到各品牌"动态记录"区；无明确归属的圈层动态归入[圈动态](#圈动态)。
-- 产品列表按圈内热度排序（开团参与规模 / 二手流通频率 / 社区讨论热度），排序依据逐条标注；淘宝全网精确销量数据需登录态获取，暂未接入；产品配图仅使用可核实归属的官方/经销商产品图，暂无确凿归属图的产品以"—"占位；产品链接均为已验证可达的官网/经销商页或社区帖，淘宝店待确认的品牌暂不挂购链接。
+- 产品列表按圈内热度排序（开团参与规模 / 二手流通频率 / 社区讨论热度），排序依据逐条标注；淘宝全网精确销量数据需登录态获取，暂未接入；产品配图仅使用可核实归属的官方/经销商产品图，暂无确凿归属图的产品以"—"占位；产品链接均为已验证可达的官网/经销商页或社区帖，淘宝店待确认的品牌暂不挂购链接；上市时间取自官方页 / 开团帖 / 权威聚合站，标"约"为依据公开资料的推断值，标"—"为暂未查到确凿时间。
 - 新品牌收录标准：键圈活跃的工作室 / 品牌 / 团长，有可验证的公开信息来源。
 - 更新前会自动执行一致性检查（GitHub main ↔ 线上站点），拉取最新内容后再写入，避免覆盖其他工具维护的页面。
 
