@@ -29,11 +29,11 @@
 
 <table>
   <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="white-space:nowrap"><strong>EAVE65</strong></td><td>65% 铝套件</td><td>$239 起</td><td>在售</td><td>当家爆款：官网主打，B站打字音视频传播最广，zFrontier 二手出物频率高</td></tr>
-  <tr><td style="white-space:nowrap"><strong>Transition</strong></td><td>75% 铝套件</td><td>$299-399</td><td>在售</td><td>次旗舰，海外社区讨论度高</td></tr>
-  <tr><td style="white-space:nowrap"><strong>Shelby</strong></td><td>80% 铝套件</td><td>$300+ 档</td><td>在售</td><td>B站官方号主打展示款</td></tr>
-  <tr><td style="white-space:nowrap"><strong>SWG 键帽</strong></td><td>键帽系列</td><td>$15 起</td><td>在售</td><td>Forest Cadet 等配色在 zFrontier 有售，二手流通活跃</td></tr>
-  <tr><td style="white-space:nowrap"><strong>Integral</strong></td><td>套件</td><td>$60-200 档</td><td>在售</td><td>入门价位段</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_eave.png" width="110"></td><td style="white-space:nowrap"><strong>EAVE65</strong></td><td>65% 铝套件</td><td>$239 起</td><td>在售</td><td>当家爆款：官网主打，B站打字音视频传播最广，zFrontier 二手出物频率高</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_transition.png" width="110"></td><td style="white-space:nowrap"><strong>Transition</strong></td><td>75% 铝套件</td><td>$299-399</td><td>在售</td><td>次旗舰，海外社区讨论度高</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>Shelby</strong></td><td>80% 铝套件</td><td>$300+ 档</td><td>在售</td><td>B站官方号主打展示款</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_swg_keycaps.png" width="110"></td><td style="white-space:nowrap"><strong>SWG 键帽</strong></td><td>键帽系列</td><td>$15 起</td><td>在售</td><td>Forest Cadet 等配色在 zFrontier 有售，二手流通活跃</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/swagkeys_integral.png" width="110"></td><td style="white-space:nowrap"><strong>Integral</strong></td><td>套件</td><td>$60-200 档</td><td>在售</td><td>入门价位段</td></tr>
 </table>
 
 ### 动态记录
@@ -65,12 +65,12 @@
 
 <table>
   <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="white-space:nowrap"><strong>dimi75</strong></td><td>75% 铝套件（双模）</td><td>千元内</td><td>淘宝现货</td><td>圈内"穷哥们75"口碑爆款，B站评测视频数量同价位最多，NGA 高频推荐入门</td></tr>
-  <tr><td style="white-space:nowrap"><strong>dimi Alice</strong></td><td>Alice 配列铝套件</td><td>约 ¥950-1120</td><td>淘宝现货</td><td>被称为 Alice 配列性价比天花板，晋江姐妹市场一手口碑最多</td></tr>
-  <tr><td style="white-space:nowrap"><strong>ff65 / ff75</strong></td><td>65%/75% 新版系列</td><td>千元内</td><td>开团/现货</td><td>青蛙标新版，B站 UP（PNKeyboard 等）持续追踪</td></tr>
-  <tr><td style="white-space:nowrap"><strong>报废65（Zhou65）</strong></td><td>65% 铝套件</td><td>约 ¥500</td><td>二手流通</td><td>"五百块的老周"出圈梗，二手好出</td></tr>
-  <tr><td style="white-space:nowrap"><strong>dbp75 / hy68 / zuna80</strong></td><td>其他马甲款</td><td>¥400-800 档</td><td>间歇开团</td><td>马甲产品线，群内开团为主</td></tr>
-  <tr><td style="white-space:nowrap"><strong>老周分体</strong></td><td>分体键盘（2025 新品）</td><td>待定</td><td>新发布</td><td>B站首发评测出现</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/dimi75.png" width="110"></td><td style="white-space:nowrap"><strong>dimi75</strong></td><td>75% 铝套件（双模）</td><td>千元内</td><td>淘宝现货</td><td>圈内"穷哥们75"口碑爆款，B站评测视频数量同价位最多，NGA 高频推荐入门</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>dimi Alice</strong></td><td>Alice 配列铝套件</td><td>约 ¥950-1120</td><td>淘宝现货</td><td>被称为 Alice 配列性价比天花板，晋江姐妹市场一手口碑最多</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>ff65 / ff75</strong></td><td>65%/75% 新版系列</td><td>千元内</td><td>开团/现货</td><td>青蛙标新版，B站 UP（PNKeyboard 等）持续追踪</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>报废65（Zhou65）</strong></td><td>65% 铝套件</td><td>约 ¥500</td><td>二手流通</td><td>"五百块的老周"出圈梗，二手好出</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>dbp75 / hy68 / zuna80</strong></td><td>其他马甲款</td><td>¥400-800 档</td><td>间歇开团</td><td>马甲产品线，群内开团为主</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>老周分体</strong></td><td>分体键盘（2025 新品）</td><td>待定</td><td>新发布</td><td>B站首发评测出现</td></tr>
 </table>
 
 ### 动态记录
@@ -95,10 +95,10 @@
 
 <table>
   <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="white-space:nowrap"><strong>KBD67 Lite</strong></td><td>65% 入门套件</td><td>约 $100-150</td><td>在售</td><td>圈内经典入门爆款，Reddit/NGA 新人推荐高频出现</td></tr>
-  <tr><td style="white-space:nowrap"><strong>Chamber TKL</strong></td><td>TKL 声学套件</td><td>约 $200-300</td><td>现货在售</td><td>本周官网主推，声学结构卖点</td></tr>
-  <tr><td style="white-space:nowrap"><strong>KBD75</strong></td><td>75% 套件系列</td><td>约 $150-250</td><td>在售</td><td>老牌延续款，迭代多年</td></tr>
-  <tr><td style="white-space:nowrap"><strong>TOFU 系列</strong></td><td>60% 套件</td><td>约 $100-200</td><td>在售</td><td>GH60 生态经典壳体</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_kbd67lite.png" width="110"></td><td style="white-space:nowrap"><strong>KBD67 Lite</strong></td><td>65% 入门套件</td><td>约 $100-150</td><td>在售</td><td>圈内经典入门爆款，Reddit/NGA 新人推荐高频出现</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_chamber.png" width="110"></td><td style="white-space:nowrap"><strong>Chamber TKL</strong></td><td>TKL 声学套件</td><td>约 $200-300</td><td>现货在售</td><td>本周官网主推，声学结构卖点</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/kbdfans_kbd75.png" width="110"></td><td style="white-space:nowrap"><strong>KBD75</strong></td><td>75% 套件系列</td><td>约 $150-250</td><td>在售</td><td>老牌延续款，迭代多年</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>TOFU 系列</strong></td><td>60% 套件</td><td>约 $100-200</td><td>在售</td><td>GH60 生态经典壳体</td></tr>
 </table>
 
 ### 动态记录
@@ -145,7 +145,7 @@
 ## 收录说明
 
 - 本页由脚本每周一上午自动更新：搜集本周键圈公开动态（新 IC / 开团 GB / 现货发售 / 工作室动态 / 资源库更新），按品牌归类追加到各品牌"动态记录"区；无明确归属的圈层动态归入[圈动态](#圈动态)。
-- 产品列表按圈内热度排序（开团参与规模 / 二手流通频率 / 社区讨论热度），排序依据逐条标注；淘宝全网精确销量数据需登录态获取，暂未接入。
+- 产品列表按圈内热度排序（开团参与规模 / 二手流通频率 / 社区讨论热度），排序依据逐条标注；淘宝全网精确销量数据需登录态获取，暂未接入；产品配图仅使用可核实归属的官方/经销商产品图，暂无确凿归属图的产品以"—"占位。
 - 新品牌收录标准：键圈活跃的工作室 / 品牌 / 团长，有可验证的公开信息来源。
 - 更新前会自动执行一致性检查（GitHub main ↔ 线上站点），拉取最新内容后再写入，避免覆盖其他工具维护的页面。
 
