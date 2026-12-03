@@ -3,13 +3,14 @@
 > 按品牌分类整理的客制化键盘圈资源记录：主体信息、产品线、价格带、渠道与每周动态。
 > 数据来源为公开渠道（zFrontier / geekhack / NGA / B站 / 品牌官网 / 聚合站），每周一自动更新。
 >
-> **最近更新：2026-12-03（初版建档；增补上市时间列，新增 OwLab / Neo / Matrix）** ｜ 共收录 7 个品牌
+> **最近更新：2026-12-03（初版建档；增补上市时间列，新增 OwLab / Neo / Matrix）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
 
 ## 品牌索引
 
 - [Swagkeys（韩国）](#swagkeys（韩国）)
 - [老周（vastlab 瓦斯特传媒 / DiMi Studio）](#老周（vastlab-瓦斯特传媒--dimi-studio）)
 - [KBDfans（中国·深圳）](#kbdfans（中国深圳）)
+- [Undefined Studio（"us"，疑似停运）](#undefined-studio（us疑似停运）)
 - [奶瓶外设工作室](#奶瓶外设工作室)
 
 ---
@@ -219,6 +220,22 @@
 - 2026-12-03：[客制化键盘组装-客制化键盘组装促销价格、客制化键盘组装品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/8174b61291b7aea490e8e790d60900e54d6af73141c4f544d7d30e9811a3d6e5.html)
 - 2026-12-03：建档，资源库初版上线。
 <!-- dynamics:matrix:end -->
+
+---
+
+## Undefined Studio（"us"，疑似停运）
+
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>Undefined Studio（圈内简称"us"），公开信息极少</td></tr>
+  <tr><td style="white-space:nowrap"><strong>线索</strong></td><td>微博账号 <a href="https://weibo.com/u/5818773494" target="_blank">UndefinedStudio</a>：2016-01 创建，粉丝约 1.1 万，最后更新停留在 2020-05-05</td></tr>
+  <tr><td style="white-space:nowrap"><strong>产品</strong></td><td>公开渠道（搜索引擎 / zFrontier / geekhack）未检索到其键盘套件记录，历史产品名待补充</td></tr>
+  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>⚠️ 疑似停运：微博停更超 6 年，无新品与团帖踪迹；如有产品名 / 团帖线索欢迎补充</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:undefined:start -->
+- 2026-12-03：建档，确认公开信息极少、疑似停运。
+<!-- dynamics:undefined:end -->
 
 ---
 
