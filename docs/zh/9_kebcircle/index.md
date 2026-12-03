@@ -16,17 +16,14 @@
 
 ## Swagkeys（韩国）
 
-<img src="/images/kebcircle/swagkeys_eave.png" width="380" alt="Swagkeys EAVE">
-
-*Swagkeys 自有品牌套件 EAVE*
-
-| 项 | 内容 |
-| --- | --- |
-| 主体 | Swagkeys，2020 年成立于韩国富川 |
-| 主营 | 自有品牌套件（EAVE65 / Transition / Shelby / Integral）+ SWG 键帽 + Knight 卫星轴；韩国区代理 Owlab / QK / MatrixLab / TickType / 怒喵 |
-| 价格带 | 套件 $60-399，键帽 $15 起 |
-| 渠道 | 官网 swagkeys.com + swagkey.kr、Instagram、YouTube、SmartStore；zFrontier 经销；B站官方账号（搬运 YouTube 打字音） |
-| 定位 | vendor 分销 + 自有品牌双线，与国内代理模式同构 |
+<table>
+  <tr><td rowspan="5" style="padding:8px 16px 8px 8px;vertical-align:top"><img src="/images/kebcircle/swagkeys_eave.png" width="280" alt="swagkeys_eave"><br><em style="font-size:12px;color:#909090">Swagkeys 自有品牌套件 EAVE</em></td>
+<td style="white-space:nowrap"><strong>主体</strong></td><td>Swagkeys，2020 年成立于韩国富川</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>自有品牌套件（EAVE65 / Transition / Shelby / Integral）+ SWG 键帽 + Knight 卫星轴；韩国区代理 Owlab / QK / MatrixLab / TickType / 怒喵</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>套件 $60-399，键帽 $15 起</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>官网 swagkeys.com + swagkey.kr、Instagram、YouTube、SmartStore；zFrontier 经销；B站官方账号（搬运 YouTube 打字音）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>定位</strong></td><td>vendor 分销 + 自有品牌双线，与国内代理模式同构</td></tr>
+</table>
 
 ### 动态记录
 <!-- dynamics:swagkeys:start -->
@@ -43,18 +40,15 @@
 
 ## 老周（vastlab 瓦斯特传媒 / DiMi Studio）
 
-<img src="/images/kebcircle/dimi75.png" width="420" alt="DIMI 75">
-
-*老周代表作品 DIMI 75*
-
-| 项 | 内容 |
-| --- | --- |
-| 主体 | vastlab 瓦斯特传媒（国内）/ DiMi Studio（海外），主理人"老周"，圈内"知名老团长"，东莞（键圈"洗脚帮"梗来源） |
-| 主营 | 性价比铝坨坨套件，马甲极多：报废65（Zhou65）/ Korno65 / Lumos（Alice 首代）/ dimi75 / dimi80 / dimi Alice / ff65 / ff75（青蛙标）/ dbp75 / hy68 / zuna80 / 老周分体（2025 新品） |
-| 价格带 | 约 ¥400-1200：报废65 约 500、dimi75 千元内、dimi Alice 约 950-1120 |
-| 渠道 | QQ 群开团（封闭难找）+ 淘宝直售部分现货（Alice / 大头 / 68）；海外 DiMi Studio 走 ELBoard 代理 + geekhack / eschit 开团 |
-| 口碑 | NGA：22 年推荐 → 24 年降温（结构无新意/手感偏硬）；主攻"姐妹市场"女性向，晋江社群有大量一手口碑；"经常失踪"发货售后口碑一般；二手保值易出 |
-| 风格 | 官方几乎零运营，B站全靠 UP 自来水评测刷屏；圆润设计 |
+<table>
+  <tr><td rowspan="6" style="padding:8px 16px 8px 8px;vertical-align:top"><img src="/images/kebcircle/dimi75.png" width="280" alt="dimi75"><br><em style="font-size:12px;color:#909090">老周代表作品 DIMI 75</em></td>
+<td style="white-space:nowrap"><strong>主体</strong></td><td>vastlab 瓦斯特传媒（国内）/ DiMi Studio（海外），主理人"老周"，圈内"知名老团长"，东莞（键圈"洗脚帮"梗来源）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>性价比铝坨坨套件，马甲极多：报废65（Zhou65）/ Korno65 / Lumos（Alice 首代）/ dimi75 / dimi80 / dimi Alice / ff65 / ff75（青蛙标）/ dbp75 / hy68 / zuna80 / 老周分体（2025 新品）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>约 ¥400-1200：报废65 约 500、dimi75 千元内、dimi Alice 约 950-1120</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>QQ 群开团（封闭难找）+ 淘宝直售部分现货（Alice / 大头 / 68）；海外 DiMi Studio 走 ELBoard 代理 + geekhack / eschit 开团</td></tr>
+  <tr><td style="white-space:nowrap"><strong>口碑</strong></td><td>NGA：22 年推荐 → 24 年降温（结构无新意/手感偏硬）；主攻"姐妹市场"女性向，晋江社群有大量一手口碑；"经常失踪"发货售后口碑一般；二手保值易出</td></tr>
+  <tr><td style="white-space:nowrap"><strong>风格</strong></td><td>官方几乎零运营，B站全靠 UP 自来水评测刷屏；圆润设计</td></tr>
+</table>
 
 ### 动态记录
 <!-- dynamics:laozhou:start -->
@@ -65,17 +59,14 @@
 
 ## KBDfans（美国）
 
-<img src="/images/kebcircle/kbdfans_chamber.png" width="420" alt="KBDfans Chamber TKL">
-
-*KBDfans Chamber TKL*
-
-| 项 | 内容 |
-| --- | --- |
-| 主体 | KBDfans，美国老牌客制化键盘商店（国内认知度最高的海外 vendor 之一） |
-| 主营 | 自有品牌套件（Chamber TKL 等）+ KBD75 / KBD67 系列延续款、键帽、轴体、工具配件；兼营社区团购 |
-| 价格带 | 套件约 $100-300，配件覆盖全价位 |
-| 渠道 | 官网 kbdfans.com（现货为主）、Discord、Reddit r/MechanicalKeyables 社区、Instagram、YouTube |
-| 定位 | 全品类一站式 vendor，现货库存深厚，新人入坑首选渠道之一 |
+<table>
+  <tr><td rowspan="5" style="padding:8px 16px 8px 8px;vertical-align:top"><img src="/images/kebcircle/kbdfans_chamber.png" width="280" alt="kbdfans_chamber"><br><em style="font-size:12px;color:#909090">KBDfans Chamber TKL</em></td>
+<td style="white-space:nowrap"><strong>主体</strong></td><td>KBDfans，美国老牌客制化键盘商店（国内认知度最高的海外 vendor 之一）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>自有品牌套件（Chamber TKL 等）+ KBD75 / KBD67 系列延续款、键帽、轴体、工具配件；兼营社区团购</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>套件约 $100-300，配件覆盖全价位</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>官网 kbdfans.com（现货为主）、Discord、Reddit r/MechanicalKeyables 社区、Instagram、YouTube</td></tr>
+  <tr><td style="white-space:nowrap"><strong>定位</strong></td><td>全品类一站式 vendor，现货库存深厚，新人入坑首选渠道之一</td></tr>
+</table>
 
 ### 动态记录
 <!-- dynamics:kbdfans:start -->
@@ -100,12 +91,12 @@
 
 ## 奶瓶外设工作室
 
-| 项 | 内容 |
-| --- | --- |
-| 主体 | 奶瓶外设工作室（国内） |
-| 主营 | 待核实（公开搜索引擎无收录，小红书无公开痕迹） |
-| 核实路径 | 淘宝 App 内搜店铺；或配 REDFOX_API_KEY 后用小红书工具核实 |
-| 状态 | ⚠️ 信息待核实，暂不配图（公开图源无法确认产品归属） |
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>奶瓶外设工作室（国内）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>待核实（公开搜索引擎无收录，小红书无公开痕迹）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>核实路径</strong></td><td>淘宝 App 内搜店铺；或配 REDFOX_API_KEY 后用小红书工具核实</td></tr>
+  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>⚠️ 信息待核实，暂不配图（公开图源无法确认产品归属）</td></tr>
+</table>
 
 ### 动态记录
 <!-- dynamics:naiping:start -->
