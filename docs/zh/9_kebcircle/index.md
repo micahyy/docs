@@ -3,7 +3,7 @@
 > 按品牌分类整理的客制化键盘圈资源记录：主体信息、产品线、价格带、渠道与每周动态。
 > 数据来源为公开渠道（zFrontier / geekhack / NGA / B站 / 品牌官网 / 聚合站），每周一自动更新。
 >
-> **最近更新：2026-12-03（初版建档；增补上市时间列，新增 OwLab / Neo / Matrix）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
+> **最近更新：2026-12-03（初版建档；上市时间列；新增 OwLab / Neo / Matrix / Undefined Studio；奶瓶外设经小红书核实）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
 
 ## 品牌索引
 
@@ -242,18 +242,26 @@
 ## 奶瓶外设工作室
 
 <table>
-  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>奶瓶外设工作室（国内）</td></tr>
-  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>待核实（公开搜索引擎无收录，小红书无公开痕迹）</td></tr>
-  <tr><td style="white-space:nowrap"><strong>核实路径</strong></td><td>淘宝 App 内搜店铺；或配 REDFOX_API_KEY 后用小红书工具核实</td></tr>
-  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>⚠️ 信息待核实，暂不配图（公开图源无法确认产品归属）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>奶瓶外设工作室，国内独立客制化卖家，自研套件 + 入门价位档</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>自研套件：Pact80（静电容）/ TKL80（基本全兼容）/ 奶兔60（兼容 GH60 类外壳，三个配列）/ 三模 68 套件</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>入门档：三模 68 限时约 ¥148，奶兔60 福利价约 ¥110</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>小红书为运营主阵地：账号"奶瓶外设"（小红书号 6922622632，粉丝 6356 / 笔记 492，2026-12-03 查）；淘宝店待确认</td></tr>
+  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>✅ 已核实（2026-12-03 经小红书）：活跃中，2026-10 连续更新 3 篇；与菜籽猫定位最接近的对标样本</td></tr>
 </table>
 
 ### 产品列表（按圈内热度排序）
 
-待核实（公开渠道无产品信息，核实后补录）
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>TKL80</strong></td><td>TKL 套件（基本全兼容）</td><td style="white-space:nowrap">2026-10</td><td>在售</td><td>账号 2026-10-28 发布展示</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>Pact80</strong></td><td>静电容套件</td><td style="white-space:nowrap">2026-10</td><td>在售</td><td>账号 2026-10-30 发布"就叫Pact80吧"</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>三模 68 套件</strong></td><td>68 配列三模套件</td><td style="white-space:nowrap">约2026</td><td>在售</td><td>账号 2026-10-26 展示，限时 ¥148</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><strong>奶兔60</strong></td><td>60% 套件（GH60 外壳兼容 / 三配列）</td><td style="white-space:nowrap">2026-06</td><td>在售</td><td>账号 2026-06-10 发布，16 赞（该号互动最高）</td></tr>
+</table>
 
 ### 动态记录
 <!-- dynamics:naiping:start -->
+- 2026-12-03：小红书核实完成：账号"奶瓶外设"（小红书号 6922622632，粉丝 6356 / 笔记 492），产品线 Pact80 / TKL80 / 奶兔60 / 三模68，入门价位段，10 月连续更新。
 - 2026-12-03：建档，信息待核实。
 <!-- dynamics:naiping:end -->
 
