@@ -68,24 +68,28 @@ jobs:
           username: ${{ secrets.USERNAME }}
           port:     22
           password: ${{ secrets.PASSWORD }}
-          script_stop: false
           script: |
             set -u
-            F=/etc/nginx/sites-enabled/docs.micah.vip.conf
-            echo "id: $(id)"
-            ls -l "$F" || { echo "CONF_MISSING"; exit 0; }
-            if grep -q 'no-store' "$F"; then echo "ALREADY_FIXED"; exit 0; fi
-            cp "$F" "$F.bak-cache-$(date +%Y%m%d%H%M%S)" && echo "BACKUP_OK"
-            echo "--- cache directives before ---"
-            grep -n 'expires\|no-cache\|Cache-Control' "$F" | head -40 || true
-            sed -E -i 's/expires[[:space:]]+-1[[:space:]]*;/add_header Cache-Control "no-store" always;/g; s/(add_header[[:space:]]+Cache-Control[[:space:]]+")([^"]*no-cache[^"]*)(";)/\1no-store\3/g' "$F"
-            echo "--- after ---"
-            grep -n 'no-store\|expires\|no-cache' "$F" | head -20 || true
+            REAL=/etc/nginx/sites-available/docs.micah.vip.conf
+            # Cleanup: a previous attempt left a .bak file inside sites-enabled
+            # (every file there gets included by nginx -> duplicate limit_req_zone)
+            rm -f /etc/nginx/sites-enabled/*.bak-cache-* && echo "STALE_BAK_CLEANED"
+            ls -l /etc/nginx/sites-enabled/
+            if ! grep -q 'no-store' "$REAL"; then
+              cp -L "$REAL" /root/docs.micah.vip.conf.bak-cache-$(date +%Y%m%d%H%M%S) && echo "BACKUP_OK"
+              echo "--- cache directives before ---"
+              grep -n 'expires\|no-cache\|Cache-Control' "$REAL" | head -40 || true
+              sed -E -i 's/expires[[:space:]]+-1[[:space:]]*;/add_header Cache-Control "no-store" always;/g; s/(add_header[[:space:]]+Cache-Control[[:space:]]+")([^"]*no-cache[^"]*)(";)/\1no-store\3/g' "$REAL"
+              echo "--- after ---"
+              grep -n 'no-store\|expires\|no-cache' "$REAL" | head -20 || true
+            else
+              echo "ALREADY_FIXED"
+            fi
             if nginx -t 2>&1; then
               systemctl reload nginx && echo "NGINX_RELOADED"
             else
               echo "NGINX_TEST_FAILED -> rollback"
-              cp "$(ls -1t "$F".bak-cache-* | head -1)" "$F"
+              cp "$(ls -1t /root/docs.micah.vip.conf.bak-cache-* | head -1)" "$REAL"
               nginx -t && systemctl reload nginx && echo "ROLLED_BACK"
             fi
 
