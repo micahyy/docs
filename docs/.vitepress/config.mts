@@ -158,16 +158,16 @@ const config: any = {
         siteTitle: '菜籽猫',
 
         nav: [
-          { text: '首页',     link: '/zh/' },
-          { text: 'PCB',      link: '/zh/1_PCB/g80_3000' },
-          { text: '有线',     link: '/zh/2_wired/DS17' },
-          { text: '多模',     link: '/zh/4_Tri-mode/4.2_dc22' },
-          { text: 'DZ系列',   link: '/zh/3_DZ/DZ17' },
-          { text: 'EC系列',   link: '/zh/7_EC/EC87' },
-          { text: 'EC65 静电容', link: '/zh/7_EC/EC65' },
-          { text: 'Swagkeys', link: '/zh/5_Swagkeys/Eave' },
-          { text: '使用指南', link: '/zh/6_guide/6.1_VIA' },
-          { text: '下载中心', link: '/zh/8_download/' }
+          { text: '首页',        link: '/zh/' },
+          { text: '单独PCB',     link: '/zh/1_PCB/g80_3000.html' },
+          { text: '成品键盘（有线）', link: '/zh/2_wired/DS17.html' },
+          { text: 'EC系列（静电容）', link: '/zh/7_EC/EC87.html' },
+          { text: 'DZ系列无线蓝牙',  link: '/zh/3_DZ/DZ17.html' },
+          { text: 'WCH三模',     link: '/zh/4_Tri-mode/4.2_dc22.html' },
+          { text: 'Swagkeys',    link: '/zh/5_Swagkeys/Eave.html' },
+          { text: '使用指南',     link: '/zh/6_guide/6.1_VIA.html' },
+          { text: '下载中心',     link: '/zh/8_download/' },
+          { text: '键圈资源库',    link: '/zh/9_kebcircle/' }
         ],
 
         editLink: {
@@ -287,15 +287,14 @@ const config: any = {
         siteTitle: 'CZMao',
 
         nav: [
-          { text: 'Home',      link: '/en/' },
-          { text: 'PCB',       link: '/en/1_PCB/g80_3000' },
-          { text: 'Wired',     link: '/en/2_wired/DS17' },
-          { text: 'Tri-mode',  link: '/en/4_Tri-mode/4.2_dc22' },
-          { text: 'DZ',        link: '/en/3_DZ/DZ17' },
-          { text: 'EC',        link: '/en/7_EC/EC87' },
-          { text: 'EC65',      link: '/en/7_EC/EC65' },
-          { text: 'Swagkeys',  link: '/en/5_Swagkeys/Eave' },
-          { text: 'Guides',    link: '/en/6_guide/6.1_VIA' },
+          { text: 'Home',     link: '/en/' },
+          { text: 'PCB',      link: '/en/1_PCB/g80_3000.html' },
+          { text: 'Wired',    link: '/en/2_wired/DS17.html' },
+          { text: 'EC',       link: '/en/7_EC/EC87.html' },
+          { text: 'DZ',       link: '/en/3_DZ/DZ17.html' },
+          { text: 'Tri-mode', link: '/en/4_Tri-mode/4.2_dc22.html' },
+          { text: 'Swagkeys', link: '/en/5_Swagkeys/Eave.html' },
+          { text: 'Guides',   link: '/en/6_guide/6.1_VIA.html' },
           { text: 'Downloads', link: '/en/8_download/' }
         ],
 

@@ -70,10 +70,14 @@ jobs:
           password: ${{ secrets.PASSWORD }}
           script: |
             set -u
-            echo "== site root ls =="
-            ls -la /www/wwwroot/docs.micah.vip/ | head -40
-            echo "== zh dir ls =="
-            ls -la /www/wwwroot/docs.micah.vip/zh/ | head -50
+            CONF=$(readlink -f /etc/nginx/sites-enabled/docs.micah.vip.conf)
+            if ! grep -q 'no-store' "$CONF"; then
+              cp "$CONF" /root/docs.micah.vip.conf.bak-nostore-$(date +%Y%m%d%H%M%S) && echo "BACKUP_OK"
+              sed -E -i 's/expires[[:space:]]+-1[[:space:]]*;/add_header Cache-Control "no-store" always;/g' "$CONF"
+              nginx -t && systemctl reload nginx && echo NGINX_RELOADED || echo "NGINX_FIX_FAILED"
+            else
+              echo "NOSTORE_ALREADY_OK"
+            fi
 
       - name: Deploy manifest generator script
         uses: appleboy/ssh-action@v1
