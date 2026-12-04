@@ -3,7 +3,7 @@
 > 按品牌分类整理的客制化键盘圈资源记录：主体信息、产品线、价格带、渠道与每周动态。
 > 数据来源为公开渠道（zFrontier / geekhack / NGA / B站 / 品牌官网 / 聚合站），每周一自动更新。
 >
-> **最近更新：2026-12-03（初版建档；上市时间列；新增 OwLab / Neo / Matrix / Undefined Studio；奶瓶外设经小红书核实）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
+> **最近更新：2026-12-04（新增小红书键圈爆款榜，见文末）｜ 2026-12-03（初版建档；上市时间列；新增 OwLab / Neo / Matrix / Undefined Studio；奶瓶外设经小红书核实）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
 
 ## 品牌索引
 
@@ -449,3 +449,51 @@
 - 2026-12-03：资源库初版上线。本周圈层动态详见周报存档。
 <!-- dynamics:circle:end -->
 <!-- circle-feed:end -->
+
+<!-- xhs-hot:start -->
+## 小红书键圈爆款榜（2026-12-04）
+
+> 数据源：小红书爆款笔记洞察（互动 1000+ 笔记，近 30 天；互动数截至入库时间，非实时）。
+> 检索词：键盘 / 机械键盘 / 客制化键盘 / 数字键盘 / 单手键盘 / GH60 / 桌搭 / 外设，去重后共 44 条。
+> 核心观察：互动 1000+ 门槛下键圈垂类爆款稀缺——榜单头部是电竞热点抽奖、知识科普、办公场景等跨界内容；纯客制化组盘笔记集中在 1100-3300 互动区间，但产出稳定（白车姬 3 条入榜），系列化模板有效。
+
+### 互动 Top 15（发布于 2026-11-05 至 2026-12-03）
+
+| # | 笔记 | 作者 | 互动 | 赞/藏/评 | 发布 | 类型 |
+|---|------|------|------|----------|------|------|
+| 1 | [恭喜BLG夺冠！！！🏆免费送键盘！](https://www.xiaohongshu.com/explore/6af91e5b000000002b01b388) | [ATK](https://www.xiaohongshu.com/user/profile/657eb72f000000001902cb00) | 7w+ | 2w+/1w+/3w+ | 11-15 | 电竞热点+品牌抽奖 |
+| 2 | [iPhone的键盘那么小，为什么你总能按对?](https://www.xiaohongshu.com/explore/6afed007000000002b033e08) | [亿点知识君](https://www.xiaohongshu.com/user/profile/6655a57900000000070042ac) | 6w+ | 4w+/4404/1w+ | 11-19 | 知识科普 |
+| 3 | [打完你键盘所有字母是什么？这都什么鬼啊！](https://www.xiaohongshu.com/explore/6b03fd0d0000000024032206) | [醒醒点灯呐](https://www.xiaohongshu.com/user/profile/604f4a4d0000000001007dca) | 6w+ | 5000+/2308/5w+ | 11-23 | 互动玩法 |
+| 4 | [超自然端游键位](https://www.xiaohongshu.com/explore/6afa64ff000000002b007d91) | [布丁兔](https://www.xiaohongshu.com/user/profile/68bec7f30000000019023138) | 5w+ | 3w+/1w+/242 | 11-16 | 游戏键位 |
+| 5 | [从0开始学电脑，从认识键盘开始！](https://www.xiaohongshu.com/explore/6af729de000000001802710e) | [Excel办公技巧](https://www.xiaohongshu.com/user/profile/6a8bfa930000000013031401) | 4w+ | 2w+/2w+/51 | 11-13 | 办公科普 |
+| 6 | [解压小键盘折纸](https://www.xiaohongshu.com/explore/6b001484000000002c00dd82) | [是云云吖](https://www.xiaohongshu.com/user/profile/6ab8bd4f0000000013031801) | 3w+ | 1w+/2w+/66 | 11-20 | 解压手工 |
+| 7 | [以防你没有见过小猫咬你的笔记本键盘](https://www.xiaohongshu.com/explore/6b0539b6000000002b03376a) | [漂亮铜锣烧](https://www.xiaohongshu.com/user/profile/690de13d000000003702a838) | 3w+ | 2w+/1362/927 | 11-24 | 萌宠 |
+| 8 | [小新键帽盲盒？！！打工人的键盘被可爱暴击⌨️](https://www.xiaohongshu.com/explore/6af911e2000000002b0059ce) | [办公室桃子吖](https://www.xiaohongshu.com/user/profile/59b100135e87e77e05cdb5f8) | 3w+ | 3w+/1470/55 | 11-15 | 键帽周边 |
+| 9 | [🎁BLG夺冠！磁轴键盘+电竞椅直接掉落](https://www.xiaohongshu.com/explore/6af80a75000000001802b95d) | [Morphling变体精灵](https://www.xiaohongshu.com/user/profile/639056ad000000001f016350) | 2w+ | 5000+/5000+/1w+ | 11-14 | 电竞热点+品牌抽奖 |
+| 10 | [我大受震憾](https://www.xiaohongshu.com/explore/6b03e477000000002b029064) | [心碎炒年糕](https://www.xiaohongshu.com/user/profile/66c7301a000000001d022478) | 2w+ | 2w+/1486/113 | 11-23 | 搞笑晒物 |
+| 11 | [你们把键盘涂满是什么字？](https://www.xiaohongshu.com/explore/6b002721000000002c00e477) | [蛋仔迪迪](https://www.xiaohongshu.com/user/profile/63ecf14400000000260106d5) | 1w+ | 770/496/1w+ | 11-21 | 互动玩法 |
+| 12 | [苹果真能藏！iPhone键盘藏了这么多隐藏功能](https://www.xiaohongshu.com/explore/6b0ac971000000002500bada) | [一网一匠](https://www.xiaohongshu.com/user/profile/5ccd8db50000000010012666) | 5000+ | 3731/3602/394 | 11-28 | 知识科普 |
+| 13 | [Steam｜定制机械键盘的休闲模拟游戏](https://www.xiaohongshu.com/explore/6afd106d000000002b0180ab) | [游研社](https://www.xiaohongshu.com/user/profile/5baa45599b4571000154cc9d) | 5000+ | 4462/2060/434 | 11-18 | 游戏内容 |
+| 14 | [桌面搭子怎么配！老公手把手教你～](https://www.xiaohongshu.com/explore/6b092a59000000002b039657) | [麻姐姐闲得晃](https://www.xiaohongshu.com/user/profile/6004ebd000000000010000e2) | 5000+ | 3591/4542/68 | 11-27 | 桌搭场景 |
+| 15 | [¥23的手机壳，¥11的板子，拼出墨水屏](https://www.xiaohongshu.com/explore/6b0918db000000002b018634) | [宅趣酷玩](https://www.xiaohongshu.com/user/profile/5cdcf954000000001701076b) | 5000+ | 2794/3785/64 | 11-27 | 低成本DIY |
+
+### 品牌官号动作观察（近 30 天）
+
+| 品牌 | 笔记 | 互动 | 模板 |
+|------|------|------|------|
+| ATK | [恭喜BLG夺冠！！！🏆免费送键盘！](https://www.xiaohongshu.com/explore/6af91e5b000000002b01b388) | 7w+ | 电竞赛事热点蹭节点 + 抽奖 |
+| MCHOSE 迈从 | [新色预告｜K99 V3 客制化键盘](https://www.xiaohongshu.com/explore/6b0c4d0d000000002501ddba) / [迈从丨XLG 正式连接！](https://www.xiaohongshu.com/explore/6b0f9d18000000003201eee1) / [今日开售 / 迈从 G87 V3 机械键盘](https://www.xiaohongshu.com/explore/6b057ecf000000002b03adfa) | 3039 / 1809 / 1546 | 新色预告 → 联名官宣 → 开售的全周期官号节奏（近 30 天 3 条入榜，量产键圈最活跃官号） |
+| EWEADN 前行者 | [🎁2w粉达成！0 元抽前行者外设全家桶](https://www.xiaohongshu.com/explore/6af4422c00000000180398a7) | 2931 | 粉丝里程碑抽奖 |
+| ROG 玩家国度 | [标准版CDK派送中🎁联名外设高燃登场！](https://www.xiaohongshu.com/explore/6afc0039000000002c00ce79) | 2052 | 游戏联名 CDK 派送 |
+| 漫步者花再 | [12.17开🎁/ 感恩节千元桌搭大礼包0元送](https://www.xiaohongshu.com/explore/6b0795d4000000001b01ed1e) | 1987 | 节日节点 + 多品联合抽奖 |
+| MelGeek | [MADE90机械键盘丨能玩会造 创想更高效🎁](https://www.xiaohongshu.com/explore/6b080c74000000002b03342d) / [MADE90三模机械键盘｜现已正式开售（🎁⌨️）](https://www.xiaohongshu.com/explore/6b0e3e1c000000002f02c6c1) | 1692 / 1631 | 预热 → 开售两段式 |
+
+### 键圈垂类作者样本（纯客制化内容集中在 1100-3300 互动）
+
+- [大古贼靠谱](https://www.xiaohongshu.com/user/profile/57ef56f7bd0da50a2b282c1b)：[什么叫做你的键盘下面有个屏幕？？？](https://www.xiaohongshu.com/explore/6afeb6ac0000000016018b2a) 3277 互动（11-19）——带屏键盘猎奇点
+- [白车姬](https://www.xiaohongshu.com/user/profile/5edb75bd0000000001004ee1)：3 条组盘入榜——[今天组一把wooting 60v2➕冰川透键帽](https://www.xiaohongshu.com/explore/6b01545f000000002903c7bc) 2188、[今天组一把Matrix十周年闪黑➕JTK红白机](https://www.xiaohongshu.com/explore/6af1745e0000000034014731) 1309、[今天组一把wooting 80he➕朝天酱核动力键帽](https://www.xiaohongshu.com/explore/6afaa95e000000002b02ba4b) 1133；"今天组一把"系列化模板
+- [郑百万](https://www.xiaohongshu.com/user/profile/66f61223000000001d030d56)：[🎀雾桃渐变 / 迈从G87V3⌨️桌搭本命键盘+1](https://www.xiaohongshu.com/explore/6affebcf000000002b0248d2) 1755 互动——第三方内容号为品牌新品造势样本
+- [iFeng](https://www.xiaohongshu.com/user/profile/5fae478d0000000001007ee6)：[今年第二喜欢的全铝磁轴键盘‼️](https://www.xiaohongshu.com/explore/6b0912e8000000002a00c141) 1432 互动（11-27）
+
+> 数据明细与完整 44 条见运营空间 `淘宝运营/shop_promotion/xhs_data/`（原始 JSON + 去重数据集）。
+<!-- xhs-hot:end -->
