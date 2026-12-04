@@ -3,10 +3,64 @@
 > 按品牌分类整理的客制化键盘圈资源记录：主体信息、产品线、价格带、渠道与每周动态。
 > 数据来源为公开渠道（zFrontier / geekhack / NGA / B站 / 品牌官网 / 聚合站），每周一自动更新。
 >
-> **最近更新：2026-12-04（新增小红书键圈爆款榜，见文末）｜ 2026-12-03（初版建档；上市时间列；新增 OwLab / Neo / Matrix / Undefined Studio；奶瓶外设经小红书核实）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
+> **最近更新：2026-12-04（新增团况盘点 IC/GB 区 + 截团归档；新增小红书键圈爆款榜见文末）｜ 2026-12-03（初版建档；上市时间列；新增 OwLab / Neo / Matrix / Undefined Studio；奶瓶外设经小红书核实）** ｜ 共收录 8 个品牌（含 1 个疑似停运）
+
+## 团况盘点（IC / GB）
+
+> 顶部跟踪当前活跃的 **IC（意向征集）** 与 **GB（开团）** 项目；已截团 / 达标 / 取消的项目移入文末[截团归档](#截团归档)，确认品牌归属的进一步沉淀到下部品牌区产品档案。
+> 状态依据帖子标题与最新公告字面判定（延长团购 / 准现货 / MoQ reached / 截团提醒等），具体以帖内为准；每周一随脚本核查更新。
+
+### IC · 意向征集中
+
+| 项目 | 平台 | 品牌/设计师 | 阶段 | 首次收录 |
+|---|---|---|---|---|
+| [「MOD」模块化键盘](https://www.zfrontier.com/app/flow/X9xJmbAAYXyk) | zFrontier | — | IC-1 征集（配列自定义） | 2026-12-01 |
+| [启65](https://www.zfrontier.com/app/flow/M7jjlxRR3oyY) | zFrontier | — | IC + 闲聊更新 | 2026-12-01 |
+| [Ko-Onibi 鬼火60](https://www.zfrontier.com/app/flow/brElOqP8VYdk) | zFrontier | — | IC 征集 | 2026-12-03 |
+| [Sumo_WKL 40%](https://geekhack.org/index.php?topic=127336.msg3221077) | geekhack | — | 渲染图公布（USB Hub / SD 读卡） | 2026-11-27 |
+| [Bella 高端直列分体](https://www.zfrontier.com/app/flow/YVOOxAZz3dGp) | zFrontier | — | IC 征集 | 2026-12-02 |
+| [Ripple/涟漪 60%](https://www.zfrontier.com/app/flow/qEr7ldZKpx3x) | zFrontier | — | IC 征集（可替换门牙） | 2026-11-29 |
+| [Kurisu TKL](https://www.zfrontier.com/app/flow/q5NKqbYxog3x) | zFrontier | — | IC 征集 | 2026-12-02 |
+| [OINN 65](https://www.zfrontier.com/app/flow/aaXn9x79a9oo) | zFrontier | KBS 关联 | IC + 二色模具预告（配套键帽团已开） | 2026-12-02 |
+| [GMK CYL nuSignal](https://geekhack.org/index.php?topic=127283.msg3221076) | geekhack | — | 键帽 IC | 2026-11-26 |
+
+### GB · 开团进行中
+
+| 项目 | 类型 | 平台 | 品牌/设计师 | 状态 | 首次收录 |
+|---|---|---|---|---|---|
+| [VisionDN87](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj) | 套件（机械/磁轴） | zFrontier | — | 团购进行中 | 2026-12-02 |
+| [Seal80 Dolch Edition](https://m.zfrontier.com/app/flow/0wgxAndm5Bz8) | 80% 套件 | zFrontier | SENSY 工作室 | 延长团购（11-29 公告） | 2026-11-26 |
+| [Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr) | TKL 套件 | zFrontier | — | GB 开启（11-30 预告选色） | 2026-11-30 |
+| [Syrin TKL](https://m.zfrontier.com/app/flow/xW6BVXqmA9lp) | TKL 套件 | zFrontier | — | 准现货发售 | 2026-11-30 |
+| [Ore 60%](https://www.zfrontier.com/app/flow/LZYoA71gdNEw) | 60% 套件 | zFrontier | — | 团购进行中 | 2026-11-26 |
+| [CYBERBOARD R6](https://www.zfrontier.com/app/flow/Xy8oYAyJJKwJ) | 套件（AI 交互） | zFrontier | 怒喵 Angry Miao | 团购进行中 | 2026-12-02 |
+| [MOK AIR](https://www.zfrontier.com/app/flow/N36XNLZQqYag) | 75% 矮轴套件 | zFrontier | — | 团购进行中 | 2026-12-03 |
+| [Linedge 65%](https://www.zfrontier.com/app/flow/Yy8VABwAoZ01) | 65% 套件 | zFrontier | — | 团购开启 | 2026-12-03 |
+| [Buckling 80](https://www.zfrontier.com/app/flow/JaYKjPrY5LK1) | 大配列套件 | zFrontier | — | 团购进行中 | 2026-11-29 |
+| [PAPER 65](https://www.zfrontier.com/app/flow/lJ7EBYXMKMVo) | 65% 套件 | zFrontier | — | 团购开启 | 2026-11-29 |
+| [Jahre 65%](https://www.zfrontier.com/app/flow/Ow1m7MavxRZw) | 65% 套件 | zFrontier | — | 团购进行中 | 2026-11-26 |
+| [Wind-bonre60](https://www.zfrontier.com/app/flow/KobaOnKbaGqP) | 60% 套件 | zFrontier | — | 团购进行中 | 2026-12-03 |
+| [折纸100](https://www.zfrontier.com/app/flow/ywBAonGbpdWd) | 大配列套件 | zFrontier | PERMECH | 现货团 | 2026-11-28 |
+| [Dock77](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN) | 套件 | zFrontier | — | 团购延期（12-02 公告） | 2026-12-02 |
+| [Grand TKL](https://www.zfrontier.com/app/mch/lVbV4kWA6wWa) | TKL 套件 | zFrontier | — | 定金团 | 2026-12-01 |
+| [Akuma60](https://www.zfrontier.com/app/flow/BQq6Wl9JlwOV) | 60% 套件 | zFrontier | — | 预购团 | 2026-11-27 |
+| [Dia by NoNumbers](https://m.zfrontier.com/app/flow/LLY15OVKZQVw) | 60% 套件 | zFrontier | NoNumbers | 团购进行中 | 2026-11-28 |
+| [细黑线盲订团](https://m.zfrontier.com/app/flow/XMBdyA8Xb67A) | 键帽团 | zFrontier | — | 进度汇报（含抽奖） | 2026-11-27 |
+| [1TAP R60](https://m.zfrontier.com/app/flow/ZNvbjBLa9E0y) | 60% 套件 | zFrontier | — | 团购开启 | 2026-12-03 |
+| [Ursus EC & MX 65%](https://geekhack.org/index.php?topic=127337.msg3221010) | 65% 套件（EC/MX 双规格） | geekhack | — | GB Live（11-25 起） | 2026-11-27 |
+| [Do.25](https://en.zfrontier.com/products/do25-keyboard-kit) | 套件 | zFrontier EN | — | 商店 GB | 2026-12-03 |
+| [GDK Lab DK1-60 Group B](https://mechanicalkeyboards.com/products/gdk-lab-dk1-60-barebones-60-hotswap-wireless-diy-keyboard-kit-group-buy) | 60% 无线套件 | MK 商店 | GDK Lab | GB B 组 | 2026-12-03 |
+| [KBS OINN 65](https://www.zfrontier.com/app/flow/O5akVYxanVq3) | 键帽 | zFrontier | KBS | 团购进行中 | 2026-12-03 |
+| [GMK CYL Purple](https://geekhack.org/index.php?topic=127128.0) | 键帽 | geekhack | — | MoQ 达标（12-01）→ 已移入[截团归档](#截团归档) | 2026-12-01 |
+| [QK65 Mk3](https://unikeyboards.com/products/qwertykeys-qk65-mk3-custom-mechanical-keyboard) | 65% 套件 | 经销商 | Qwertykeys | GB 至 12-19（详见 Neo 区） | 2026-12-03 |
+| [Chamber TKL / TOFU TKL R2 / Agar micro](https://www.zfrontier.com/app/flow/JVMWP7XAWPpg) | 套件多款 | zFrontier | KBDfans | 多团进行（详见 KBDfans 区） | 2026-12-02 |
+
+---
 
 ## 品牌索引
 
+- [团况盘点（IC / GB）](#团况盘点（ic--gb）)
+- [截团归档](#截团归档)
 - [Swagkeys（韩国）](#swagkeys（韩国）)
 - [老周（vastlab 瓦斯特传媒 / DiMi Studio）](#老周（vastlab-瓦斯特传媒--dimi-studio）)
 - [KBDfans（中国·深圳）](#kbdfans（中国深圳）)
@@ -267,9 +321,21 @@
 
 ---
 
+## 截团归档
+
+> 已截团 / 达标 / 终止的团项目先归档于此；确认品牌归属后移入对应品牌区产品档案（如 KBDfans 的 Chamber TKL 即为 GB 结束后转现货在售的归档样本）。
+
+| 项目 | 类型 | 平台 | 归属 | 截团信号 | 归档状态 |
+|---|---|---|---|---|---|
+| [D.CR-8 早鸟](https://www.zfrontier.com/app/flow/EXX5GdjrmVX0) | 套件 | zFrontier | 独立工作室（待建档） | 【截团提醒】2026-12-02 | 待品牌建档 |
+| [GMK CYL Purple](https://geekhack.org/index.php?topic=127128.0) | 键帽 | geekhack | 待查（关联 Swagkeys 动态） | MoQ reached 2026-12-01 | 待品牌建档 |
+
+---
+
 ## 收录说明
 
 - 本页由脚本每周一上午自动更新：搜集本周键圈公开动态（新 IC / 开团 GB / 现货发售 / 工作室动态 / 资源库更新），按品牌归类追加到各品牌"动态记录"区；无明确归属的圈层动态归入[圈动态](#圈动态)。
+- **团况盘点维护规则**：每周一随脚本核查「团况盘点（IC / GB）」两表——新开团的 IC/GB 帖补入对应表；已截团 / 达标 / 取消的项目移入[截团归档](#截团归档)，确认品牌归属的同步写入品牌区产品档案后从归档移除；状态判定以帖子标题与最新公告字面为准。
 - 产品列表按圈内热度排序（开团参与规模 / 二手流通频率 / 社区讨论热度），排序依据逐条标注；淘宝全网精确销量数据需登录态获取，暂未接入；产品配图仅使用可核实归属的官方/经销商产品图，暂无确凿归属图的产品以"—"占位；产品链接均为已验证可达的官网/经销商页或社区帖，淘宝店待确认的品牌暂不挂购链接；上市时间取自官方页 / 开团帖 / 权威聚合站，标"约"为依据公开资料的推断值，标"—"为暂未查到确凿时间。
 - 新品牌收录标准：键圈活跃的工作室 / 品牌 / 团长，有可验证的公开信息来源。
 - 更新前会自动执行一致性检查（GitHub main ↔ 线上站点），拉取最新内容后再写入，避免覆盖其他工具维护的页面。
