@@ -70,21 +70,10 @@ jobs:
           password: ${{ secrets.PASSWORD }}
           script: |
             set -u
-            echo "== listeners on 80/443 =="
-            ss -tlnp 2>/dev/null | grep -E ':80 |:443 ' | head -8
-            echo "== nginx processes =="
-            ps -eo pid,ppid,cmd | grep '[n]ginx' | head -10
-            echo "== systemd nginx unit =="
-            systemctl is-active nginx || true
-            systemctl cat nginx 2>/dev/null | grep -E 'ExecStart|ExecReload|PIDFile' | head -6
-            echo "== apt nginx version =="
-            /usr/sbin/nginx -v 2>&1 || true
-            echo "== bt nginx =="
-            ls -la /www/server/nginx/sbin/nginx 2>/dev/null || echo "no-bt-nginx"
-            ls /www/server/panel/vhost/nginx/ 2>/dev/null || true
-            echo "== other proxies =="
-            ps -eo cmd | grep -E '[c]addy|[t]raefik|[f]rp|[n]ginx-ui|[o]penresty' | head -5 || true
-            docker ps --format '{{.Names}} {{.Ports}}' 2>/dev/null | head -5 || true
+            echo "== docs conf full =="
+            cat /etc/nginx/sites-available/docs.micah.vip.conf
+            echo "== effective config: servers/expires =="
+            nginx -T 2>/dev/null | grep -nE 'server_name|expires |add_header Cache|limit_req_zone' | head -40
 
       - name: Deploy manifest generator script
         uses: appleboy/ssh-action@v1
