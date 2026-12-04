@@ -7,53 +7,99 @@
 
 ## 团况盘点（IC / GB）
 
+<style>
+.keb-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px;margin:16px 0}
+.keb-card{display:flex;flex-direction:column;gap:5px;padding:14px 15px;border:1px solid rgba(128,128,128,.25);border-radius:12px;background:rgba(128,128,128,.06);line-height:1.5;transition:transform .15s,box-shadow .15s,border-color .15s}
+.keb-card:hover{transform:translateY(-2px);border-color:#D9A441;box-shadow:0 6px 18px rgba(0,0,0,.1)}
+.keb-card:hover .keb-name{color:#B4552D}
+.keb-tag{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.05em;padding:2px 9px;border-radius:99px}
+.keb-tag.ic{background:#FFF3D6;color:#8a6d1a}
+.keb-tag.gb{background:#E3F0E3;color:#2f6b2f}
+.keb-tag.warn{background:#FDE8E0;color:#a34a20}
+.keb-tag.closed{background:#E8E8E8;color:#777}
+.keb-name{font-weight:600;font-size:14px}
+.keb-desc{font-size:12px;opacity:.78}
+.keb-meta{font-size:11px;opacity:.55;margin-top:auto;padding-top:4px}
+</style>
+
 > 顶部跟踪当前活跃的 **IC（意向征集）** 与 **GB（开团）** 项目；已截团 / 达标 / 取消的项目移入文末[截团归档](#截团归档)，确认品牌归属的进一步沉淀到下部品牌区产品档案。
-> 状态依据帖子标题与最新公告字面判定（延长团购 / 准现货 / MoQ reached / 截团提醒等），具体以帖内为准；每周一随脚本核查更新。
+> 状态依据帖子标题与最新公告字面判定（延长团购 / 准现货 / MoQ reached / 截团提醒等），具体以帖内为准；每周一随脚本核查更新。卡片可点击跳转原帖，网格随分辨率自动收缩。
 
 ### IC · 意向征集中
 
-| 项目 | 平台 | 品牌/设计师 | 阶段 | 首次收录 |
-|---|---|---|---|---|
-| [「MOD」模块化键盘](https://www.zfrontier.com/app/flow/X9xJmbAAYXyk) | zFrontier | — | IC-1 征集（配列自定义） | 2026-12-01 |
-| [启65](https://www.zfrontier.com/app/flow/M7jjlxRR3oyY) | zFrontier | — | IC + 闲聊更新 | 2026-12-01 |
-| [Ko-Onibi 鬼火60](https://www.zfrontier.com/app/flow/brElOqP8VYdk) | zFrontier | — | IC 征集 | 2026-12-03 |
-| [Sumo_WKL 40%](https://geekhack.org/index.php?topic=127336.msg3221077) | geekhack | — | 渲染图公布（USB Hub / SD 读卡） | 2026-11-27 |
-| [Bella 高端直列分体](https://www.zfrontier.com/app/flow/YVOOxAZz3dGp) | zFrontier | — | IC 征集 | 2026-12-02 |
-| [Ripple/涟漪 60%](https://www.zfrontier.com/app/flow/qEr7ldZKpx3x) | zFrontier | — | IC 征集（可替换门牙） | 2026-11-29 |
-| [Kurisu TKL](https://www.zfrontier.com/app/flow/q5NKqbYxog3x) | zFrontier | — | IC 征集 | 2026-12-02 |
-| [OINN 65](https://www.zfrontier.com/app/flow/aaXn9x79a9oo) | zFrontier | KBS 关联 | IC + 二色模具预告（配套键帽团已开） | 2026-12-02 |
-| [GMK CYL nuSignal](https://geekhack.org/index.php?topic=127283.msg3221076) | geekhack | — | 键帽 IC | 2026-11-26 |
+<div class="keb-cards">
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/X9xJmbAAYXyk" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">「MOD」模块化键盘</span><span class="keb-desc">配列自定义 · IC-1 征集</span><span class="keb-meta">zFrontier · — · 12-01 收录</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/M7jjlxRR3oyY" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">启65</span><span class="keb-desc">65% · IC + 闲聊更新</span><span class="keb-meta">zFrontier · — · 12-01 收录</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/brElOqP8VYdk" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">Ko-Onibi 鬼火60</span><span class="keb-desc">60% · IC 征集</span><span class="keb-meta">zFrontier · — · 12-03 收录</span></a>
+
+<a class="keb-card" href="https://geekhack.org/index.php?topic=127336.msg3221077" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">Sumo_WKL 40%</span><span class="keb-desc">USB Hub / SD 读卡 · 渲染图阶段</span><span class="keb-meta">geekhack · — · 11-27 收录</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/YVOOxAZz3dGp" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">Bella 直列分体</span><span class="keb-desc">高端直列分体 · IC 征集</span><span class="keb-meta">zFrontier · — · 12-02 收录</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/qEr7ldZKpx3x" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">Ripple/涟漪 60%</span><span class="keb-desc">可替换门牙 · IC 征集</span><span class="keb-meta">zFrontier · — · 11-29 收录</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/q5NKqbYxog3x" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">Kurisu TKL</span><span class="keb-desc">TKL · IC 征集</span><span class="keb-meta">zFrontier · — · 12-02 收录</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/aaXn9x79a9oo" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">OINN 65</span><span class="keb-desc">二色模具预告 · 配套键帽团已开</span><span class="keb-meta">zFrontier · KBS 关联 · 12-02 收录</span></a>
+
+<a class="keb-card" href="https://geekhack.org/index.php?topic=127283.msg3221076" target="_blank" rel="noopener"><span class="keb-tag ic">IC</span><span class="keb-name">GMK CYL nuSignal</span><span class="keb-desc">键帽 IC</span><span class="keb-meta">geekhack · — · 11-26 收录</span></a>
+</div>
 
 ### GB · 开团进行中
 
-| 项目 | 类型 | 平台 | 品牌/设计师 | 状态 | 首次收录 |
-|---|---|---|---|---|---|
-| [VisionDN87](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj) | 套件（机械/磁轴） | zFrontier | — | 团购进行中 | 2026-12-02 |
-| [Seal80 Dolch Edition](https://m.zfrontier.com/app/flow/0wgxAndm5Bz8) | 80% 套件 | zFrontier | SENSY 工作室 | 延长团购（11-29 公告） | 2026-11-26 |
-| [Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr) | TKL 套件 | zFrontier | — | GB 开启（11-30 预告选色） | 2026-11-30 |
-| [Syrin TKL](https://m.zfrontier.com/app/flow/xW6BVXqmA9lp) | TKL 套件 | zFrontier | — | 准现货发售 | 2026-11-30 |
-| [Ore 60%](https://www.zfrontier.com/app/flow/LZYoA71gdNEw) | 60% 套件 | zFrontier | — | 团购进行中 | 2026-11-26 |
-| [CYBERBOARD R6](https://www.zfrontier.com/app/flow/Xy8oYAyJJKwJ) | 套件（AI 交互） | zFrontier | 怒喵 Angry Miao | 团购进行中 | 2026-12-02 |
-| [MOK AIR](https://www.zfrontier.com/app/flow/N36XNLZQqYag) | 75% 矮轴套件 | zFrontier | — | 团购进行中 | 2026-12-03 |
-| [Linedge 65%](https://www.zfrontier.com/app/flow/Yy8VABwAoZ01) | 65% 套件 | zFrontier | — | 团购开启 | 2026-12-03 |
-| [Buckling 80](https://www.zfrontier.com/app/flow/JaYKjPrY5LK1) | 大配列套件 | zFrontier | — | 团购进行中 | 2026-11-29 |
-| [PAPER 65](https://www.zfrontier.com/app/flow/lJ7EBYXMKMVo) | 65% 套件 | zFrontier | — | 团购开启 | 2026-11-29 |
-| [Jahre 65%](https://www.zfrontier.com/app/flow/Ow1m7MavxRZw) | 65% 套件 | zFrontier | — | 团购进行中 | 2026-11-26 |
-| [Wind-bonre60](https://www.zfrontier.com/app/flow/KobaOnKbaGqP) | 60% 套件 | zFrontier | — | 团购进行中 | 2026-12-03 |
-| [折纸100](https://www.zfrontier.com/app/flow/ywBAonGbpdWd) | 大配列套件 | zFrontier | PERMECH | 现货团 | 2026-11-28 |
-| [Dock77](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN) | 套件 | zFrontier | — | 团购延期（12-02 公告） | 2026-12-02 |
-| [Grand TKL](https://www.zfrontier.com/app/mch/lVbV4kWA6wWa) | TKL 套件 | zFrontier | — | 定金团 | 2026-12-01 |
-| [Akuma60](https://www.zfrontier.com/app/flow/BQq6Wl9JlwOV) | 60% 套件 | zFrontier | — | 预购团 | 2026-11-27 |
-| [Dia by NoNumbers](https://m.zfrontier.com/app/flow/LLY15OVKZQVw) | 60% 套件 | zFrontier | NoNumbers | 团购进行中 | 2026-11-28 |
-| [细黑线盲订团](https://m.zfrontier.com/app/flow/XMBdyA8Xb67A) | 键帽团 | zFrontier | — | 进度汇报（含抽奖） | 2026-11-27 |
-| [1TAP R60](https://m.zfrontier.com/app/flow/ZNvbjBLa9E0y) | 60% 套件 | zFrontier | — | 团购开启 | 2026-12-03 |
-| [Ursus EC & MX 65%](https://geekhack.org/index.php?topic=127337.msg3221010) | 65% 套件（EC/MX 双规格） | geekhack | — | GB Live（11-25 起） | 2026-11-27 |
-| [Do.25](https://en.zfrontier.com/products/do25-keyboard-kit) | 套件 | zFrontier EN | — | 商店 GB | 2026-12-03 |
-| [GDK Lab DK1-60 Group B](https://mechanicalkeyboards.com/products/gdk-lab-dk1-60-barebones-60-hotswap-wireless-diy-keyboard-kit-group-buy) | 60% 无线套件 | MK 商店 | GDK Lab | GB B 组 | 2026-12-03 |
-| [KBS OINN 65](https://www.zfrontier.com/app/flow/O5akVYxanVq3) | 键帽 | zFrontier | KBS | 团购进行中 | 2026-12-03 |
-| [GMK CYL Purple](https://geekhack.org/index.php?topic=127128.0) | 键帽 | geekhack | — | MoQ 达标（12-01）→ 已移入[截团归档](#截团归档) | 2026-12-01 |
-| [QK65 Mk3](https://unikeyboards.com/products/qwertykeys-qk65-mk3-custom-mechanical-keyboard) | 65% 套件 | 经销商 | Qwertykeys | GB 至 12-19（详见 Neo 区） | 2026-12-03 |
-| [Chamber TKL / TOFU TKL R2 / Agar micro](https://www.zfrontier.com/app/flow/JVMWP7XAWPpg) | 套件多款 | zFrontier | KBDfans | 多团进行（详见 KBDfans 区） | 2026-12-02 |
+<div class="keb-cards">
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/v6g73a0oY5Bj" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">VisionDN87</span><span class="keb-desc">机械/磁轴套件 · 团购进行中</span><span class="keb-meta">zFrontier · 12-02</span></a>
+
+<a class="keb-card" href="https://m.zfrontier.com/app/flow/0wgxAndm5Bz8" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Seal80 Dolch Edition</span><span class="keb-desc">80% 套件 · 延长团购（11-29 公告）</span><span class="keb-meta">SENSY 工作室 · 11-26</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/BXN9nQLn36Yr" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Horizon TKL</span><span class="keb-desc">TKL · GB 开启（11-30 预告选色）</span><span class="keb-meta">zFrontier · 11-30</span></a>
+
+<a class="keb-card" href="https://m.zfrontier.com/app/flow/xW6BVXqmA9lp" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Syrin TKL</span><span class="keb-desc">TKL · 准现货发售</span><span class="keb-meta">zFrontier · 11-30</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/LZYoA71gdNEw" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Ore 60%</span><span class="keb-desc">60% · 团购进行中</span><span class="keb-meta">zFrontier · 11-26</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/Xy8oYAyJJKwJ" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">CYBERBOARD R6</span><span class="keb-desc">AI 交互套件 · 团购进行中</span><span class="keb-meta">怒喵 Angry Miao · 12-02</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/N36XNLZQqYag" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">MOK AIR</span><span class="keb-desc">75% 矮轴 · 团购进行中</span><span class="keb-meta">zFrontier · 12-03</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/Yy8VABwAoZ01" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Linedge 65%</span><span class="keb-desc">65% · 圆润时代的锐利异类</span><span class="keb-meta">zFrontier · 12-03</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 团购进行中</span><span class="keb-meta">zFrontier · 11-29</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/lJ7EBYXMKMVo" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">PAPER 65</span><span class="keb-desc">65% · 团购开启</span><span class="keb-meta">zFrontier · 11-29</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/Ow1m7MavxRZw" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Jahre 65%</span><span class="keb-desc">65% · 团购进行中</span><span class="keb-meta">zFrontier · 11-26</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/KobaOnKbaGqP" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Wind-bonre60</span><span class="keb-desc">60% · 团购进行中</span><span class="keb-meta">zFrontier · 12-03</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/ywBAonGbpdWd" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">折纸100</span><span class="keb-desc">大配列 · 现货团</span><span class="keb-meta">PERMECH · 11-28</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/vEBAEwlZEVEN" target="_blank" rel="noopener"><span class="keb-tag warn">warn</span><span class="keb-name">Dock77</span><span class="keb-desc">套件 · 团购延期（12-02 公告）</span><span class="keb-meta">zFrontier · 12-02</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/mch/lVbV4kWA6wWa" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Grand TKL</span><span class="keb-desc">TKL · 定金团</span><span class="keb-meta">zFrontier · 12-01</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/BQq6Wl9JlwOV" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Akuma60</span><span class="keb-desc">60% · 预购团</span><span class="keb-meta">zFrontier · 11-27</span></a>
+
+<a class="keb-card" href="https://m.zfrontier.com/app/flow/LLY15OVKZQVw" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Dia by NoNumbers</span><span class="keb-desc">60% · 团购进行中</span><span class="keb-meta">NoNumbers · 11-28</span></a>
+
+<a class="keb-card" href="https://m.zfrontier.com/app/flow/XMBdyA8Xb67A" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">细黑线盲订团</span><span class="keb-desc">键帽 · 进度汇报（含抽奖）</span><span class="keb-meta">zFrontier · 11-27</span></a>
+
+<a class="keb-card" href="https://m.zfrontier.com/app/flow/ZNvbjBLa9E0y" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">1TAP R60</span><span class="keb-desc">60% · 团购开启</span><span class="keb-meta">zFrontier · 12-03</span></a>
+
+<a class="keb-card" href="https://geekhack.org/index.php?topic=127337.msg3221010" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Ursus EC & MX 65%</span><span class="keb-desc">EC/MX 双规格 · GB Live（11-25 起）</span><span class="keb-meta">geekhack · 11-27</span></a>
+
+<a class="keb-card" href="https://en.zfrontier.com/products/do25-keyboard-kit" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">Do.25</span><span class="keb-desc">套件 · 商店 GB</span><span class="keb-meta">zFrontier EN · 12-03</span></a>
+
+<a class="keb-card" href="https://mechanicalkeyboards.com/products/gdk-lab-dk1-60-barebones-60-hotswap-wireless-diy-keyboard-kit-group-buy" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">GDK Lab DK1-60</span><span class="keb-desc">60% 无线 · GB B 组</span><span class="keb-meta">GDK Lab / MK · 12-03</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/O5akVYxanVq3" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">KBS OINN 65</span><span class="keb-desc">键帽 · 团购进行中</span><span class="keb-meta">KBS · 12-03</span></a>
+
+<a class="keb-card" href="https://unikeyboards.com/products/qwertykeys-qk65-mk3-custom-mechanical-keyboard" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">QK65 Mk3</span><span class="keb-desc">65% · GB 至 12-19（详见 Neo 区）</span><span class="keb-meta">Qwertykeys · 12-03</span></a>
+
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/JVMWP7XAWPpg" target="_blank" rel="noopener"><span class="keb-tag gb">gb</span><span class="keb-name">KBDfans 多团进行</span><span class="keb-desc">Chamber TKL / TOFU TKL R2 / Agar micro（详见 KBDfans 区）</span><span class="keb-meta">KBDfans · 12-02</span></a>
+</div>
 
 ---
 
@@ -325,10 +371,11 @@
 
 > 已截团 / 达标 / 终止的团项目先归档于此；确认品牌归属后移入对应品牌区产品档案（如 KBDfans 的 Chamber TKL 即为 GB 结束后转现货在售的归档样本）。
 
-| 项目 | 类型 | 平台 | 归属 | 截团信号 | 归档状态 |
-|---|---|---|---|---|---|
-| [D.CR-8 早鸟](https://www.zfrontier.com/app/flow/EXX5GdjrmVX0) | 套件 | zFrontier | 独立工作室（待建档） | 【截团提醒】2026-12-02 | 待品牌建档 |
-| [GMK CYL Purple](https://geekhack.org/index.php?topic=127128.0) | 键帽 | geekhack | 待查（关联 Swagkeys 动态） | MoQ reached 2026-12-01 | 待品牌建档 |
+<div class="keb-cards">
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
+
+<a class="keb-card" href="https://geekhack.org/index.php?topic=127128.0" target="_blank" rel="noopener"><span class="keb-tag closed">截团</span><span class="keb-name">GMK CYL Purple</span><span class="keb-desc">键帽 · MoQ reached 12-01</span><span class="keb-meta">geekhack · 待查（关联 Swagkeys 动态） · 12-01</span></a>
+</div>
 
 ---
 
