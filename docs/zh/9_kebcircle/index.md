@@ -69,7 +69,6 @@
 
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/Yy8VABwAoZ01" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/linedge65.webp" alt="linedge65" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Linedge 65%</span><span class="keb-desc">65% · 圆润时代的锐利异类</span><span class="keb-meta">zFrontier · 12-03</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 团购进行中</span><span class="keb-meta">zFrontier · 11-29</span></a>
 
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/lJ7EBYXMKMVo" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/paper65.webp" alt="paper65" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">PAPER 65</span><span class="keb-desc">65% · 团购开启</span><span class="keb-meta">zFrontier · 11-29</span></a>
 
@@ -378,6 +377,7 @@
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
 
 <a class="keb-card" href="https://geekhack.org/index.php?topic=127128.0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/purple.png" alt="GMK CYL Purple" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">GMK CYL Purple</span><span class="keb-desc">键帽 · MoQ reached 12-01</span><span class="keb-meta">geekhack · 待查（关联 Swagkeys 动态） · 12-01</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 已截团 · 11 月发货</span><span class="keb-meta">zFrontier · 6 月开团帖</span></a>
 </div>
 
 ---
