@@ -26,26 +26,26 @@
 </style>
 
 > 顶部跟踪当前活跃的 **IC（意向征集）** 与 **GB（开团）** 项目；已截团 / 达标 / 取消的项目移入文末[截团归档](#截团归档)，确认品牌归属的进一步沉淀到下部品牌区产品档案。
-> 状态依据帖子标题与最新公告字面判定（延长团购 / 准现货 / MoQ reached / 截团提醒等），具体以帖内为准；每周一随脚本核查更新。卡片可点击跳转原帖，网格随分辨率自动收缩。
+> 状态依据帖子标题与最新公告字面判定（延长团购 / 准现货 / MoQ reached / 截团提醒等），具体以帖内为准；QQ 群号为帖内公示车牌（多数未官方认证），加群注意甄别风险；每周一随脚本核查更新。卡片可点击跳转原帖，网格随分辨率自动收缩。
 
 ### IC · 意向征集中
 
 <div class="keb-cards">
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/X9xJmbAAYXyk" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/mod.webp" alt="mod" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">「MOD」模块化键盘</span><span class="keb-desc">配列自定义 · IC-1 征集</span><span class="keb-meta">zFrontier · — · 12-01 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/X9xJmbAAYXyk" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/mod.webp" alt="mod" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">「MOD」模块化键盘</span><span class="keb-desc">配列自定义 · IC-1 征集 · QQ群 1041919660（未认证）</span><span class="keb-meta">zFrontier · — · 12-01 收录</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/M7jjlxRR3oyY" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/qi65.webp" alt="qi65" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">启65</span><span class="keb-desc">65% · IC + 闲聊更新</span><span class="keb-meta">zFrontier · — · 12-01 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/M7jjlxRR3oyY" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/qi65.webp" alt="qi65" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">启65</span><span class="keb-desc">65% · IC + 闲聊更新 · QQ群 904675575（未认证）</span><span class="keb-meta">zFrontier · — · 12-01 收录</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/brElOqP8VYdk" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/ko_onibi.webp" alt="ko_onibi" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Ko-Onibi 鬼火60</span><span class="keb-desc">60% · IC 征集</span><span class="keb-meta">zFrontier · — · 12-03 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/brElOqP8VYdk" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/ko_onibi.webp" alt="ko_onibi" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Ko-Onibi 鬼火60</span><span class="keb-desc">60% · IC 征集 · QQ群 452158464（未认证）</span><span class="keb-meta">zFrontier · — · 12-03 收录</span></a>
 
 <a class="keb-card" href="https://geekhack.org/index.php?topic=127336.msg3221077" target="_blank" rel="noopener"><span class="keb-ph s1">SUMO</span><span class="keb-tag ic">IC</span><span class="keb-name">Sumo_WKL 40%</span><span class="keb-desc">USB Hub / SD 读卡 · 渲染图阶段</span><span class="keb-meta">geekhack · — · 11-27 收录</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/YVOOxAZz3dGp" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/bella.webp" alt="bella" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Bella 直列分体</span><span class="keb-desc">高端直列分体 · IC 征集</span><span class="keb-meta">zFrontier · — · 12-02 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/YVOOxAZz3dGp" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/bella.webp" alt="bella" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Bella 直列分体</span><span class="keb-desc">高端直列分体 · IC 征集 · QQ群 635748205（未认证）</span><span class="keb-meta">zFrontier · — · 12-02 收录</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/qEr7ldZKpx3x" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/ripple.webp" alt="ripple" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Ripple/涟漪 60%</span><span class="keb-desc">可替换门牙 · IC 征集</span><span class="keb-meta">zFrontier · — · 11-29 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/qEr7ldZKpx3x" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/ripple.webp" alt="ripple" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Ripple/涟漪 60%</span><span class="keb-desc">可替换门牙 · IC 征集 · QQ群 551466485（未认证）</span><span class="keb-meta">zFrontier · — · 11-29 收录</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/q5NKqbYxog3x" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/kurisu.webp" alt="kurisu" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Kurisu TKL</span><span class="keb-desc">TKL · IC 征集</span><span class="keb-meta">zFrontier · — · 12-02 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/q5NKqbYxog3x" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/kurisu.webp" alt="kurisu" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">Kurisu TKL</span><span class="keb-desc">TKL · IC 征集 · QQ群 917166107（未认证）</span><span class="keb-meta">zFrontier · — · 12-02 收录</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/aaXn9x79a9oo" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/oinn65.webp" alt="oinn65" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">OINN 65</span><span class="keb-desc">二色模具预告 · 配套键帽团已开</span><span class="keb-meta">zFrontier · KBS 关联 · 12-02 收录</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/aaXn9x79a9oo" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/oinn65.webp" alt="oinn65" loading="lazy"><span class="keb-tag ic">IC</span><span class="keb-name">OINN 65</span><span class="keb-desc">二色模具预告 · 配套键帽团已开 · QQ群 118085257（未认证）</span><span class="keb-meta">zFrontier · KBS 关联 · 12-02 收录</span></a>
 
 <a class="keb-card" href="https://geekhack.org/index.php?topic=127283.msg3221076" target="_blank" rel="noopener"><span class="keb-ph s2">nS</span><span class="keb-tag ic">IC</span><span class="keb-name">GMK CYL nuSignal</span><span class="keb-desc">键帽 IC</span><span class="keb-meta">geekhack · — · 11-26 收录</span></a>
 </div>
@@ -59,7 +59,7 @@
 
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/BXN9nQLn36Yr" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/horizon_tkl.webp" alt="horizon_tkl" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Horizon TKL</span><span class="keb-desc">TKL · GB 开启（11-30 预告选色）</span><span class="keb-meta">zFrontier · 11-30</span></a>
 
-<a class="keb-card" href="https://m.zfrontier.com/app/flow/xW6BVXqmA9lp" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/syrin_tkl.webp" alt="syrin_tkl" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Syrin TKL</span><span class="keb-desc">TKL · 准现货发售</span><span class="keb-meta">zFrontier · 11-30</span></a>
+<a class="keb-card" href="https://m.zfrontier.com/app/flow/xW6BVXqmA9lp" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/syrin_tkl.webp" alt="syrin_tkl" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Syrin TKL</span><span class="keb-desc">TKL · 准现货 · 实际销售约190套</span><span class="keb-meta">zFrontier · 11-30</span></a>
 
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/LZYoA71gdNEw" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/ore60.webp" alt="ore60" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Ore 60%</span><span class="keb-desc">60% · 团购进行中</span><span class="keb-meta">zFrontier · 11-26</span></a>
 
@@ -78,7 +78,7 @@
 
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/ywBAonGbpdWd" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/zhezhi100.webp" alt="zhezhi100" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">折纸100</span><span class="keb-desc">大配列 · 现货团</span><span class="keb-meta">PERMECH · 11-28</span></a>
 
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/vEBAEwlZEVEN" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dock77.webp" alt="dock77" loading="lazy"><span class="keb-tag warn">warn</span><span class="keb-name">Dock77</span><span class="keb-desc">套件 · 团购延期（12-02 公告）</span><span class="keb-meta">zFrontier · 12-02</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/vEBAEwlZEVEN" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dock77.webp" alt="dock77" loading="lazy"><span class="keb-tag warn">warn</span><span class="keb-name">Dock77</span><span class="keb-desc">套件 · 团购延期 · 65/80 套</span><span class="keb-meta">zFrontier · 12-02</span></a>
 
 <a class="keb-card" href="https://www.zfrontier.com/app/mch/lVbV4kWA6wWa" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/grand_tkl.webp" alt="grand_tkl" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">Grand TKL</span><span class="keb-desc">TKL · 定金团</span><span class="keb-meta">zFrontier · 12-01</span></a>
 
@@ -374,7 +374,7 @@
 > 已截团 / 达标 / 终止的团项目先归档于此；确认品牌归属后移入对应品牌区产品档案（如 KBDfans 的 Chamber TKL 即为 GB 结束后转现货在售的归档样本）。
 
 <div class="keb-cards">
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02 · 88 人参团</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
 
 <a class="keb-card" href="https://geekhack.org/index.php?topic=127128.0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/purple.png" alt="GMK CYL Purple" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">GMK CYL Purple</span><span class="keb-desc">键帽 · MoQ reached 12-01</span><span class="keb-meta">geekhack · 待查（关联 Swagkeys 动态） · 12-01</span></a>
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 已截团 · 11 月发货</span><span class="keb-meta">zFrontier · 6 月开团帖</span></a>
