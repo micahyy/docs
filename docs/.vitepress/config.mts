@@ -159,6 +159,7 @@ const config: any = {
 
         nav: [
           { text: '首页',        link: '/zh/' },
+          { text: '键圈资源库',    link: '/zh/9_kebcircle/' },
           { text: '单独PCB',     link: '/zh/1_PCB/g80_3000.html' },
           { text: '成品键盘（有线）', link: '/zh/2_wired/DS17.html' },
           { text: 'EC系列（静电容）', link: '/zh/7_EC/EC87.html' },
@@ -166,8 +167,7 @@ const config: any = {
           { text: 'WCH三模',     link: '/zh/4_Tri-mode/4.2_dc22.html' },
           { text: 'Swagkeys',    link: '/zh/5_Swagkeys/Eave.html' },
           { text: '使用指南',     link: '/zh/6_guide/6.1_VIA.html' },
-          { text: '下载中心',     link: '/zh/8_download/' },
-          { text: '键圈资源库',    link: '/zh/9_kebcircle/' }
+          { text: '下载中心',     link: '/zh/8_download/' }
         ],
 
         editLink: {
@@ -178,6 +178,13 @@ const config: any = {
         },
 
         sidebar: [
+          {
+            text: '键圈资源库',
+            collapsed: false,
+            items: [
+              { text: '资源总览（按品牌）', link: '/zh/9_kebcircle/' }
+            ]
+          },
           {
             text: '单独PCB',
             collapsed: false,
@@ -214,13 +221,6 @@ const config: any = {
             items: [
               { text: 'DZ17', link: '/zh/3_DZ/DZ17' },
               { text: 'DZ87', link: '/zh/3_DZ/DZ87' }
-            ]
-          },
-          {
-            text: '键圈资源库',
-            collapsed: false,
-            items: [
-              { text: '资源总览（按品牌）', link: '/zh/9_kebcircle/' }
             ]
           },
           {
