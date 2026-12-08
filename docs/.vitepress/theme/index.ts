@@ -299,6 +299,8 @@ export default {
       const t = e.target
       if (!t || t.tagName !== 'IMG') return
       if (t.closest('.VPNavBar') || t.closest('.vp-lightbox')) return
+      // 键圈资源库页禁用图片放大：品牌墙/产品图为锚点跳转，不弹 lightbox
+      if (location.pathname.includes('9_kebcircle')) return
       const a = t.closest('a')
       if (a) e.preventDefault()
       openLightbox(t.currentSrc || t.src, t.alt)
