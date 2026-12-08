@@ -115,10 +115,10 @@
 > 已截团 / 达标 / 终止的团项目先归档于此；确认品牌归属后移入对应品牌区产品档案（如 KBDfans 的 Chamber TKL 即为 GB 结束后转现货在售的归档样本）。
 
 <div class="keb-cards">
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02 · 88 人参团</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02 · 88 人参团</span><span class="keb-meta">zFrontier · NNNexus X Lab · 12-02</span></a>
 
 <a class="keb-card" href="https://geekhack.org/index.php?topic=127128.0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/purple.png" alt="GMK CYL Purple" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">GMK CYL Purple</span><span class="keb-desc">键帽 · MoQ reached 12-01</span><span class="keb-meta">geekhack · 待查（关联 Swagkeys 动态） · 12-01</span></a>
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 已截团 · 11 月发货</span><span class="keb-meta">zFrontier · 6 月开团帖</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 已截团 · 11 月发货</span><span class="keb-meta">zFrontier · 个人团 GOING · 6 月开团帖</span></a>
 </div>
 
 
@@ -133,6 +133,8 @@
 <a class="keb-brand" href="#老周（vastlab-瓦斯特传媒--dimi-studio）" title="老周（vastlab / DiMi Studio）"><img src="/images/kebcircle/brands/laozhou.png" alt="老周工作室"></a>
 <a class="keb-brand" href="#undefined-studio（us疑似停运）" title="Undefined Studio（疑似停运）"><img src="/images/kebcircle/brands/undefined.png" alt="Undefined Studio"></a>
 <a class="keb-brand" href="#奶瓶外设工作室" title="奶瓶外设工作室"><img src="/images/kebcircle/brands/naiping.png" alt="奶瓶外设工作室"></a>
+<a class="keb-brand" href="#nnnexus-x-lab" title="NNNexus X Lab（D.CR-8）"><img src="/images/kebcircle/brands/nnnexus.png" alt="NNNexus X Lab"></a>
+<a class="keb-brand" href="#buckling-系列" title="Buckling 系列（个人团 GOING）"><img src="/images/kebcircle/brands/buckling.png" alt="Buckling"></a>
 </div>
 
 ---
@@ -406,6 +408,60 @@
 - 2026-12-03：小红书核实完成：账号"奶瓶外设"（小红书号 6922622632，粉丝 6356 / 笔记 492），产品线 Pact80 / TKL80 / 奶兔60 / 三模68，入门价位段，10 月连续更新。
 - 2026-12-03：建档，信息待核实。
 <!-- dynamics:naiping:end -->
+
+
+---
+
+<!-- dynamics:naiping:end -->
+
+
+---
+
+## NNNexus X Lab
+
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>NNNexus X Lab，国内独立工作室，主理人 Fat；D.CR-8 为首个作品</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>自有铝套件：D.CR-8（跑车结构语言设计：D=Diffuser 扩散器 / CR=Concept Recast 概念重铸）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>D.CR-8 GB 标准版 2500 元以内（早鸟盲订+现货模式）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>zFrontier 帖子运营：IC1 2025-07 / IC2 2025-08 / GB 预告 2026-04 / GB 早鸟 2026-12-02</td></tr>
+  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>✅ 已核实（2026-12-08 经 zFrontier GB 帖）：GB 进行中</td></tr>
+</table>
+
+### 产品列表（按圈内热度排序）
+
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/J9q0ygv3KAvN" target="_blank"><strong>D.CR-8</strong></a></td><td>80% TKL（F13 / WK·WKL）铝套件，6063+红铜中框选配，Gasket/Top 双结构</td><td style="white-space:nowrap">2500 元以内</td><td style="white-space:nowrap">2026-12-02 GB</td><td>团购中</td><td>zFrontier GB 早鸟 88 人参团；成都 Meetup 实物展出；设计回顾帖 12-07 更新</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:nnnexus:start -->
+- 2026-12-08：建档：经 zFrontier GB 帖核实工作室为 NNNexus X Lab（主理人 Fat），D.CR-8 早鸟 GB 开启。
+<!-- dynamics:nnnexus:end -->
+
+
+---
+
+## Buckling 系列
+
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>个人团·团长 GOING（zFrontier），无官网，石墨表单开团；前作 Buckling 60</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>低价 DIY 套件，黑白灰三色，259 元包邮档</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>zFrontier 开团帖 + 石墨表单</td></tr>
+  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>✅ 已核实（2026-12-08 经 zFrontier）：TKL 版 GB 刚开启（十天）；60/80 系列版本信息待补全</td></tr>
+</table>
+
+### 产品列表（按圈内热度排序）
+
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank"><strong>Buckling 80 TKL / BK80</strong></a></td><td>TKL（F13 WK/WKL）DIY 套件</td><td style="white-space:nowrap">259 包邮</td><td style="white-space:nowrap">2026-12-07 GB</td><td>团购中（十天）</td><td>zFrontier 团长帖；前作 Buckling 60 已截团（80 大配列版 2026-06 开团、11 月发货，归档记录）</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:buckling:start -->
+- 2026-12-08：建档：经 zFrontier 团长帖核实为个人团（团长 GOING），BK80 TKL 版 GB 开启。
+<!-- dynamics:buckling:end -->
 
 
 ---
