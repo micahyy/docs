@@ -24,6 +24,10 @@
 .keb-ph.s2{background:linear-gradient(135deg,#0e7490,#22d3ee)}
 .keb-ph.s3{background:linear-gradient(135deg,#92400e,#d97706)}
 .keb-qq{font-size:11px;font-weight:600;color:#a34a20;background:#FDE8E0;border-radius:6px;padding:3px 8px;align-self:flex-start;letter-spacing:.02em}
+.keb-brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:14px 0}
+.keb-brand{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;border:1px solid rgba(128,128,128,.25);border-radius:12px;background:rgba(128,128,128,.06);overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
+.keb-brand img{width:100%;height:100%;object-fit:contain;display:block}
+.keb-brand:hover{transform:translateY(-2px);border-color:#D9A441;box-shadow:0 6px 18px rgba(0,0,0,.1)}
 </style>
 
 > 顶部跟踪当前活跃的 **IC（意向征集）** 与 **GB（开团）** 项目；已截团 / 达标 / 取消的项目移入文末[截团归档](#截团归档)，确认品牌归属的进一步沉淀到下部品牌区产品档案。
@@ -120,13 +124,16 @@
 
 ## 品牌索引
 
-- [团况盘点（IC / GB）](#团况盘点（ic--gb）)
-- [截团归档](#截团归档)
-- [Swagkeys（韩国）](#swagkeys（韩国）)
-- [老周（vastlab 瓦斯特传媒 / DiMi Studio）](#老周（vastlab-瓦斯特传媒--dimi-studio）)
-- [KBDfans（中国·深圳）](#kbdfans（中国深圳）)
-- [Undefined Studio（"us"，疑似停运）](#undefined-studio（us疑似停运）)
-- [奶瓶外设工作室](#奶瓶外设工作室)
+<div class="keb-brands">
+<a class="keb-brand" href="#swagkeys（韩国）" title="Swagkeys（韩国）"><img src="/images/kebcircle/brands/swagkeys.png" alt="Swagkeys"></a>
+<a class="keb-brand" href="#kbdfans（中国深圳）" title="KBDfans（中国·深圳）"><img src="/images/kebcircle/brands/kbdfans.png" alt="KBDfans"></a>
+<a class="keb-brand" href="#owlab（ow-欧文）" title="OwLab（OW 欧文）"><img src="/images/kebcircle/brands/owlab.png" alt="OwLab"></a>
+<a class="keb-brand" href="#neo（qwertykeys-生态）" title="Neo（Qwertykeys 生态）"><img src="/images/kebcircle/brands/qwertykeys.png" alt="Neo Qwertykeys"></a>
+<a class="keb-brand" href="#matrix-lab（matrix）" title="Matrix Lab"><img src="/images/kebcircle/brands/matrix.png" alt="Matrix Lab"></a>
+<a class="keb-brand" href="#老周（vastlab-瓦斯特传媒--dimi-studio）" title="老周（vastlab / DiMi Studio）"><img src="/images/kebcircle/brands/laozhou.png" alt="老周工作室"></a>
+<a class="keb-brand" href="#undefined-studio（us疑似停运）" title="Undefined Studio（疑似停运）"><img src="/images/kebcircle/brands/undefined.png" alt="Undefined Studio"></a>
+<a class="keb-brand" href="#奶瓶外设工作室" title="奶瓶外设工作室"><img src="/images/kebcircle/brands/naiping.png" alt="奶瓶外设工作室"></a>
+</div>
 
 ---
 
