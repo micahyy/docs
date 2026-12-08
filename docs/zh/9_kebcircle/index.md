@@ -431,7 +431,7 @@
 
 <table>
   <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
-  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/J9q0ygv3KAvN" target="_blank"><strong>D.CR-8</strong></a></td><td>80% TKL（F13 / WK·WKL）铝套件，6063+红铜中框选配，Gasket/Top 双结构</td><td style="white-space:nowrap">2500 元以内</td><td style="white-space:nowrap">2026-12-02 GB</td><td>团购中</td><td>zFrontier GB 早鸟 88 人参团；成都 Meetup 实物展出；设计回顾帖 12-07 更新</td></tr>
+  <tr><td style="width:120px"><img src="/images/kebcircle/dcr8.jpg" width="110"></td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/J9q0ygv3KAvN" target="_blank"><strong>D.CR-8</strong></a></td><td>80% TKL（F13 / WK·WKL）铝套件，6063+红铜中框选配，Gasket/Top 双结构</td><td style="white-space:nowrap">2500 元以内</td><td style="white-space:nowrap">2026-12-02 GB</td><td>团购中</td><td>zFrontier GB 早鸟 88 人参团；成都 Meetup 实物展出；设计回顾帖 12-07 更新</td></tr>
 </table>
 
 ### 动态记录
