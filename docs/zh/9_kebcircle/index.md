@@ -106,6 +106,18 @@
 
 ---
 
+## 截团归档
+
+> 已截团 / 达标 / 终止的团项目先归档于此；确认品牌归属后移入对应品牌区产品档案（如 KBDfans 的 Chamber TKL 即为 GB 结束后转现货在售的归档样本）。
+
+<div class="keb-cards">
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02 · 88 人参团</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
+
+<a class="keb-card" href="https://geekhack.org/index.php?topic=127128.0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/purple.png" alt="GMK CYL Purple" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">GMK CYL Purple</span><span class="keb-desc">键帽 · MoQ reached 12-01</span><span class="keb-meta">geekhack · 待查（关联 Swagkeys 动态） · 12-01</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 已截团 · 11 月发货</span><span class="keb-meta">zFrontier · 6 月开团帖</span></a>
+</div>
+
+
 ## 品牌索引
 
 - [团况盘点（IC / GB）](#团况盘点（ic--gb）)
@@ -388,18 +400,6 @@
 - 2026-12-03：建档，信息待核实。
 <!-- dynamics:naiping:end -->
 
----
-
-## 截团归档
-
-> 已截团 / 达标 / 终止的团项目先归档于此；确认品牌归属后移入对应品牌区产品档案（如 KBDfans 的 Chamber TKL 即为 GB 结束后转现货在售的归档样本）。
-
-<div class="keb-cards">
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/EXX5GdjrmVX0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/dcr8.webp" alt="dcr8" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">D.CR-8 早鸟</span><span class="keb-desc">套件 · 【截团提醒】12-02 · 88 人参团</span><span class="keb-meta">zFrontier · 独立工作室（待建档） · 12-02</span></a>
-
-<a class="keb-card" href="https://geekhack.org/index.php?topic=127128.0" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/purple.png" alt="GMK CYL Purple" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">GMK CYL Purple</span><span class="keb-desc">键帽 · MoQ reached 12-01</span><span class="keb-meta">geekhack · 待查（关联 Swagkeys 动态） · 12-01</span></a>
-<a class="keb-card" href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/buckling80.webp" alt="buckling80" loading="lazy"><span class="keb-tag closed">截团</span><span class="keb-name">Buckling 80</span><span class="keb-desc">大配列 · 已截团 · 11 月发货</span><span class="keb-meta">zFrontier · 6 月开团帖</span></a>
-</div>
 
 ---
 
