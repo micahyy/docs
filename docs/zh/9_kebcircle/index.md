@@ -24,9 +24,14 @@
 .keb-ph.s2{background:linear-gradient(135deg,#0e7490,#22d3ee)}
 .keb-ph.s3{background:linear-gradient(135deg,#92400e,#d97706)}
 .keb-qq{font-size:11px;font-weight:600;color:#a34a20;background:#FDE8E0;border-radius:6px;padding:3px 8px;align-self:flex-start;letter-spacing:.02em}
-.keb-brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin:14px 0}
-.keb-brand{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;border:1px solid rgba(128,128,128,.25);border-radius:12px;background:rgba(128,128,128,.06);overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
-.keb-brand img{width:100%;height:100%;object-fit:contain;display:block}
+.keb-brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:12px;margin:14px 0}
+.keb-brand{display:flex;flex-direction:column;border:1px solid rgba(128,128,128,.25);border-radius:12px;background:rgba(128,128,128,.06);overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
+.keb-brand-logo{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;padding:10px;flex-shrink:0}
+.keb-brand-logo img{width:100%;height:100%;object-fit:contain;display:block}
+.keb-brand-ch{width:100%;border-collapse:collapse;border-top:1px solid rgba(128,128,128,.18);font-size:11px;line-height:1.5}
+.keb-brand-ch td{padding:2.5px 8px;vertical-align:top}
+.keb-brand-ch td:first-child{width:44px;color:rgba(128,128,128,.75);white-space:nowrap}
+.keb-brand-ch a{word-break:break-all}
 .keb-brand:hover{transform:translateY(-2px);border-color:#D9A441;box-shadow:0 6px 18px rgba(0,0,0,.1)}
 </style>
 
@@ -125,16 +130,87 @@
 ## 品牌索引
 
 <div class="keb-brands">
-<a class="keb-brand" href="#swagkeys（韩国）" title="Swagkeys（韩国）"><img src="/images/kebcircle/brands/swagkeys.png" alt="Swagkeys"></a>
-<a class="keb-brand" href="#kbdfans（中国深圳）" title="KBDfans（中国·深圳）"><img src="/images/kebcircle/brands/kbdfans.png" alt="KBDfans"></a>
-<a class="keb-brand" href="#owlab（ow-欧文）" title="OwLab（OW 欧文）"><img src="/images/kebcircle/brands/owlab.png" alt="OwLab"></a>
-<a class="keb-brand" href="#neo（qwertykeys-生态）" title="Neo（Qwertykeys 生态）"><img src="/images/kebcircle/brands/qwertykeys.png" alt="Neo Qwertykeys"></a>
-<a class="keb-brand" href="#matrix-lab（matrix）" title="Matrix Lab"><img src="/images/kebcircle/brands/matrix.png" alt="Matrix Lab"></a>
-<a class="keb-brand" href="#老周（vastlab-瓦斯特传媒--dimi-studio）" title="老周（vastlab / DiMi Studio）"><img src="/images/kebcircle/brands/laozhou.png" alt="老周工作室"></a>
-<a class="keb-brand" href="#undefined-studio（us疑似停运）" title="Undefined Studio（疑似停运）"><img src="/images/kebcircle/brands/undefined.png" alt="Undefined Studio"></a>
-<a class="keb-brand" href="#奶瓶外设工作室" title="奶瓶外设工作室"><img src="/images/kebcircle/brands/naiping.png" alt="奶瓶外设工作室"></a>
-<a class="keb-brand" href="#nnnexus-x-lab" title="NNNexus X Lab（D.CR-8）"><img src="/images/kebcircle/brands/nnnexus.png" alt="NNNexus X Lab"></a>
-<a class="keb-brand" href="#buckling-系列" title="Buckling 系列（个人团 GOING）"><img src="/images/kebcircle/brands/buckling.png" alt="Buckling"></a>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#swagkeys（韩国）" title="Swagkeys（韩国）"><img src="/images/kebcircle/brands/swagkeys.png" alt="Swagkeys" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>官网</td><td><a href="https://swagkeys.com" target="_blank" rel="noopener">swagkeys.com</a> / swagkey.kr</td></tr>
+<tr><td>社媒</td><td>Instagram · YouTube · SmartStore</td></tr>
+<tr><td>B站</td><td>官方账号（搬运打字音）</td></tr>
+<tr><td>QQ群</td><td>—</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#kbdfans（中国深圳）" title="KBDfans（中国·深圳）"><img src="/images/kebcircle/brands/kbdfans.png" alt="KBDfans" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>官网</td><td><a href="https://kbdfans.com" target="_blank" rel="noopener">kbdfans.com</a></td></tr>
+<tr><td>Discord</td><td><a href="https://discord.gg/kkzhGQw" target="_blank" rel="noopener">discord.gg/kkzhGQw</a></td></tr>
+<tr><td>社媒</td><td>Instagram · YouTube · Reddit</td></tr>
+<tr><td>QQ群</td><td>—</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#owlab（ow-欧文）" title="OwLab（OW 欧文）"><img src="/images/kebcircle/brands/owlab.png" alt="OwLab" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>经销</td><td><a href="https://www.qwertykeys.com" target="_blank" rel="noopener">qwertykeys.com</a>（海外总经销）</td></tr>
+<tr><td>Discord</td><td><a href="https://discord.gg/7wFQVqsF82" target="_blank" rel="noopener">官方服务器</a>（invite 见官方帖）</td></tr>
+<tr><td>国内</td><td>淘宝 / 微商（无官方店）</td></tr>
+<tr><td>QQ群</td><td>—</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#neo（qwertykeys-生态）" title="Neo（Qwertykeys 生态）"><img src="/images/kebcircle/brands/qwertykeys.png" alt="Neo Qwertykeys" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>官网</td><td><a href="https://www.qwertykeys.com" target="_blank" rel="noopener">qwertykeys.com</a></td></tr>
+<tr><td>Discord</td><td><a href="https://discord.gg/qwertykeys" target="_blank" rel="noopener">discord.gg/qwertykeys</a></td></tr>
+<tr><td>经销</td><td>Divinikey · Mechboards · UniKeys</td></tr>
+<tr><td>QQ群</td><td>—</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#matrix-lab（matrix）" title="Matrix Lab"><img src="/images/kebcircle/brands/matrix.png" alt="Matrix Lab" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>QQ群</td><td>21995019（官方老群）</td></tr>
+<tr><td>QQ群</td><td>517578297（2022 新群）</td></tr>
+<tr><td>官网</td><td><a href="https://www.matrixlab.store" target="_blank" rel="noopener">matrixlab.store</a></td></tr>
+<tr><td>Discord</td><td><a href="https://discord.gg/qjXXSBF" target="_blank" rel="noopener">discord.gg/qjXXSBF</a></td></tr>
+<tr><td>社媒</td><td>IG @matrixcccc · matrix-lab.cn</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#老周（vastlab-瓦斯特传媒--dimi-studio）" title="老周（vastlab / DiMi Studio）"><img src="/images/kebcircle/brands/laozhou.png" alt="老周工作室" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>QQ群</td><td>封闭开团群（群号不公开）</td></tr>
+<tr><td>国内</td><td>淘宝直售（Alice / 大头 / 68）</td></tr>
+<tr><td>海外</td><td>ELBoard 代理 · geekhack / eschit</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#undefined-studio（us疑似停运）" title="Undefined Studio（疑似停运）"><img src="/images/kebcircle/brands/undefined.png" alt="Undefined Studio" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>渠道</td><td>无公开渠道（疑似停运）</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#奶瓶外设工作室" title="奶瓶外设工作室"><img src="/images/kebcircle/brands/naiping.png" alt="奶瓶外设工作室" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>小红书</td><td>奶瓶外设（号 6922622632）</td></tr>
+<tr><td>淘宝</td><td>待确认</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#nnnexus-x-lab" title="NNNexus X Lab（D.CR-8）"><img src="/images/kebcircle/brands/nnnexus.png" alt="NNNexus X Lab" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>开团</td><td><a href="https://www.zfrontier.com/app/flow/J9q0ygv3KAvN" target="_blank" rel="noopener">zFrontier GB 帖</a></td></tr>
+<tr><td>QQ群</td><td>见 GB 帖公示车牌</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" href="#buckling-系列" title="Buckling 系列（个人团 GOING）"><img src="/images/kebcircle/brands/buckling.png" alt="Buckling" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>开团</td><td><a href="https://www.zfrontier.com/app/flow/JaYKjPrY5LK1" target="_blank" rel="noopener">zFrontier GB 帖</a></td></tr>
+<tr><td>表单</td><td>石墨表单（帖内公示）</td></tr>
+</table>
+</div>
 </div>
 
 ---
@@ -474,6 +550,7 @@
 - 新品牌收录标准：键圈活跃的工作室 / 品牌 / 团长，有可验证的公开信息来源。
 - geekhack 链接说明：GH 站点对未登录访客隐藏 IC/GB 板块，直接点开帖会显示「missing or off limits」错误页（形似 404）——链接本身有效，登录 geekhack 账号后可正常查看。
 - 更新前会自动执行一致性检查（GitHub main ↔ 线上站点），拉取最新内容后再写入，避免覆盖其他工具维护的页面。
+- 品牌索引卡下方为各品牌公开渠道速查：官网 / Discord / QQ 群等群号与邀请链接均取自官方帖（geekhack / zFrontier / 官网）公示，QQ 群号多为帖内车牌未官方认证，加群注意甄别风险；无公开渠道的品牌以"—"标注。
 
 <!-- circle-feed:start -->
 ## 圈动态
