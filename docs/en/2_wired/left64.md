@@ -23,22 +23,42 @@ CZMAO left64 (a35) · 65% layout, 64 keys · STM32F103 · wired only · QMK + VI
 
 - Port: Type-C (no cable included with the kit or PCB)
 - Power-on hint: RGB runs a red→green→blue self-test at boot — this is normal
-- Enter flash mode: press **Fn + `→`** (see §3), or click "Enter Bootloader" in the driver — a **`UF2BOOT`** USB drive appears
+- Enter flash mode: recommended to click "Enter Bootloader" in the driver's Functions page (see §3, §5) — a **`UF2BOOT`** USB drive appears
 - Mode switch: *N/A (single-mode, wired only)*
 
-## 3. Shortcuts / combo keys
+## 3. Shortcuts / combo keys (factory three-layer layout)
 
-`Fn` is the key on the bottom row between the right Alt and the Left arrow (hold to enter a momentary FN layer; release returns to the base layer). Default keys below — remap any of them in the driver:
+`Fn` is the key on the bottom row between the right Alt and the Left arrow. **Hold Fn to enter layer 1**; while on layer 1 press the key at the **right-Alt position** (`MO(2)`) to **momentarily enter layer 2** (lighting / system). Releasing everything returns to the base layer. Every key is remappable in the driver.
 
-| Combo | QMK keycode | Description | Notes |
-| :-- | :-- | :-- | :-- |
-| Fn + `Caps Lock` | RGB_TOG | Turn RGB on / off | Momentary layer |
-| Fn + `↑` | RM_NEXT | Next RGB effect | Cycles the 47 animations |
-| Fn + `Enter` | EE_CLR | Factory reset (clears keymaps/macros) | See §6 |
-| Fn + `→` | QK_BOOT | Enter Bootloader (mounts `UF2BOOT`) | Used to flash `.uf2` |
+### Layer 1 (hold Fn)
 
-- Brightness / hue / saturation (RGB_VAI / RGB_VAD / RGB_HUI / RGB_HUD / RGB_SAI / RGB_SAD) are unassigned by default — map them to convenient keys in the driver.
-- The driver's "Functions" menu also offers three actions: **Factory reset**, **NKRO on/off**, **Enter Bootloader**.
+| Physical key | QMK keycode | Description |
+| :-- | :-- | :-- |
+| Top row 1–0 / - = / Backspace | Esc · F1–F12 · Del | F-row + delete |
+| Q | `↑` | Up arrow |
+| A / S / D | `←` / `↓` / `→` | Left / Down / Right arrows |
+| P / `[` / `]` | Play·Pause / Vol − / Vol + | Media |
+| `,` / `.` | Previous / Next track | Media |
+| Left Win | `GU_TOGG` | Toggle Win-key lock |
+| Left Alt | `QK_LOCK` | Key lock |
+| Right Alt | `MO(2)` | Enter layer 2 (lighting / system, hold) |
+
+### Layer 2 (hold Fn + Right Alt)
+
+| Physical key | QMK keycode | Description |
+| :-- | :-- | :-- |
+| Esc | `EE_CLR` | Factory reset (clears keymaps / macros) |
+| Caps | `CL_TOGG` | Control / Caps-Lock toggle |
+| Left Shift | `RM_TOGG` | Turn RGB on / off |
+| Z | `RM_NEXT` | Next RGB effect (cycles the 47 animations) |
+| S / D / F / G | `RM_HUEU` / `RM_SATU` / `RM_VALU` / `RM_SPDU` | Hue + / Sat + / Val + / Speed + |
+| X / C / V / B | `RM_HUED` / `RM_SATD` / `RM_VALD` / `RM_SPDD` | Hue − / Sat − / Val − / Speed − |
+| N | `NK_TOGG` | Toggle NKRO / 6KRO |
+| Left Ctrl | `CG_TOGG` | Ctrl / Caps swap toggle |
+| Left Alt | `QK_BOOT` | Enter Bootloader (mounts `UF2BOOT`) |
+
+- While layer 1 is active the `Fn` key's LED lights up as a hint; when `Caps Lock` is on its two under-key LEDs (LED 28/29) turn white.
+- The driver's "Functions" menu also offers three one-click actions — easier than the key combos: **Factory reset**, **NKRO on/off**, **Enter Bootloader**.
 
 ## 4. Lighting
 
@@ -53,7 +73,7 @@ CZMAO left64 (a35) · 65% layout, 64 keys · STM32F103 · wired only · QMK + VI
 
 **How to flash (.uf2):**
 
-1. Press **Fn + `→`** to enter flash mode (or click "Enter Bootloader" in the driver);
+1. Enter flash mode: click "Enter Bootloader" in the driver's Functions page (or on the keyboard: hold Fn + Right Alt to reach layer 2, then press the `QK_BOOT` key at the layer-2 left-Alt position);
 2. A **`UF2BOOT`** USB drive appears on your computer;
 3. **Drag** the `.uf2` below onto the `UF2BOOT` drive — it writes and reboots automatically, nothing else to do.
 
@@ -63,10 +83,18 @@ Flashing the wrong file or interrupting midway will not brick the board: repeat 
 
 | File | Purpose | How to flash | Date | Size |
 | :-- | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_via_261210.uf2" download>czmao_a35_left64_via_261210.uf2</a> | **Routine update (recommended)**: app only, keeps the bootloader | Drag onto `UF2BOOT` | 2026-12-10 | 96 KB |
-| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_combined_261210.uf2" download>czmao_a35_left64_combined_261210.uf2</a> | Full image (16 KB bootloader + app): use if the bootloader was wiped | Drag onto `UF2BOOT` | 2026-12-10 | 256 KB |
-| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_combined_261210.bin" download>czmao_a35_left64_combined_261210.bin</a> | Raw image of the same full firmware | **ST-Link / SWD** at `0x08000000` | 2026-12-10 | 128 KB |
-| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_combined_261210.hex" download>czmao_a35_left64_combined_261210.hex</a> | Intel HEX form of the same full image | HEX-capable programmer / SWD | 2026-12-10 | 360 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_via_261210_v102.uf2" download>czmao_a35_left64_via_261210_v102.uf2</a> | **Routine update (recommended)**: app only, keeps the bootloader | Drag onto `UF2BOOT` | 2026-12-10 | 96 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_combined_261210_v102.uf2" download>czmao_a35_left64_combined_261210_v102.uf2</a> | Full image (16 KB bootloader + app): use if the bootloader was wiped | Drag onto `UF2BOOT` | 2026-12-10 | 256 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_combined_261210_v102.bin" download>czmao_a35_left64_combined_261210_v102.bin</a> | Raw image of the same full firmware | **ST-Link / SWD** at `0x08000000` | 2026-12-10 | 128 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/LEFT64/czmao_a35_left64_combined_261210_v102.hex" download>czmao_a35_left64_combined_261210_v102.hex</a> | Intel HEX form of the same full image | HEX-capable programmer / SWD | 2026-12-10 | 360 KB |
+
+### What changed on 2026-12-10 (firmware 1.0.2)
+
+- **Switched to the vendor factory three-layer keymap**: base layer (top-left Esc) + an Fn layer (F1–F12 / media / arrows / Win lock) + a lighting·system layer (per-channel RGB, NKRO, factory reset, enter Bootloader). See §3.
+- **Remapped the RGB keycodes to this QMK tree's names**: the shipped file's legacy `RGB_*` codes were replaced with `RM_TOGG / RM_NEXT / RM_HUEU.. / RM_SPDD`; builds with zero warnings.
+- **Added LED status indicators**: `Caps Lock` lights its two under-key LEDs (LED 28/29); being on Fn layer 1 lights the `Fn` key LED (LED 65).
+- **VIA "Functions" menu and the B13 power-on reset are kept**: factory reset / NKRO / enter-Bootloader buttons, driver recognition and LED power-on timing are unaffected.
+- **Firmware version 1.0.1 → 1.0.2**: cat uses this to offer the update.
 
 ### What changed on 2026-12-10 (firmware 1.0.1)
 
@@ -79,7 +107,7 @@ Flashing the wrong file or interrupting midway will not brick the board: repeat 
 
 ## 6. What happens after a factory reset
 
-Press **Fn + `Enter`**, or click "Factory reset" in the VIA/cat driver "Functions" page. The keyboard will: clear all custom keymaps → disconnect from USB for about half a second → reconnect. The driver page in your browser reconnects automatically — **no manual refresh needed**.
+On layer 2 press `EE_CLR` (Esc position), or click "Factory reset" in the VIA/cat driver "Functions" page. The keyboard will: clear all custom keymaps → disconnect from USB for about half a second → reconnect. The driver page in your browser reconnects automatically — **no manual refresh needed**.
 
 ## 7. Notes
 
@@ -92,9 +120,9 @@ Press **Fn + `Enter`**, or click "Factory reset" in the VIA/cat driver "Function
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| Dropping `.uf2` does nothing / won't boot | Not really in Bootloader | Press Fn + `→` again (or "Enter Bootloader" in the driver); confirm the `UF2BOOT` drive before dropping the file |
-| Lights off | RGB toggled off (RGB_TOG) or brightness 0 | Fn + `Caps Lock` to turn on; raise brightness in the driver |
-| Selecting an effect lights a different one | Old definition / old firmware | Update to the 1.0.1 (2026-12-10) firmware; definitions are synced on cat / via |
+| Dropping `.uf2` does nothing / won't boot | Not really in Bootloader | Click "Enter Bootloader" in the driver (or Fn + Right Alt into layer 2, then `QK_BOOT`); confirm the `UF2BOOT` drive before dropping the file |
+| Lights off | RGB toggled off (`RM_TOGG`) or brightness 0 | Fn + Right Alt into layer 2, press the Left-Shift position to turn on; raise brightness in the driver |
+| Selecting an effect lights a different one | Old definition / old firmware | Update to the 1.0.2 (2026-12-10) firmware; definitions are synced on cat / via |
 
 ## 9. Specifications
 
@@ -111,5 +139,5 @@ Press **Fn + `Enter`**, or click "Factory reset" in the VIA/cat driver "Function
 | Firmware | QMK | |
 | Driver | VIA (web) | cat.micah.vip / via.micah.vip |
 | USB ID | `0x7F89:0x4A35` | |
-| Device version | 1.0.1 | 2026-12-10 |
+| Device version | 1.0.2 | 2026-12-10 |
 | Open source | Yes | github-micahyy / gitee-CZMao |
