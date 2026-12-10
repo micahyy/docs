@@ -160,8 +160,7 @@ const config: any = {
         nav: [
           { text: '首页',        link: '/zh/' },
           { text: '键圈资源库',    link: '/zh/9_kebcircle/' },
-          { text: '单独PCB',     link: '/zh/1_PCB/g80_3000.html' },
-          { text: '成品键盘（有线）', link: '/zh/2_wired/DS17.html' },
+          { text: '有线单模', link: '/zh/2_wired/DS17.html' },
           { text: 'EC系列（静电容）', link: '/zh/7_EC/EC87.html' },
           { text: 'DZ系列无线蓝牙',  link: '/zh/3_DZ/DZ17.html' },
           { text: 'WCH三模',     link: '/zh/4_Tri-mode/4.2_dc22.html' },
@@ -186,18 +185,7 @@ const config: any = {
             ]
           },
           {
-            text: '单独PCB',
-            collapsed: false,
-            items: [
-              { text: 'G80-3000',    link: '/zh/1_PCB/g80_3000' },
-              { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' },
-              { text: 'G613-108', link: '/zh/1_PCB/G613-108' },
-              { text: 'Rush60(8K回报率)',     link: '/zh/2_wired/gh60_8K' },
-              { text: 'Rush68(8K回报率)',     link: '/zh/2_wired/RUSH68' }
-            ]
-          },
-          {
-            text: '成品键盘（有线）',
+            text: '有线单模',
             collapsed: false,
             items: [
               { text: 'DS17',     link: '/zh/2_wired/DS17' },
@@ -205,8 +193,13 @@ const config: any = {
               { text: 'DS22',     link: '/zh/2_wired/DS22' },
               { text: 'left64（65%）', link: '/zh/2_wired/left64' },
               { text: 'Gamer', link: '/zh/2_wired/gamer' },
+              { text: 'Rush60(8K回报率)',     link: '/zh/2_wired/gh60_8K' },
+              { text: 'Rush68(8K回报率)',     link: '/zh/2_wired/RUSH68' },
               { text: 'DS21 四旋钮（b70）', link: '/zh/1_PCB/b70_ds21_encoder' },
-              { text: 'DS34 v2（b23）',     link: '/zh/1_PCB/b23_ds34_v2' }
+              { text: 'DS34 v2（b23）',     link: '/zh/1_PCB/b23_ds34_v2' },
+              { text: 'G80-3000',    link: '/zh/1_PCB/g80_3000' },
+              { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' },
+              { text: 'G613-108', link: '/zh/1_PCB/G613-108' }
             ]
           },
           {
@@ -290,8 +283,7 @@ const config: any = {
 
         nav: [
           { text: 'Home',     link: '/en/' },
-          { text: 'PCB',      link: '/en/1_PCB/g80_3000.html' },
-          { text: 'Wired',    link: '/en/2_wired/DS17.html' },
+          { text: 'Wired (Single-mode)', link: '/en/2_wired/DS17.html' },
           { text: 'EC',       link: '/en/7_EC/EC87.html' },
           { text: 'DZ',       link: '/en/3_DZ/DZ17.html' },
           { text: 'Tri-mode', link: '/en/4_Tri-mode/4.2_dc22.html' },
@@ -344,17 +336,7 @@ const config: any = {
         // omitted so it never 404s.
         sidebar: [
           {
-            text: 'PCB Designs (Board Only)',
-            collapsed: false,
-            items: [
-              { text: 'G80-3000', link: '/en/1_PCB/g80_3000' },
-              { text: 'Ow_vento 8K', link: '/en/1_PCB/Ow_vento_8K' },
-              { text: 'Rush60', link: '/en/2_wired/gh60_8K' },
-              { text: 'Rush68', link: '/en/2_wired/RUSH68' }
-            ]
-          },
-          {
-            text: 'Wired Keyboards (Prebuilt)',
+            text: 'Wired (Single-mode)',
             collapsed: false,
             items: [
               { text: 'DS17', link: '/en/2_wired/DS17' },
@@ -362,8 +344,12 @@ const config: any = {
               { text: 'DS22', link: '/en/2_wired/DS22' },
               { text: 'left64 (65%)', link: '/en/2_wired/left64' },
               { text: 'Gamer', link: '/en/2_wired/gamer' },
+              { text: 'Rush60', link: '/en/2_wired/gh60_8K' },
+              { text: 'Rush68', link: '/en/2_wired/RUSH68' },
               { text: 'DS21 4-Knob (b70)', link: '/en/1_PCB/b70_ds21_encoder' },
-              { text: 'DS34 v2 (b23)', link: '/en/1_PCB/b23_ds34_v2' }
+              { text: 'DS34 v2 (b23)', link: '/en/1_PCB/b23_ds34_v2' },
+              { text: 'G80-3000', link: '/en/1_PCB/g80_3000' },
+              { text: 'Ow_vento 8K', link: '/en/1_PCB/Ow_vento_8K' }
             ]
           },
           {
