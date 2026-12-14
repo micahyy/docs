@@ -24,7 +24,9 @@
 .keb-ph.s2{background:linear-gradient(135deg,#0e7490,#22d3ee)}
 .keb-ph.s3{background:linear-gradient(135deg,#92400e,#d97706)}
 .keb-qq{font-size:11px;font-weight:600;color:#a34a20;background:#FDE8E0;border-radius:6px;padding:3px 8px;align-self:flex-start;letter-spacing:.02em}
-.keb-brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:12px;margin:14px 0}
+.keb-brands{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0}
+@media (max-width:1100px){.keb-brands{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.keb-brands{grid-template-columns:repeat(2,1fr)}}
 .keb-brand{display:flex;flex-direction:column;border:1px solid rgba(128,128,128,.25);border-radius:12px;background:rgba(128,128,128,.06);overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s}
 .keb-brand-logo{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;padding:10px;flex-shrink:0}
 .keb-brand-logo img{width:100%;height:100%;object-fit:contain;display:block}
