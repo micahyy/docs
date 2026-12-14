@@ -260,6 +260,7 @@
 
 ### 动态记录
 <!-- dynamics:swagkeys:start -->
+- 2026-12-14：[Prebuilt & Custom Mechanical Keyboards Store in Australia | Keebz N Cables](https://keebzncables.com)
 - 2026-12-08：[[IC] GMK Knight](https://geekhack.org/index.php?topic=126906.0)
 - 2026-12-14：[Mino Keys | Custom Mechanical Keyboards, Switches & Keycaps — Canada](https://minokeys.com)
 - 2026-12-12：[Venta al por mayor rey teclado mecánico-Compra los mejores rey teclado mecáni...](https://spanish.alibaba.com/wholesale/king-mechanical-keyboard.html)
@@ -338,7 +339,7 @@
 
 ### 动态记录
 <!-- dynamics:kbdfans:start -->
-- 2026-12-12：[「GB」TOFULL 键盘套件](https://www.zfrontier.com/app/flow/ZGVVGlX5qAaX)
+- 2026-12-12：[「GB」TOFULL 键盘套件（预计3月出货）](https://www.zfrontier.com/app/flow/ZGVVGlX5qAaX)
 - 2026-12-11：[[GB] Smurve80 | 真曲面 · 特制电磁阀 · 三模](https://www.zfrontier.com/app/flow/NMLYNpbBXaok)
 - 2026-12-14：[「GB」GMK CYL Arcade 键帽](https://m.zfrontier.com/app/flow/z950vzRdoB58)
 - 2026-12-14：[KBDfans – KBDfans® Mechanical Keyboards Store](https://kbdfans.com/?sacode=37mumr)
@@ -445,6 +446,7 @@
 
 ### 动态记录
 <!-- dynamics:neo:start -->
+- 2026-12-13：[磁轴快人一步-淘宝逛一逛](https://guangtao.taobao.com/topic-187100924.html)
 - 2026-12-14：[KeyPro | ร้าน Mechanical Keyboard, Keycap, Switch และอุปกรณ์คีย์บอร์ด – Keypro](https://keyprokb.com/)
 - 2026-12-14：[MonacoKeys – Mechanische Tastaturen, Keycaps & Switches](https://monacokeys.de/?srsltid=AfmBOorWhsR38YkSekeTS-FBeAKzMlOOTAKkXfTZA6lMjq0vuwps03yd)
 - 2026-12-08：[Neo75 Cu (FINAL STOCK) – Qwertykeys](https://www.qwertykeys.com/products/neo75cu?srsltid=AfmBOorlbGsEalh0pVmDCYCXgLftpLp7SxJ1C3s7Z4BSnpyei78sCKUE)
@@ -597,6 +599,7 @@
 
 ### 动态记录
 <!-- dynamics:circle:start -->
+- 2026-12-14：[【GB】万象开源，雨之序章—Rainy75 V2](https://www.zfrontier.com/app/flow/OldvXdYqZ63w)
 - 2026-12-09：[[IC] RHINO60 Custom Keyboard - JACKY DESIGN](https://geekhack.org/index.php?topic=127131.new%3Btopicseen)
 - 2026-12-13：[情报](https://www.zfrontier.com/app/tag/2007)
 - 2026-12-13：[罗技g810机械键盘-罗技g810机械键盘促销价格、罗技g810机械键盘品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/1ccbefc0324ac8954a5a24461e2007bd5d150e954210c6bbcb963bf7dfce0832.html)
@@ -620,7 +623,6 @@
 - 2026-12-14：[MYKB | zFrontier 装备前线](https://www.zfrontier.com/mykb/editor)
 - 2026-12-13：[[选色 & GB预告] Horizon TKL](https://www.zfrontier.com/app/flow/PlR9qmzxRPO1)
 - 2026-12-14：[Grand TKL 客制化机械键盘套件](https://www.zfrontier.com/app/mch/oepby9k4aVaP)
-- 2026-12-13：[【GB】Dock77团购延期公告](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
 - 2026-12-13：[[GB] Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr)
 - 2026-12-12：[[GB]VisionDN87 套件|机械/磁轴](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj)
 - 2026-12-13：[【GB】FOXORA Sunday 98|全铝三模98配列|9.4 20:00正式开团](https://www.zfrontier.com/app/flow/rEW81qQly7B3)
@@ -628,7 +630,7 @@
 - 2026-12-14：[【GB】再一次的初见——1TAP R60](https://m.zfrontier.com/app/flow/ZNvbjBLa9E0y)
 - 2026-12-13：[【GB】DIFFUSE 方向键|阳极版截团 & 喷涂定制版开启](https://www.zfrontier.com/app/flow/6AmBXRjJV7V6)
 - 2026-12-13：[「GB」Chamber TKL键盘套件](https://www.zfrontier.com/app/flow/JVMWP7XAWPpg)
-- 2026-12-12：[【GB现货团】折纸100 大配列套件](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
+- 2026-12-12：[【GB现货团】折纸100 大配列套件（截团 10-07 · 预计10月底出货）](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
 - 2026-12-12：[桌面部落 VINTEM75 三模机械键盘套件](https://www.zfrontier.com/app/eqp/RwxeGLoy5DO1)
 - 2026-12-10：[【GB】关键状态|白色原型机 WHITE PROTOTYPE](https://www.zfrontier.com/app/flow/B80JBQZNQ3w8)
 - 2026-12-11：[【GB】Dimension tkl —— 在另一个次元重逢](https://www.zfrontier.com/app/flow/ggqQMod1ONwy)
@@ -882,7 +884,7 @@
 - 2026-12-03：[【GB 团购开启】Linedge 65% - 圆润时代的锐利异类](https://www.zfrontier.com/app/flow/Yy8VABwAoZ01)
 - 2026-11-30：[[选色 & GB预告] Horizon TKL](https://www.zfrontier.com/app/flow/PlR9qmzxRPO1)
 - 2026-12-02：[【GB】Dock77团购延期公告](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
-- 2026-11-28：[【GB现货团】折纸100 大配列套件](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
+- 2026-11-28：[【GB现货团】折纸100 大配列套件（截团 10-07 · 预计10月底出货）](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
 - 2026-12-03：[[GB] Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr)
 - 2026-11-29：[Milkyway MASS 80](https://m.zfrontier.com/app/eqp/flows/0Bx1G5zYveeY)
 - 2026-11-30：[【GB】Syrin TKL 准现货发售](https://m.zfrontier.com/app/flow/xW6BVXqmA9lp)
@@ -970,6 +972,11 @@
 - 2026-12-03：[Contact us](https://keycaplendar.com/contact)
 - 2026-12-03：[Discover features](https://keycaplendar.com/image)
 - 2026-12-03：资源库初版上线。本周圈层动态详见周报存档。
+
+<details class="keb-archive"><summary>已归档（1）</summary>
+
+- 2026-12-13：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
+</details>
 <!-- dynamics:circle:end -->
 <!-- circle-feed:end -->
 
