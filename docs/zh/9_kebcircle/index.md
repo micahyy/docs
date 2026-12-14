@@ -42,6 +42,8 @@
 .vp-doc h3 + ul li:hover{max-width:640px;white-space:normal;border-color:#D9A441;background:rgba(217,164,65,.08)}
 .vp-doc h3 + ul li a{color:#5a554d;text-decoration:none;font-size:11.5px}
 .vp-doc h3 + ul li a:hover{color:#a87b1f}
+.keb-archive{margin-top:8px}
+.keb-archive summary{font-size:12px;color:#999;cursor:pointer}
 </style>
 
 > 顶部跟踪当前活跃的 **IC（意向征集）** 与 **GB（开团）** 项目；已截团 / 达标 / 取消的项目移入文末[截团归档](#截团归档)，确认品牌归属的进一步沉淀到下部品牌区产品档案。
@@ -443,6 +445,8 @@
 
 ### 动态记录
 <!-- dynamics:neo:start -->
+- 2026-12-14：[KeyPro | ร้าน Mechanical Keyboard, Keycap, Switch และอุปกรณ์คีย์บอร์ด – Keypro](https://keyprokb.com/)
+- 2026-12-14：[MonacoKeys – Mechanische Tastaturen, Keycaps & Switches](https://monacokeys.de/?srsltid=AfmBOorWhsR38YkSekeTS-FBeAKzMlOOTAKkXfTZA6lMjq0vuwps03yd)
 - 2026-12-08：[Neo75 Cu (FINAL STOCK) – Qwertykeys](https://www.qwertykeys.com/products/neo75cu?srsltid=AfmBOorlbGsEalh0pVmDCYCXgLftpLp7SxJ1C3s7Z4BSnpyei78sCKUE)
 - 2026-12-08：[客制化键盘现货 - Top 100件客制化键盘现货 - 2026年10月更新 - 淘宝Taobao|天猫Tmall](https://www.taobao.com/list/product/%E5%AE%A2%E5%88%B6%E5%8C%96%E9%94%AE%E7%9B%98%E7%8E%B0%E8%B4%A7.htm?sort=sales-des)
 - 2026-12-03：[码农静音键盘-淘宝逛一逛](https://guangtao.taobao.com/topic-196866448.html)
@@ -593,6 +597,19 @@
 
 ### 动态记录
 <!-- dynamics:circle:start -->
+- 2026-12-09：[[IC] RHINO60 Custom Keyboard - JACKY DESIGN](https://geekhack.org/index.php?topic=127131.new%3Btopicseen)
+- 2026-12-13：[情报](https://www.zfrontier.com/app/tag/2007)
+- 2026-12-13：[罗技g810机械键盘-罗技g810机械键盘促销价格、罗技g810机械键盘品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/1ccbefc0324ac8954a5a24461e2007bd5d150e954210c6bbcb963bf7dfce0832.html)
+- 2026-12-14：[IQUNIX镂空铝壳键盘-IQUNIX镂空铝壳键盘促销价格、IQUNIX镂空铝壳键盘品牌 - 淘宝](https://guangtao.taobao.com/product-933eb3e89e4f53bf4896b3fdae8f73f79a2bc53885dd0e8f2cc2700f01158d1f.html)
+- 2026-12-14：[宝可梦联名键盘-宝可梦联名键盘促销价格、宝可梦联名键盘品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/bd1e7ddffb782b21d70f99149960cdca3656010f16f1b9653d848ecd9026042d.html)
+- 2026-12-14：[WOOTING60HE游戏键盘-WOOTING60HE游戏键盘促销价格、WOOTING60HE游戏键盘品牌 - 淘宝](https://guangtao.taobao.com/product-af339aaa1d903a2cd814f4ffcfa40e73c9a765a0bc3c3c7a10a6c98bb343e440.html)
+- 2026-12-13：[Venta al por mayor rey teclado mecánico-Compra los mejores rey teclado mecáni...](https://spanish.alibaba.com/wholesale/king-mechanical-keyboard.html)
+- 2026-12-10：[Grossiste clavier filaire-Acheter les meilleurs clavier filaire lots de la Ch...](https://french.alibaba.com/wholesale/wired-keyboard_4.html)
+- 2026-12-10：[2026机械键盘批发采购, 2026机械键盘供应商和批发商 - Alibaba](https://chinese.alibaba.com/g/2026-mechanical-keyboard.html)
+- 2026-12-12：[外设硬件 NGA玩家社区 NGA玩家社区](https://bbs.nga.cn/thread.php?fid=773&nounion=1&order_by=postdatedesc&page=2)
+- 2026-12-14：[archive](https://kbd.news/archive/)
+- 2026-12-14：[switches](https://kbd.news/switch/)
+- 2026-12-14：[review](https://kbd.news/column/review/)
 - 2026-12-07：[IC开启炫彩缤纷COLORS 104% (配列通关计划)](https://www.zfrontier.com/app/flow/kwZoqPZXJQMv)
 - 2026-12-09：[[IC] iNN Annex 1 Katina TKL](https://www.zfrontier.com/app/flow/vyPNl5qbZqQL)
 - 2026-12-12：[从0.01到MelGeek|磁轴之前，那些被时间掩埋的客制化往事](https://www.zfrontier.com/app/flow/L8kgY3YqMaGK)
@@ -671,7 +688,7 @@
 - 2026-12-14：[哔哩哔哩AKKO 初音未来演唱会联名三模键盘无线蓝牙电竞办公通用-淘宝网](https://pcdetail.taobao.com/L2tLdE5Pcm1TK0hQQ3ozTDZ1VDhBUT09.html)
 - 2026-12-14：[动漫二次元机械键盘-动漫二次元机械键盘促销价格、动漫二次元机械键盘品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/f3716868c0f642fec12ca818191190e11a1e1ed62be6c01927aeb29ab261c4b9.html)
 - 2026-12-12：[【IC】Kurisu TKL](https://www.zfrontier.com/app/flow/q5NKqbYxog3x)
-- 2026-12-11：[【IC】彩虹糖键帽即将开团 1.8mm加厚pbt](https://www.zfrontier.com/app/flow/adlRGN5oMXpE)
+- 2026-12-11：[【IC】彩虹糖键帽即将开团 1.8mm加厚pbt（开团 01-08）](https://www.zfrontier.com/app/flow/adlRGN5oMXpE)
 - 2026-12-08：[Twin双生键盘](https://www.zfrontier.com/app/eqp/0E8Wa4Ne349g)
 - 2026-12-09：[【IC】Ripple/涟漪 & 60% 机械套件/可替换门牙](https://www.zfrontier.com/app/flow/qEr7ldZKpx3x)
 - 2026-12-09：[[IC] GMK Wavez R2](https://geekhack.org/index.php?topic=127382.msg3221188)
