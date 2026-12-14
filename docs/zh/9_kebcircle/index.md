@@ -211,6 +211,14 @@
 <tr><td>表单</td><td>石墨表单（帖内公示）</td></tr>
 </table>
 </div>
+<div class="keb-brand">
+<a class="keb-brand-logo" title="鱼香的外设事务所"><img src="/images/kebcircle/brands/yuxiang.svg" alt="鱼香的外设事务所" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>QQ群</td><td>850515292</td></tr>
+<tr><td>闲鱼</td><td>鱼香的外设事务所（二手剪线键盘）</td></tr>
+<tr><td>主营</td><td>鱼香的机箱（自制）</td></tr>
+</table>
+</div>
 </div>
 
 ---
