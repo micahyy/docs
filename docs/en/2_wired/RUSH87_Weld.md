@@ -1,0 +1,75 @@
+# Rush87-Weld
+
+[QQ Group]
+
+    677654482
+
+## 2. Specifications
+
+| Item          | Value        | Note                                                  |
+| ------------- | ------------ | ----------------------------------------------------- |
+| Layout        | TKL full size | Top F-row has 12 / 13 key footprints, see section 4    |
+| MCU           | AT32F405     | LQFP64, STM32F405 pin compatible                       |
+| Polling       | 8 kHz        | USB OTG-HS, bInterval=1                                |
+| Latency       | 0.125 ms     |                                                        |
+| N-Key Rollover| Supported    | Toggle on the driver "Features" page, USB only          |
+| Lighting      | None         | No WS2812 on board; only Caps Lock / Scroll Lock LEDs   |
+| Connector     | Type-C       |                                                        |
+| Mode          | Wired only   | No BT / 2.4G                                           |
+| Remappable    | Yes          | 4 layers, saved on device                              |
+| Driver name   | Rush87-Weld  | VID 0x4A17 / PID 0x4A87                                |
+
+## 3. Shortcuts (factory keymap)
+
+There are two Fn keys: the one right of Right Shift, and the one between Right Alt
+and Right Ctrl in the bottom row.
+
+| Shortcut               | Function                 | Note                    |
+| ---------------------- | ------------------------ | ----------------------- |
+| FN + F1 / F2           | Screen brightness down / up |                      |
+| FN + F4                | My Computer              |                         |
+| FN + F5                | Media select             |                         |
+| FN + F6 / F7 / F8      | Previous / Play-Pause / Next |                     |
+| FN + F10 / F11 / F12   | Mute / Volume down / Volume up |                 |
+| FN + top-right column  | Calculator               | the F13 position        |
+| FN + ScrLk             | Enter bootloader         | same as the driver button |
+| FN + Up Left Down Right | Arrow keys              | arrows keep their function on both layers |
+
+No lighting shortcuts exist because the board has no lighting. Bind any spare key to a
+media, system or layer key in the driver if you need more.
+
+## 4. Two F-row variants
+
+The top F-row is built from two overlapping footprints on the PCB:
+
+- 13-key variant: F1~F13. Switch the layout option to "F13" in the driver, otherwise the
+  right-most key (matrix 0,13) is not drawn.
+- 12-key variant: F1~F12, where matrix 0,9 is its F8.
+
+One matrix position can only carry one keycode; the factory keymap follows the 13-key
+variant. With the 12-key variant just remap the few affected keys in the driver - it is
+saved on the device.
+
+## 5. Driver
+
+No JSON file is needed with the online drivers:
+
+[cat.micah.vip](https://cat.micah.vip/) (recommended)
+
+[via.micah.vip](https://via.micah.vip/)
+
+[micahyy.github.io](https://micahyy.github.io/) (overseas)
+
+The driver "Features" page exposes: N-Key Rollover toggle, Factory reset, Enter Bootloader.
+
+With the official VIA app, download the JSON definition (keyboard name Rush87-Weld) and
+follow the VIA guide.
+
+## 6. Flashing
+
+- Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
+  `czmao_rush87_weld_via_<date>.uf2` into it
+- Or click "Enter Bootloader" on the driver "Features" page, same result
+- For a full image including the bootloader, flash `ba_czmao_rush87_weld_combined_<date>.hex`
+  with a programmer
+- Firmware updates keep your keymap and settings; only "Factory reset" clears them
