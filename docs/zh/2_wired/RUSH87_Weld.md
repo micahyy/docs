@@ -75,3 +75,9 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 | :-- | :-- | :-- | :-- |
 | <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_261217.uf2" download>czmao_rush87_weld_via_261217.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-17 | 52 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA 键位定义（键盘名 Rush87-Weld），在线驱动不需要 | 2026-12-17 | 7.6 KB |
+
+## 8.适配外壳
+
+| 外壳 | 状态 |
+| :-- | :-- |
+| Seal80 | 已验证 |
