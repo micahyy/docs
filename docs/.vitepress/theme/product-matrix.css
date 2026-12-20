@@ -281,6 +281,30 @@ html.dark .vp-doc .czm-matrix .czm-tag.czm-tag-clear {
 .vp-doc .czm-matrix td.czm-product.czm-status-clear { background: rgba(234, 88, 12, 0.08); }
 html.dark .vp-doc .czm-matrix td.czm-product.czm-status-clear { background: rgba(251, 146, 60, 0.10); }
 
+/* "已开源"标签：蓝色 */
+.vp-doc .czm-matrix .czm-tag.czm-tag-open {
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.12);
+}
+html.dark .vp-doc .czm-matrix .czm-tag.czm-tag-open {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.16);
+}
+.vp-doc .czm-matrix td.czm-product.czm-status-open { background: rgba(37, 99, 235, 0.06); }
+html.dark .vp-doc .czm-matrix td.czm-product.czm-status-open { background: rgba(96, 165, 250, 0.08); }
+
+/* "验证中"标签：紫色 */
+.vp-doc .czm-matrix .czm-tag.czm-tag-verify {
+  color: #7c3aed;
+  background: rgba(124, 58, 237, 0.12);
+}
+html.dark .vp-doc .czm-matrix .czm-tag.czm-tag-verify {
+  color: #a78bfa;
+  background: rgba(167, 139, 250, 0.16);
+}
+.vp-doc .czm-matrix td.czm-product.czm-status-verify { background: rgba(124, 58, 237, 0.06); }
+html.dark .vp-doc .czm-matrix td.czm-product.czm-status-verify { background: rgba(167, 139, 250, 0.08); }
+
 /* 套餐演示表：包含项打勾，绿底深绿字醒目 */
 .vp-doc .czm-matrix tr.czm-spec td.czm-check {
   color: #15803d;

@@ -105,7 +105,7 @@
     </tr>
     <tr>
       <td class="czm-layout">21键</td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-verify">DS21Lite<br><span class="czm-tag czm-tag-verify">验证中</span></td>
       <td class="czm-product czm-status-clear">DS21 四旋钮<br><a class="czm-pill" href="/zh/1_PCB/b70_ds21_encoder">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=913166788743" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-clear">清仓</span></td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -116,7 +116,7 @@
     </tr>
     <tr>
       <td class="czm-layout">22键</td>
-      <td class="czm-product czm-status-dev">DS22Lite<br><span class="czm-tag czm-tag-wip">开发中</span></td>
+      <td class="czm-product czm-status-open">DS22Lite<br><span class="czm-tag czm-tag-open">已开源</span></td>
       <td class="czm-product czm-status-sale">DS22<br><a class="czm-pill" href="/zh/2_wired/DS22">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=786180422801" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
