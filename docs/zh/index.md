@@ -213,7 +213,7 @@
       <td class="czm-empty">—</td>
       <td class="czm-product czm-status-dev">RUSH87-TL<br><span class="czm-tag czm-tag-dev">开发中</span></td>
       <td class="czm-empty">—</td>
-      <td class="czm-product czm-status-sale">DZ87<br><a class="czm-pill" href="/zh/3_DZ/DZ87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=962342017714" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
+      <td class="czm-product czm-status-sale">DZ87-TL<br><a class="czm-pill" href="/zh/3_DZ/DZ87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=962342017714" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
     </tr>
     <tr>
       <td class="czm-axis">100%</td>
