@@ -67,14 +67,11 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 
 - 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_261217.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
-- 空芯片或引导被误擦时，用下表整包 `ba_czmao_rush87_weld_combined_261217.hex` 走烧录器 / SWD
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
 
 ## 7.固件下载
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_261217.uf2" download>czmao_rush87_weld_via_261217.uf2</a> | **日常升级（推荐）**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-17 | 52 KB |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/ba_czmao_rush87_weld_combined_261217.hex" download>ba_czmao_rush87_weld_combined_261217.hex</a> | 整包镜像（引导 + 应用）：空芯片或引导被误擦时用，烧录器 / SWD 烧到 `0x08000000` | 2026-12-17 | 720 KB |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_boot_261217.hex" download>czmao_rush87_weld_boot_261217.hex</a> | 只有 UF2 引导，单独重写引导时才用 | 2026-12-17 | 38 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_261217.uf2" download>czmao_rush87_weld_via_261217.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-17 | 52 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA 键位定义（键盘名 Rush87-Weld），在线驱动不需要 | 2026-12-17 | 7.6 KB |
