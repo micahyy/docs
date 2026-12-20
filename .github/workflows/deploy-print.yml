@@ -32,10 +32,10 @@ jobs:
       - name: Upload build to staging directory
         uses: appleboy/scp-action@v1
         with:
-          host:     ${{ secrets.HOST }}
+          host:     8.159.143.134
           username: ${{ secrets.USERNAME }}
-          port:     ${{ secrets.PORT }}
-          key:      ${{ secrets.KEY }}
+          port:     22
+          password: ${{ secrets.PASSWORD }}
           source:   "./docs/.vitepress/dist-print/*"
           target:   "/tmp/print_staging"
           strip_components: 3
@@ -44,10 +44,10 @@ jobs:
       - name: Sync build to live directory
         uses: appleboy/ssh-action@v1
         with:
-          host:     ${{ secrets.HOST }}
+          host:     8.159.143.134
           username: ${{ secrets.USERNAME }}
-          port:     ${{ secrets.PORT }}
-          key:      ${{ secrets.KEY }}
+          port:     22
+          password: ${{ secrets.PASSWORD }}
           script_stop: true
           script: |
             set -eu
