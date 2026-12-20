@@ -63,13 +63,24 @@ No JSON file is needed with the online drivers:
 The driver "Features" page exposes: N-Key Rollover toggle, Factory reset, Enter Bootloader.
 
 With the official VIA app, download the JSON definition (keyboard name Rush87-Weld) and
-follow the VIA guide.
+follow the VIA guide:
+
+<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> (2026-12-17, 7.6 KB)
 
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_weld_via_<date>.uf2` into it
+  `czmao_rush87_weld_via_261217.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
-- For a full image including the bootloader, flash `ba_czmao_rush87_weld_combined_<date>.hex`
-  with a programmer
+- For an empty chip or a wiped bootloader, flash `ba_czmao_rush87_weld_combined_261217.hex`
+  with a programmer / SWD
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
+
+## 7. Firmware downloads
+
+| File | Purpose | Date | Size |
+| :-- | :-- | :-- | :-- |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_261217.uf2" download>czmao_rush87_weld_via_261217.uf2</a> | **Regular upgrade (recommended)**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-17 | 52 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/ba_czmao_rush87_weld_combined_261217.hex" download>ba_czmao_rush87_weld_combined_261217.hex</a> | Full image (bootloader + app) for an empty chip or a wiped bootloader; flash at `0x08000000` with a programmer / SWD | 2026-12-17 | 720 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_boot_261217.hex" download>czmao_rush87_weld_boot_261217.hex</a> | Bootloader only, used when the bootloader alone has to be rewritten | 2026-12-17 | 38 KB |
+| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA keymap definition (keyboard name Rush87-Weld); not needed with the online drivers | 2026-12-17 | 7.6 KB |
