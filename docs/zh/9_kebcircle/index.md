@@ -90,6 +90,7 @@
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/O5akVYxanVq3" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/kbs_oinn65.webp" alt="kbs_oinn65" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">KBS OINN 65</span><span class="keb-desc">键帽 · 团购进行中</span><span class="keb-meta">KBS · 12-03</span></a>
 <a class="keb-card" href="https://unikeyboards.com/products/qwertykeys-qk65-mk3-custom-mechanical-keyboard" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/qk65_mk3.jpg" alt="qk65_mk3" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">QK65 Mk3</span><span class="keb-desc">65% · GB 至 12-19（详见 Neo 区）</span><span class="keb-meta">Qwertykeys · 12-03</span></a>
 <a class="keb-card" href="https://www.zfrontier.com/app/flow/JVMWP7XAWPpg" target="_blank" rel="noopener"><img class="keb-img" src="/images/kebcircle/cards/kbdfans_multi.jpg" alt="kbdfans_multi" loading="lazy"><span class="keb-tag gb">gb</span><span class="keb-name">KBDfans 多团进行</span><span class="keb-desc">Chamber TKL / TOFU TKL R2 / Agar micro（详见 KBDfans 区）</span><span class="keb-meta">KBDfans · 12-02</span></a>
+<a class="keb-card" href="https://www.zfrontier.com/app/flow/pvLvVAvRKnjd" target="_blank" rel="noopener"><span class="keb-ph s1">EM60</span><span class="keb-tag gb">gb</span><span class="keb-name">EM60 R2 / EM65</span><span class="keb-desc">静电容套件 · 早鸟团进行中 · V2 轴座可选</span><span class="keb-meta">MetaKeebs · 12-19</span></a>
 </div>
 
 ---
@@ -195,6 +196,15 @@
 <tr><td>QQ群</td><td>850515292</td></tr>
 <tr><td>闲鱼</td><td>鱼香的外设事务所（二手剪线键盘）</td></tr>
 <tr><td>主营</td><td>鱼香的机箱（自制）</td></tr>
+</table>
+</div>
+<div class="keb-brand">
+<a class="keb-brand-logo" title="MetaKeebs（静电容生态）"><img src="/images/kebcircle/brands/metakeebs.svg" alt="MetaKeebs" loading="lazy"></a>
+<table class="keb-brand-ch">
+<tr><td>QQ群</td><td>1035609046（加群等表单）</td></tr>
+<tr><td>主营</td><td>MetaPulse 静电容生态（PCB/推杆/轴座/胶碗 RS·BS）· EM60% 套件</td></tr>
+<tr><td>动态</td><td><a href="https://www.zfrontier.com/app/flow/ryK3qrBaP3E8" target="_blank" rel="noopener">EM60% IC</a> · <a href="https://www.zfrontier.com/app/flow/pvLvVAvRKnjd" target="_blank" rel="noopener">EM60 R2/EM65 早鸟团</a></td></tr>
+<tr><td>淘宝</td><td>Metakeebs（内胆/配件直售）</td></tr>
 </table>
 </div>
 </div>
@@ -564,6 +574,35 @@
 <!-- dynamics:buckling:start -->
 - 2026-12-08：建档：经 zFrontier 团长帖核实为个人团（团长 GOING），BK80 TKL 版 GB 开启。
 <!-- dynamics:buckling:end -->
+
+
+---
+
+## MetaKeebs
+
+<table>
+  <tr><td style="white-space:nowrap"><strong>主体</strong></td><td>MetaKeebs，静电容（EC / Topre 类）客制化生态工作室，主理人 Charles（zFrontier @Metakeebs_Charles）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>主营</strong></td><td>MetaPulse 生态：静电容 PCB（EM60 / XM60 / XM65）、推杆、轴座（业内首款 Topre 规格全套客制化配件，1u 轴座"饼干"可断裂结构）、胶碗（RS / BS 系列 12-15g）、OEM 卫星轴；EM60% 套件</td></tr>
+  <tr><td style="white-space:nowrap"><strong>价格带</strong></td><td>GH60 / Snake60 / Toro60 改装内胆包 399 起（配件包 + PCB 定位板 699）；EM60% 单套件 998 / 带 PCB 1098</td></tr>
+  <tr><td style="white-space:nowrap"><strong>渠道</strong></td><td>zFrontier IC/GB 帖 + 石墨表单；QQ 群 1035609046（加群等表单）；淘宝配件直售</td></tr>
+  <tr><td style="white-space:nowrap"><strong>合作</strong></td><td>Toro Studio（Snake60 / Toro60）、Kezewa、Sensy、Sebas、Kohaku、+84、825、Float60、Do25 等（MetaPulse 内胆兼容计划）</td></tr>
+  <tr><td style="white-space:nowrap"><strong>状态</strong></td><td>✅ 已核实（2026-12-20 经 zFrontier 帖）：EM60 R2 / EM65 早鸟团 2026-12-19 晚 8 点发车，进行中；RS25g / RS35g 胶碗预计 12-25 前后补货上架淘宝</td></tr>
+</table>
+
+### 产品列表（按圈内热度排序）
+
+<table>
+  <tr><th style="white-space:nowrap">产品</th><th>类型</th><th>价格带</th><th style="white-space:nowrap">上市</th><th>状态</th><th>热度依据（圈内公开信号）</th></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/pvLvVAvRKnjd" target="_blank"><strong>EM60% / EM60 R2 / EM65</strong></a></td><td>60% 静电容套件（HHKB / True HHKB / WK / WKL 面板换配列 · 超大空腔 · 阳极 / 亚克力 / PC / PEI 多材质自选）</td><td style="white-space:nowrap">998 元（带 PCB 1098）</td><td style="white-space:nowrap">2026-12-17 IC → 12-19 GB 早鸟</td><td>团购中</td><td>zFrontier IC 帖 + 早鸟团帖；B 站多 UP 测评（HansLeo / 人皇志鹏等）</td></tr>
+  <tr><td style="width:120px;color:#bbb;text-align:center">—</td><td style="white-space:nowrap"><a href="https://www.zfrontier.com/app/flow/0QYZmO0zprPO" target="_blank"><strong>MetaPulse 内胆改装包</strong></a></td><td>GH60 / Snake60 / Toro60 EC 改装全套内胆（配件包 + PCB 定位板）</td><td style="white-space:nowrap">399 起（含 PCB 699）</td><td style="white-space:nowrap">2026 GB</td><td>现货 / 预售</td><td>zFrontier GB 帖；兼容项目持续推进（合作名单见主体表）</td></tr>
+</table>
+
+### 动态记录
+<!-- dynamics:metakeebs:start -->
+- 2026-12-17：[【IC】EM60% From MetaKeebs（静电容套件 · 四配列面板互换 · 多材质自选）](https://www.zfrontier.com/app/flow/ryK3qrBaP3E8)
+- 2026-12-19：[EM60 R2 / EM65 早鸟团发车（开团 12-19 · 可选 V2 轴座内胆 · 早鸟免费替换旧版轴座）](https://www.zfrontier.com/app/flow/pvLvVAvRKnjd)
+- 2026-12-20：RS25g / RS35g 胶碗预计 12-25 前后补货上架淘宝，XM60 / XM65 PCB 同步；大全套 / 推杆轴座年后补货（品牌方群内通报）
+<!-- dynamics:metakeebs:end -->
 
 
 ---
