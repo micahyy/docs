@@ -227,6 +227,11 @@
 
 ### 动态记录
 <!-- dynamics:swagkeys:start -->
+- 2026-12-18：[[GB] NP-R - Numpad Retro. UNITS ARE BEING DELIVERED TO VENDORS CH FORWARDERS](https://geekhack.org/index.php?topic=126401.msg3221262)
+- 2026-12-16：[[IC] GMK Knight](https://geekhack.org/index.php?topic=126906.msg3221251)
+- 2026-12-18：[Venta al por mayor teclado mecánico k28-Compra los mejores teclado mecánico k...](https://spanish.alibaba.com/wholesale/k28-mechanical-keyboard.html)
+- 2026-12-20：[Keyboard Builders' Digest](https://mail.kbd.news/)
+- 2026-12-20：[Group Buy Keycaps – Bowl Keyboards](https://bowlkeyboards.com/collections/group-buy-keycaps)
 - 2026-12-14：[Prebuilt & Custom Mechanical Keyboards Store in Australia | Keebz N Cables](https://keebzncables.com)
 - 2026-12-08：[[IC] GMK Knight](https://geekhack.org/index.php?topic=126906.0)
 - 2026-12-14：[Mino Keys | Custom Mechanical Keyboards, Switches & Keycaps — Canada](https://minokeys.com)
@@ -306,6 +311,13 @@
 
 ### 动态记录
 <!-- dynamics:kbdfans:start -->
+- 2026-12-18：[KBDfans](https://www.zfrontier.com/app/brand/345/post)
+- 2026-12-20：[Diseño de un teclado mecánico de alta gama](https://riunet.upv.es/bitstream/handle/10251/173731/Martinez%20-%20diseno%20de%20un%20teclado%20mecanico%20de%20alta%20gama.pdf)
+- 2026-12-20：[Механические клавиатуры и места их обитания](https://psv4.vkuserphoto.ru/s/v1/d/VBABQJuY1fVusCplD4bDuBcRY435t7zVwxQSg-HDKu9fXFBiO9ETFR-lsDCJmFhKkQ3zKcs8iD4tCSUXD1mgdYA0ClhS_M9PT_pwq0mS5GtDe-os/Lebovski_mekh_gayd_v1_2.pdf)
+- 2026-12-20：[KBDfans – KBDfans® Mechanical Keyboards Store](https://kbdfans.cn/)
+- 2026-12-20：[Keyboard Group Buys (2026): 84 Compared from $19](https://keeb-finder.com/keyboards/filter/group-buys)
+- 2026-12-20：[Keyboard Price History Tracker — KeebTracker](https://keebtracker.org/price-history)
+- 2026-12-20：[Keyboard Vendors Directory | KeyAtlas - KeyAtlas](https://keyatlas.io/discover/vendors)
 - 2026-12-12：[「GB」TOFULL 键盘套件（预计3月出货）](https://www.zfrontier.com/app/flow/ZGVVGlX5qAaX)
 - 2026-12-11：[[GB] Smurve80 | 真曲面 · 特制电磁阀 · 三模](https://www.zfrontier.com/app/flow/NMLYNpbBXaok)
 - 2026-12-14：[「GB」GMK CYL Arcade 键帽](https://m.zfrontier.com/app/flow/z950vzRdoB58)
@@ -321,7 +333,6 @@
 - 2026-12-06：[「GB」TOFU TKL R2 键盘套件](https://m.zfrontier.com/app/flow/LJzdVBJjma73)
 - 2026-12-03：[[GB] GMK CYL Selene | Production Complete](https://geekhack.org/index.php?topic=126681.msg3220825)
 - 2026-12-08：[T1 Switches, Durock, and the Stealios Controversy](https://static1.squarespace.com/static/5e5af256556661723b861bd1/t/5e643703f244c97e616d79d4/1583625989435/T1+Switches%2C+Durock%2C+and+the+Stealios+Controversy.pdf)
-- 2026-12-05：[KBDfans 2025.8 产品信息丨团购进度（截团 09-11 · 预计9月初出货）](https://www.zfrontier.com/app/flow/QBbdaog0Zqkv)
 - 2026-12-08：[KBDfans – KBDfans® Mechanical Keyboards Store](https://kbdfans.com/?sacode=37mumr)
 - 2026-12-08：[Projektupdates – Status aller Group-Buys & Vorbestellungen](https://monacokeys.de/pages/project-updates)
 - 2026-12-08：[HX-40 – KBDfans® Mechanical Keyboards Store](https://kbdfans.com/products/hx-40)
@@ -358,6 +369,11 @@
 - 2026-12-03：[How We Verify Our Data — Methodology | KeebTracker](https://keebtracker.org/methodology)
 - 2026-12-03：[GMK CYL Mictlan Rebirth – KBDfans® Mechanical Keyboards Store](https://kbdfans.com/collections/gmk-pre-order/products/gmk-cyl-mictlan-rebirth)
 - 2026-12-03：建档，资源库初版上线。本周官网 Chamber TKL 等款现货在售。
+
+<details class="keb-archive"><summary>已归档（1）</summary>
+
+- 2026-12-05：[KBDfans 2025.8 产品信息丨团购进度（截团 09-11 · 预计9月初出货）](https://www.zfrontier.com/app/flow/QBbdaog0Zqkv)
+</details>
 <!-- dynamics:kbdfans:end -->
 
 ---
@@ -413,6 +429,7 @@
 
 ### 动态记录
 <!-- dynamics:neo:start -->
+- 2026-12-20：[KeyPro | Mechanical Keyboard, Keycap, Switch and Keyboard Accessories Store –...](https://keyprokb.com/en)
 - 2026-12-13：[磁轴快人一步-淘宝逛一逛](https://guangtao.taobao.com/topic-187100924.html)
 - 2026-12-14：[KeyPro | ร้าน Mechanical Keyboard, Keycap, Switch และอุปกรณ์คีย์บอร์ด – Keypro](https://keyprokb.com/)
 - 2026-12-14：[MonacoKeys – Mechanische Tastaturen, Keycaps & Switches](https://monacokeys.de/?srsltid=AfmBOorWhsR38YkSekeTS-FBeAKzMlOOTAKkXfTZA6lMjq0vuwps03yd)
@@ -566,6 +583,79 @@
 
 ### 动态记录
 <!-- dynamics:circle:start -->
+- 2026-12-18：[[IC] Horizon TKL](https://www.zfrontier.com/app/flow/nnR3bgnr6Jpv)
+- 2026-12-20：[H1s, Obsidians, and more Switch Drama](https://www.theremingoat.com/s/H1s-Obsidians-and-more-Switch-Drama.pdf)
+- 2026-12-18：[zFrontier 装备前线](https://www.zfrontier.com/?sort=byReplyTime)
+- 2026-12-20：[zFrontier 装备前线](https://www.zfrontier.com/app/?city=144)
+- 2026-12-19：[zFrontier 装备前线](https://www.zfrontier.com/?sort=byscor)
+- 2026-12-16：[原神](https://m.zfrontier.com/app/tag/4410)
+- 2026-12-20：[Seal 80% 客制化键盘套件](https://www.zfrontier.com/app/mch/oNLb3z4Y7WkW)
+- 2026-12-16：[【IC】驭光67 送测中](https://www.zfrontier.com/app/flow/EbPz5zdjaJkL)
+- 2026-12-20：[G·Works 01: Type-70 Infinite 客制化机械键盘套件](https://www.zfrontier.com/app/mch/lOOxjnOExOqp)
+- 2026-12-19：[Matrix](https://www.zfrontier.com/app/brand/6WZ8o1n0wlJG)
+- 2026-12-16：[vacant60【IC进度更新】](https://www.zfrontier.com/app/flow/r6vJvVLoqBL6)
+- 2026-12-20：[Project Updates](https://en.zfrontier.com/pages/project-updates)
+- 2026-12-18：[[GB] NP-R - Numpad Retro. UNITS ARE BEING DELIVERED TO VENDORS CH FORWARDERS](https://geekhack.org/index.php?topic=126401.msg3221262)
+- 2026-12-20：[【GB】 Doo & Do.25](https://www.zfrontier.com/app/flow/0KW5QkGJvgM5)
+- 2026-12-20：[zFrontier-Your Key to Unlocking the Final Frontier](https://en.zfrontier.com/?srsltid=AfmBOopebrdoNzA6efi9luAp_cyxmh-xa9A_pvFae7iBuXiD_wd3YMzN)
+- 2026-12-19：[【GB】GLITTER65 L01-MX 客制化的性能革命 团购有礼](https://www.zfrontier.com/app/flow/X9Yzy8gGbGzl)
+- 2026-12-19：[【GB】ZOOM64·混元时代正式开启](https://www.zfrontier.com/app/flow/ZoPyYaz9aYKX)
+- 2026-12-19：[[截团提醒] Bone Beat 个性键帽](https://www.zfrontier.com/app/flow/kVq0oLVog6d6)
+- 2026-12-19：[指尖秩序，由此掌握 VINTEM75 GB发售通知](https://www.zfrontier.com/app/flow/mjkkmOp5RZ6l)
+- 2026-12-14：[【GB】Talia65](https://www.zfrontier.com/app/flow/nGwxdvv7VqMp)
+- 2026-12-20：[Current Group Buys](https://en.zfrontier.com/collections/groupbuy)
+- 2026-12-19：[[截团提醒]Seal80 Nights Edition / SP DCS Nights即将于本周五截团](https://www.zfrontier.com/app/flow/r0QzVxW1OrVJ)
+- 2026-12-17：[[GB]Two40](https://www.zfrontier.com/app/flow/0azm16OEgv96)
+- 2026-12-16：[【GB】Charybdis轨迹球分体键盘(ZMK/QMK)](https://www.zfrontier.com/app/flow/lnRmazBoQgOY)
+- 2026-12-16：[[IC] DCS Sunflower](https://geekhack.org/index.php?topic=127411.msg3221356)
+- 2026-12-17：[[IC] Sumo_WKL | 40% keyboard with USB Hub & SD Card Reader (Staggered Renders)](https://geekhack.org/index.php?topic=127336.new%3Btopicseen)
+- 2026-12-18：[[IC] Scarab - 60% WK and HHKB Keyboard Kit](https://geekhack.org/index.php?topic=127425.msg3221440)
+- 2026-12-20：[XK187(X3)插拔版说明书 PDF](https://www.hexgears.com.cn/uploadfile/2026/1106/20261106104226723.pdf)
+- 2026-12-17：[Group Buys and Preorders](https://geekhack.org/index.php?board=70.750&desc&sort=views)
+- 2026-12-19：[[GB] Ursus - EC & MX 65% | GB ending on January 10. (2027)](https://geekhack.org/index.php?topic=127337.msg3221452)
+- 2026-12-17：[Cornix LP Silver Arrives Early; Black Orders Can Request a Color Change Befor...](https://green-keys.info/en/cornix-lp-silver-restock-20261214/)
+- 2026-12-20：[【补货】MirooooLab GREY轴 12月18日(周五) 晚7点补货](https://www.zfrontier.com/app/flow/n8BnjMBnwR1v)
+- 2026-12-20：[IQUNIX铝厂键盘-IQUNIX铝厂键盘促销价格、IQUNIX铝厂键盘品牌 - 淘宝](https://guangtao.taobao.com/product-144effec85993573fc09d4424f19f9eb22c9a3c3a373c924a2db42324a018afa.html)
+- 2026-12-20：[EV63八宝磁轴键盘-EV63八宝磁轴键盘促销价格、EV63八宝磁轴键盘品牌 - 淘宝](https://guangtao.taobao.com/product-2140714c4d4c0c635d51f2fb83b63f7576ac9e44e31832dd05b1807838f5b67d.html)
+- 2026-12-20：[三巨SG75机械键盘RGB三模无线蓝牙热插拔侧刻游戏客制化发光电竞-阿里巴巴](https://detail.1688.com/offer/934686372345.html)
+- 2026-12-13：[Gmk87 For Sale | Carousell Singapore](https://www.carousell.sg/gmk87/q/)
+- 2026-12-20：[键盘客制化套件-键盘客制化套件促销价格、键盘客制化套件品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/cda65dec46fc9a43e8e85df9b2bedd9df9129144dd6b98015f64d8431ecc676a.html)
+- 2026-12-20：[Hammerworks CRP R7 Group Buy – Mechanical Keyboards](https://mechanicalkeyboards.com/collections/hammerworks-crp-r7-group-buy)
+- 2026-12-19：[Grossiste fil clavier-Acheter les meilleurs fil clavier lots de la Chine fil ...](https://french.alibaba.com/wholesale/wire-keyboard_99.html?intention_id=a31795294dba47b49de5c68607cac567)
+- 2026-12-19：[All'ingrosso assemblea meccanica della tastiera-Acquista i migliori assemblea...](https://italian.alibaba.com/wholesale/mechanical-keyboard-assembly.html)
+- 2026-12-20：[New Arrivals - Redragon Keyboard, Mouse, Headset & Accessories – tagged "Keyb...](https://redragonshop.com/collections/new-arrivals/keyboard-type-mechanical)
+- 2026-12-17：[Mechanical Keyboard - RGB Backlit Hot-Swappable 60%](https://www.alibaba.com/discover/keyboard-mechanica_52.html?currency=EUR&intention_id=41eb88ea1f0240db93bccf62756c0879&site=PT)
+- 2026-12-20：[[Group Buy] TKD Cycle8 TKL Mechanical Keyboard Kit – ClickClack](https://clickclack.io/products/tkd-cycle8?srsltid=AfmBOooKPxUQyhXN70w5HucSuCOEo0-xxkw5Bki_K-iYMRP7jfl-QeJP)
+- 2026-12-17：[Grossiste jeu de clavier mécanique 87key-Acheter les meilleurs jeu de clavier...](https://french.alibaba.com/wholesale/mechanical-keyboard-gaming-87key.html)
+- 2026-12-17：[Grossiste claviers-Acheter les meilleurs claviers lots de la Chine claviers G...](https://french.alibaba.com/wholesale/keyboards.html)
+- 2026-12-18：[舒适的teclado玩家2026提供无缝体验-阿里巴巴](https://chinese.alibaba.com/g/teclado-gamer-2026.html)
+- 2026-12-19：[Venta al por mayor teclado 87 mecánico-Compra los mejores teclado 87 mecánico...](https://spanish.alibaba.com/wholesale/keyboard-87-mechanical.html)
+- 2026-12-14：[MM Studio Class60 V2: ретроклавиатура с соленоидом за $240](https://the-geek.ru/news/mm-studio-class60-v2-klaviatura-solenoid)
+- 2026-12-15：[【现货发售】MASS80|触摸屏 + 磁吸面板|05/31下午2点准时发售](https://www.zfrontier.com/app/flow/rVz7GyrrJgaY)
+- 2026-12-19：[「客制化键盘丨购买观望」近期值得一看的套件与键帽 2025.3](https://www.zfrontier.com/app/flow/yyk9W6E58OR5)
+- 2026-12-20：[STINGA-60 Groupbuy Details](https://singakbd.com/pages/stinga-60)
+- 2026-12-20：[Active Keyboard Group Buys - KeyAtlas](https://keyatlas.io/discover/group-buys)
+- 2026-12-16：[Rien’s NEX40 puts cassette-deck knobs on a wireless 40% keyboard | Keebpedia](https://keebpedia.com/news/rien-nex40-cassette-keyboard-group-buy)
+- 2026-12-13：[OF1 开团预告](https://www.zfrontier.com/app/flow/LOQVgxzgP9Pl)
+- 2026-12-20：[Hackaday文章](https://hackaday.com/series_of_posts/keebin-with-kristina/feed/)
+- 2026-12-20：[Keyboard Builders' Digest](https://www.kbd.news/)
+- 2026-12-16：[Neue High-End-Tastatur mit magnetischen Switches und 8.000Hz Polling enthüllt...](https://www.notebookcheck.com/Neue-High-End-Tastatur-mit-magnetischen-Switches-und-8-000Hz-Polling-enthuellt.1480955.0.html)
+- 2026-12-20：[PayPal.Me](https://www.paypal.com/paypalme/dovenyi)
+- 2026-12-20：[‎BetterKbd App - App Store](https://apps.apple.com/ge/app/betterkbd/id6817435985)
+- 2026-12-20：[CK75机械键盘使用指南 PDF](https://device.report/m/1750150095781f4cb3308564a96f06424bb7207dc52d426f34dc917946463188_optim.pdf)
+- 2026-12-20：[FAQ — Mechanical Keyboard Guide | KeebTracker](https://keebtracker.org/faq)
+- 2026-12-20：[Monitor Section: Key Tools for Effective Supervision](https://www.kickidler.com/for-it/docs/section-monitor.html)
+- 2026-12-20：[Keyboard Tracer-instructie die beschrijft hoe u de keylogger kunt gebruiken](https://keyboardtracer.com/nl/get-started-guide/)
+- 2026-12-20：[KeyPresser Кряк Скачать бесплатно [Win/Mac]](https://ddspier.com/wp-content/uploads/2022/06/wanwikt.pdf)
+- 2026-12-20：[New Keyboard Projects This Week | KeyAtlas - KeyAtlas](https://keyatlas.io/discover/new-this-week)
+- 2026-12-20：[Why Choose Keebdex? - Keebdex](https://keebdex.org/why-choose-keebdex/)
+- 2026-12-20：[KeyCravings Artisan Keycaps: Sales](https://keycravings.com/en/sales/)
+- 2026-12-20：[Oblotzky Industries - KeyAtlas](https://keyatlas.io/vendors/oblotzky-industries)
+- 2026-12-20：[GMK CYL Selene Keycaps](https://www.gmk.net/shop/en/gmk-cyl-selene-keycaps/fptk2463)
+- 2026-12-20：[Keycap Group Buys (2026): 13 Compared from $90 | KeebFinder](https://keeb-finder.com/keycaps/filter/group-buys)
+- 2026-12-20：[Epomaker HE75 V2 TMR review](https://kbd.news/Epomaker-HE75-V2-TMR-review-2953.html)
+- 2026-12-20：[Walarc](https://kbd.news/Walarc-2952.html)
+- 2026-12-20：[Lazy Dragon 64](https://kbd.news/Lazy-Dragon-64-2951.html)
 - 2026-12-14：[【GB】万象开源，雨之序章—Rainy75 V2](https://www.zfrontier.com/app/flow/OldvXdYqZ63w)
 - 2026-12-09：[[IC] RHINO60 Custom Keyboard - JACKY DESIGN](https://geekhack.org/index.php?topic=127131.new%3Btopicseen)
 - 2026-12-13：[情报](https://www.zfrontier.com/app/tag/2007)
@@ -613,7 +703,7 @@
 - 2026-12-14：[[GB] READY PLAYER 75% 开启团购](https://www.zfrontier.com/app/flow/QZWBaXBxvAkk)
 - 2026-12-14：[【GB】Wind-bonre60](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
 - 2026-12-09：[【IC】Neson Design NoryTek 65% - Electronic Medusa](https://geekhack.org/index.php?topic=127387.msg3221239)
-- 2026-12-14：[XK187(X3)说明书](https://www.hexgears.com.cn/uploadfile/2026/1106/20261106104504126.pdf)
+- 2026-12-14：[XK187(X3)说明书 PDF](https://www.hexgears.com.cn/uploadfile/2026/1106/20261106104504126.pdf)
 - 2026-12-14：[MINI60 三模磁轴键盘 Tri-Mode Magnetic Switch Keyboard](https://aula2026.obs.cn-south-1.myhuaweicloud.com/pdf/MINI%2060%20HE%20%E4%B8%89%E6%A8%A1%E7%A3%81%E8%BD%B4%E9%94%AE%E7%9B%98-%E8%AF%B4%E6%98%8E%E4%B9%A6%E7%94%B5%E5%AD%90%E7%89%88.pdf)
 - 2026-12-14：[OTD 360 Corsa Plate and PCB Recreation](https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?params=/context/cpesp/article/1301/&path_info=OTD_360_Corsa_Plate_and_PCB_Recreation.pdf)
 - 2026-12-14：[Diseño de un teclado mecánico de alta gama](https://riunet.upv.es/server/api/core/bitstreams/2c53653d-08b8-4641-96e0-cd74c2e48d2f/content)
@@ -692,7 +782,6 @@
 - 2026-12-08：[Typface Kafka 磁轴客制化键盘](https://www.zfrontier.com/app/mch/1XW9wXw7ZGmV)
 - 2026-12-08：[[定金] Grand TKL 客制化机械键盘套件](https://www.zfrontier.com/app/mch/lVbV4kWA6wWa)
 - 2026-12-06：[【进展汇报】白色原型机键帽|官网新图与套装展示，预计12月15日GB](https://www.zfrontier.com/app/flow/AnKzPw6KWwno)
-- 2026-12-03：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
 - 2026-12-05：[新的60键盘已经出现🔥🦾](https://m.zfrontier.com/app/flow/anvy5oKqpZl6)
 - 2026-12-07：[[GB]VisionDN87 套件|机械/磁轴](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj)
 - 2026-12-06：[Akuma60的预购团](https://www.zfrontier.com/app/flow/BQq6Wl9JlwOV)
@@ -710,7 +799,6 @@
 - 2026-12-06：[[GB] PAPER 65 开启团购](https://www.zfrontier.com/app/flow/lJ7EBYXMKMVo)
 - 2026-12-02：[【GB】Jahre 65%](https://www.zfrontier.com/app/flow/Ow1m7MavxRZw)
 - 2026-12-08：[【GB】MASS80|触摸屏 + 磁吸面板|12/23下午2点准时发售](https://www.zfrontier.com/app/flow/wEb09zLRWQpv)
-- 2026-12-08：[【GB】Wind-bonre60（开团 06-29 · 截团 07-14）](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
 - 2026-12-05：[【GB】UNIX 1970S 复古客制化套件](https://www.zfrontier.com/app/flow/k9nZLopk5Xy7)
 - 2026-12-08：[(GB)TECH-80 TKL](https://www.zfrontier.com/app/flow/YVEBGvnqNqz0)
 - 2026-12-08：[【GB】 KBS OINN 65](https://www.zfrontier.com/app/flow/O5akVYxanVq3)
@@ -838,7 +926,6 @@
 - 2026-12-03：[客制化键盘观望](https://www.zfrontier.com/app/flow/aVx0Aq5EL6pE)
 - 2026-12-02：[[GB]VisionDN87 套件|机械/磁轴](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj)
 - 2026-12-03：[[定金] Grand TKL 客制化机械键盘套件](https://www.zfrontier.com/app/mch/lVbV4kWA6wWa)
-- 2026-12-02：[【GB】D.CR-8 早鸟开启!（开团 05-26 · 截团 06-26）](https://www.zfrontier.com/app/flow/J9q0ygv3KAvN)
 - 2026-11-28：[【团购】Dia by NoNumbers 60%套件](https://m.zfrontier.com/app/flow/LLY15OVKZQVw)
 - 2026-11-30：[新的60键盘已经出现🔥🦾](https://m.zfrontier.com/app/flow/anvy5oKqpZl6)
 - 2026-12-03：[[GB]Seal80 Dolch Edition](https://m.zfrontier.com/app/flow/0wgxAndm5Bz8)
@@ -850,7 +937,6 @@
 - 2026-12-03：[zFrontier-Your Key to Unlocking the Final Frontier](https://en.zfrontier.com/?srsltid=AfmBOorU20NIjx9YPNF-j8KcSlqXc--eT3_p6pkknE7-2ZvEKbNBaBwL)
 - 2026-12-03：[【GB 团购开启】Linedge 65% - 圆润时代的锐利异类](https://www.zfrontier.com/app/flow/Yy8VABwAoZ01)
 - 2026-11-30：[[选色 & GB预告] Horizon TKL](https://www.zfrontier.com/app/flow/PlR9qmzxRPO1)
-- 2026-12-02：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
 - 2026-11-28：[【GB现货团】折纸100 大配列套件（截团 10-07 · 预计10月底出货）](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
 - 2026-12-03：[[GB] Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr)
 - 2026-11-29：[Milkyway MASS 80](https://m.zfrontier.com/app/eqp/flows/0Bx1G5zYveeY)
@@ -858,7 +944,6 @@
 - 2026-11-29：[[GB重大更新]SENSY工作室开放日回顾& Seal 80%延长团购](https://m.zfrontier.com/app/flow/OwV8wyRwoYgw)
 - 2026-11-26：[[GB] - Ore 60%](https://www.zfrontier.com/app/flow/LZYoA71gdNEw)
 - 2026-12-02：[Bifrost BF80/880](https://m.zfrontier.com/app/eqp/07Ae6A9oOqKV)
-- 2026-12-03：[【GB】Wind-bonre60（开团 06-29 · 截团 07-14）](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
 - 2026-11-26：[【GB】Jahre 65%](https://www.zfrontier.com/app/flow/Ow1m7MavxRZw)
 - 2026-11-29：[【GB】Buckling 80/终于来到的大配列](https://www.zfrontier.com/app/flow/JaYKjPrY5LK1)
 - 2026-12-03：[【GB】 KBS OINN 65](https://www.zfrontier.com/app/flow/O5akVYxanVq3)
@@ -940,9 +1025,14 @@
 - 2026-12-03：[Discover features](https://keycaplendar.com/image)
 - 2026-12-03：资源库初版上线。本周圈层动态详见周报存档。
 
-<details class="keb-archive"><summary>已归档（1）</summary>
+<details class="keb-archive"><summary>已归档（6）</summary>
 
-- 2026-12-13：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
+- 2026-12-13：[[GB] DCS Nights Alps & MX | Collab Board Announced! Ends Dec 18（截团 12-18）](https://geekhack.org/index.php?topic=127328.msg3220975)
+- 2026-12-03：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
+- 2026-12-08：[【GB】Wind-bonre60（开团 06-29 · 截团 07-14）](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
+- 2026-12-02：[【GB】D.CR-8 早鸟开启!（开团 05-26 · 截团 06-26）](https://www.zfrontier.com/app/flow/J9q0ygv3KAvN)
+- 2026-12-02：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
+- 2026-12-03：[【GB】Wind-bonre60（开团 06-29 · 截团 07-14）](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
 </details>
 <!-- dynamics:circle:end -->
 <!-- circle-feed:end -->
