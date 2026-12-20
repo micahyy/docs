@@ -96,7 +96,7 @@
       <td class="czm-layout">17键</td>
       <td class="czm-product czm-status-todo">DS17Lite<br><span class="czm-tag">待开发</span></td>
       <td class="czm-product czm-status-sale">DS17<br><a class="czm-pill" href="/zh/2_wired/DS17">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-mall" href="https://shop.micah.vip/#/kit/KIT-8ML8ACSR" target="_blank" rel="noopener">商城</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=819874589305" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -107,7 +107,7 @@
       <td class="czm-layout">21键</td>
       <td class="czm-product czm-status-verify">DS21Lite<br><span class="czm-tag czm-tag-verify">验证中</span></td>
       <td class="czm-product czm-status-clear">DS21 四旋钮<br><a class="czm-pill" href="/zh/1_PCB/b70_ds21_encoder">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=913166788743" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-clear">清仓</span></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -118,7 +118,7 @@
       <td class="czm-layout">22键</td>
       <td class="czm-product czm-status-open">DS22Lite<br><span class="czm-tag czm-tag-open">已开源</span></td>
       <td class="czm-product czm-status-sale">DS22<br><a class="czm-pill" href="/zh/2_wired/DS22">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=786180422801" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-product czm-status-dev">DC22<br><a class="czm-pill" href="/zh/4_Tri-mode/4.2_dc22">说明书</a><br><span class="czm-tag czm-tag-wip">开发中</span></td>
       <td class="czm-empty">—</td>
@@ -130,7 +130,7 @@
       <td class="czm-layout">gamer</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product">gamer<br><a class="czm-pill" href="/zh/2_wired/gamer">说明书</a></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-product czm-status-todo">RUSH_Gamer<br><span class="czm-tag">待开发</span></td>
       <td class="czm-empty">—</td>
       <td class="czm-product">Gamer</td>
@@ -141,7 +141,7 @@
       <td class="czm-layout">DS34</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product">DS34 v2<br><a class="czm-pill" href="/zh/1_PCB/b23_ds34_v2">说明书</a></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -153,7 +153,7 @@
       <td rowspan="2" class="czm-layout">标准60</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product czm-status-sale">GH60焊接多配列<br><a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=918505214240" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-product czm-status-sale">RUSH60_8K<br><a class="czm-pill" href="/zh/2_wired/gh60_8K">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=1093120959484" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -164,7 +164,7 @@
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product czm-status-sale">GH60 热插拔RGB<br><a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=967691640380&amp;spm=a21dvs.23580594.0.0.4fee2c1b2xvHn2&amp;skuId=5916381832321" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
       <td class="czm-empty">—</td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -185,7 +185,7 @@
       <td class="czm-layout">左移64</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product czm-status-sale">左移64热插拔RGB<br><a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=950215073316" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -197,7 +197,7 @@
       <td class="czm-layout">TKL</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-empty">—</td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
@@ -220,7 +220,7 @@
       <td class="czm-layout">G80-3000</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product czm-status-sale">G80-3000 焊接多配列<br><a class="czm-pill" href="/zh/1_PCB/g80_3000">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=958654895575" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
