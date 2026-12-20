@@ -211,7 +211,7 @@
       <td class="czm-product czm-status-sale">EC87_TL<br><a class="czm-pill" href="/zh/7_EC/EC87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-mall" href="https://shop.micah.vip/#/kit/EC87-KIT" target="_blank" rel="noopener">商城</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=1092120748142" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
-      <td class="czm-product czm-status-dev">RUSH87<br><span class="czm-tag czm-tag-dev">开发中</span></td>
+      <td class="czm-product czm-status-dev">RUSH87-TL<br><span class="czm-tag czm-tag-dev">开发中</span></td>
       <td class="czm-empty">—</td>
       <td class="czm-product czm-status-sale">DZ87<br><a class="czm-pill" href="/zh/3_DZ/DZ87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=962342017714" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
     </tr>
