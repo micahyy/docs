@@ -11,6 +11,10 @@ A Fantasy-Westward-Journey (MHXY) variant of the DS17 R6 UF2: 17-key numpad with
 
 ## 2. Layout
 
+Red = press (macro), blue = hold `0` (ALT), `∞` = loop toggle (press again to cancel).
+
+<img src="/img/2026/12/21/ds17_game_keys.png" alt="DS17 MHXY shortcuts" style="max-width:520px; width:100%; border-radius:6px; display:block; margin:0 auto;">
+
 ```
 ┌─────┬─────┬─────┬─────┐
 │ NUM │  /  │  *  │  -  │

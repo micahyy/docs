@@ -11,6 +11,10 @@ DS17 R6 UF2 的梦幻西游专用变体，17 键小键盘，预置一键宏。�
 
 ## 2. 键位布局
 
+红色 = 直接按（宏），蓝色 = 按住 `0` 键（ALT），`∞` = 循环开关（再按取消）。
+
+<img src="/img/2026/12/21/ds17_game_keys.png" alt="DS17 梦幻西游快捷键" style="max-width:520px; width:100%; border-radius:6px; display:block; margin:0 auto;">
+
 ```
 ┌─────┬─────┬─────┬─────┐
 │ NUM │  /  │  *  │  -  │
