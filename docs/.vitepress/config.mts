@@ -189,6 +189,7 @@ const config: any = {
             collapsed: false,
             items: [
               { text: 'DS17',     link: '/zh/2_wired/DS17' },
+              { text: 'DS17 梦幻西游游戏版', link: '/zh/2_wired/DS17_game' },
               { text: 'DS21Lite', link: '/zh/2_wired/ds21' },
               { text: 'DS22',     link: '/zh/2_wired/DS22' },
               { text: 'left64（65%）', link: '/zh/2_wired/left64' },
@@ -341,6 +342,7 @@ const config: any = {
             collapsed: false,
             items: [
               { text: 'DS17', link: '/en/2_wired/DS17' },
+              { text: 'DS17 Game (MHXY)', link: '/en/2_wired/DS17_game' },
               { text: 'DS21Lite', link: '/en/2_wired/ds21' },
               { text: 'DS22', link: '/en/2_wired/DS22' },
               { text: 'left64 (65%)', link: '/en/2_wired/left64' },
