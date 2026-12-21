@@ -321,6 +321,10 @@
 
 ### 动态记录
 <!-- dynamics:kbdfans:start -->
+- 2026-12-21：[KBDfans – KBDfans® Mechanical Keyboards Store](https://kbdfans.com/#1-insta-feed)
+- 2026-12-21：[MonacoKeys – Mechanische Tastaturen, Keycaps & Switches](https://monacokeys.de/?srsltid=AfmBOorUw4CA0K5Wr99eHn1iWusO1d6g3DXMcy_25KQx2hejIBOTZdJn)
+- 2026-12-20：[wooting键盘80he-wooting键盘80he促销价格、wooting键盘80he品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/40f785a9e814940d85e95432205123492e540e7c33bffb86756bb4bf9ab67ecb.html)
+- 2026-12-21：[wooting60he-wooting60he促销价格、wooting60he品牌 - 淘宝](https://mobile-phone.taobao.com/chanpin/069e9a8ef73f7a33372fbabed5490ed4.html)
 - 2026-12-18：[KBDfans](https://www.zfrontier.com/app/brand/345/post)
 - 2026-12-20：[Diseño de un teclado mecánico de alta gama](https://riunet.upv.es/bitstream/handle/10251/173731/Martinez%20-%20diseno%20de%20un%20teclado%20mecanico%20de%20alta%20gama.pdf)
 - 2026-12-20：[Механические клавиатуры и места их обитания](https://psv4.vkuserphoto.ru/s/v1/d/VBABQJuY1fVusCplD4bDuBcRY435t7zVwxQSg-HDKu9fXFBiO9ETFR-lsDCJmFhKkQ3zKcs8iD4tCSUXD1mgdYA0ClhS_M9PT_pwq0mS5GtDe-os/Lebovski_mekh_gayd_v1_2.pdf)
@@ -439,6 +443,7 @@
 
 ### 动态记录
 <!-- dynamics:neo:start -->
+- 2026-12-16：[自定义tkl键盘批发采购, 自定义tkl键盘供应商和批发商 - Alibaba](https://chinese.alibaba.com/g/custom-tkl-keyboard.html)
 - 2026-12-20：[KeyPro | Mechanical Keyboard, Keycap, Switch and Keyboard Accessories Store –...](https://keyprokb.com/en)
 - 2026-12-13：[磁轴快人一步-淘宝逛一逛](https://guangtao.taobao.com/topic-187100924.html)
 - 2026-12-14：[KeyPro | ร้าน Mechanical Keyboard, Keycap, Switch และอุปกรณ์คีย์บอร์ด – Keypro](https://keyprokb.com/)
@@ -622,6 +627,11 @@
 
 ### 动态记录
 <!-- dynamics:circle:start -->
+- 2026-12-21：[zFrontier 装备前线](https://www.zfrontier.com/app/entry)
+- 2026-12-20：[定制背光机械键盘批发采购, 定制背光机械键盘供应商和批发商 - Alibaba](https://chinese.alibaba.com/g/custom-backlit-mechanical-keyboard.html)
+- 2026-12-21：[WOOTING满改键盘-WOOTING满改键盘促销价格、WOOTING满改键盘品牌 - 淘宝](https://guangtao.taobao.com/product-6880d3dcb1ff0e579b5f271e00248f4aedcba83ab9745bda3c2f13501fa890bb.html)
+- 2026-12-14：[The $399 Beacon TKL keyboard kit fits two displays above the arrow keys · The...](https://gadgetlistings.com/blog/beacon-tkl-kezewa-bozb-dual-display-keyboard-kit-clickclack-preorder)
+- 2026-12-21：[Keyboard Builders' Digest](https://kbd.news/column/test/)
 - 2026-12-18：[[IC] Horizon TKL](https://www.zfrontier.com/app/flow/nnR3bgnr6Jpv)
 - 2026-12-20：[H1s, Obsidians, and more Switch Drama](https://www.theremingoat.com/s/H1s-Obsidians-and-more-Switch-Drama.pdf)
 - 2026-12-18：[zFrontier 装备前线](https://www.zfrontier.com/?sort=byReplyTime)
