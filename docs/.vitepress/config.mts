@@ -189,7 +189,7 @@ const config: any = {
             collapsed: false,
             items: [
               { text: 'DS17',     link: '/zh/2_wired/DS17' },
-              { text: 'DS21',     link: '/zh/2_wired/ds21' },
+              { text: 'DS21Lite', link: '/zh/2_wired/ds21' },
               { text: 'DS22',     link: '/zh/2_wired/DS22' },
               { text: 'left64（65%）', link: '/zh/2_wired/left64' },
               { text: 'Gamer', link: '/zh/2_wired/gamer' },
@@ -341,7 +341,7 @@ const config: any = {
             collapsed: false,
             items: [
               { text: 'DS17', link: '/en/2_wired/DS17' },
-              { text: 'DS21', link: '/en/2_wired/ds21' },
+              { text: 'DS21Lite', link: '/en/2_wired/ds21' },
               { text: 'DS22', link: '/en/2_wired/DS22' },
               { text: 'left64 (65%)', link: '/en/2_wired/left64' },
               { text: 'Gamer', link: '/en/2_wired/gamer' },
