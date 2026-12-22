@@ -42,12 +42,28 @@
 .vp-doc h3 + ul li:hover{max-width:640px;white-space:normal;border-color:#D9A441;background:rgba(217,164,65,.08)}
 .vp-doc h3 + ul li a{color:#5a554d;text-decoration:none;font-size:11.5px}
 .vp-doc h3 + ul li a:hover{color:#a87b1f}
+/* 周团况统计表 */
+.keb-hist{overflow-x:auto;margin:12px 0;-webkit-overflow-scrolling:touch}
+.keb-hist table{border-collapse:collapse;font-size:12px;width:auto}
+.keb-hist th,.keb-hist td{border:1px solid rgba(128,128,128,.3);padding:6px 16px;text-align:center;white-space:nowrap}
+.keb-hist th{background:rgba(128,128,128,.08);font-weight:600}
+.keb-hist td:first-child,.keb-hist th:first-child{text-align:left;position:sticky;left:0;background:var(--vp-c-bg);font-weight:600}
 .keb-archive{margin-top:8px}
 .keb-archive summary{font-size:12px;color:#999;cursor:pointer}
 </style>
 
 > 顶部跟踪当前活跃的 **IC（意向征集）** 与 **GB（开团）** 项目；已截团 / 达标 / 取消的项目移入文末[截团归档](#截团归档)，确认品牌归属的进一步沉淀到下部品牌区产品档案。
 > 状态依据帖子标题与最新公告字面判定（延长团购 / 准现货 / MoQ reached / 截团提醒等），具体以帖内为准；QQ 群号为帖内公示车牌（多数未官方认证），加群注意甄别风险；每周一随脚本核查更新。卡片可点击跳转原帖，网格随分辨率自动收缩。
+
+<div class="keb-hist">
+<table>
+<tr><th>指标</th><th>2026-12-22</th></tr>
+<tr><td>IC 中数量</td><td>9</td></tr>
+<tr><td>GB 数量</td><td>25</td></tr>
+<tr><td>截团数量</td><td>3</td></tr>
+</table>
+</div>
+
 
 ### IC · 意向征集中
 
