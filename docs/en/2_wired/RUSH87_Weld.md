@@ -12,6 +12,7 @@
 | MCU           | AT32F405     | LQFP64, STM32F405 pin compatible                       |
 | Polling       | 8 kHz        | USB OTG-HS, bInterval=1                                |
 | Latency       | 0.125 ms     |                                                        |
+| Debounce      | 1~5 ms, 5 steps | Driver "Controls > Input"; default 1 ms, saved on device |
 | N-Key Rollover| Supported    | Toggle on the driver "Features" page, USB only          |
 | Lighting      | None         | No WS2812 on board; only Caps Lock / Scroll Lock LEDs   |
 | Connector     | Type-C       |                                                        |
@@ -62,15 +63,21 @@ No JSON file is needed with the online drivers:
 
 The driver "Features" page exposes: N-Key Rollover toggle, Factory reset, Enter Bootloader.
 
+The driver "Controls > Input" page offers a 1 / 2 / 3 / 4 / 5 ms debounce selector: lower is
+faster, higher absorbs more switch chatter. A keypress is reported on the frame it is detected,
+so the setting only controls how long the key is ignored afterwards - reducing it does not add
+first-key latency. The selection is stored on the keyboard and survives a power cycle; "Factory
+reset" returns it to 1 ms.
+
 With the official VIA app, download the JSON definition (keyboard name Rush87-Weld) and
 follow the VIA guide:
 
-<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> (2026-12-17, 7.6 KB)
+<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> (2026-12-22, 8.2 KB)
 
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_weld_via_261217.uf2` from the table below into it
+  `czmao_rush87_weld_via_20261222-201356.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
 
@@ -78,5 +85,14 @@ follow the VIA guide:
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_261217.uf2" download>czmao_rush87_weld_via_261217.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-17 | 52 KB |
-| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA keymap definition (keyboard name Rush87-Weld); not needed with the online drivers | 2026-12-17 | 7.6 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2" download>czmao_rush87_weld_via_20261222-201356.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-22 | 53 KB |
+| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA keymap definition (keyboard name Rush87-Weld); not needed with the online drivers | 2026-12-22 | 8.2 KB |
+
+The previous `czmao_rush87_weld_via_261217.uf2` (2026-12-17) has been withdrawn; upgrading from it
+keeps your keymap and settings.
+
+## 8. Compatible case
+
+| Product | Case | Status |
+| :-- | :-- | :-- |
+| RUSH87-Weld | Seal80 | Verified |

@@ -12,6 +12,7 @@
 | 主控     | AT32F405  | LQFP64，STM32F405 兼容脚位                |
 | 回报率    | 8 kHz     | USB OTG-HS，bInterval=1               |
 | 延迟     | 0.125 ms  |                                      |
+| 去抖     | 1~5 ms 五档可调 | 驱动「控制 > 输入性能」切换，默认 1 ms，切档即存盘 |
 | 全键无冲   | 支持        | 驱动「系统功能」页开关，仅 USB 生效                  |
 | 灯光     | 无轴灯        | 板载无 WS2812，只有 Caps Lock / Scroll Lock 两颗指示灯 |
 | 键盘接口   | Type-C    |                                      |
@@ -59,13 +60,17 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 
 在驱动的「系统功能」页可以直接点：全键无冲开关、恢复出厂设置、进入 Bootloader。
 
+驱动「控制 > 输入性能」可选去抖 1 / 2 / 3 / 4 / 5 ms：数值越小响应越快，越大越能吸收
+触点抖动。按下当帧立即出键，档位只决定之后屏蔽多久，所以调小不会增加首键延迟。
+档位存键盘里，拔电重启仍然保持；「恢复出厂设置」回到 1 ms。
+
 使用官方 VIA 驱动时需下载 JSON 文件（键盘名 Rush87-Weld），并参照 VIA 使用教程：
 
-<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a>（2026-12-17，7.6 KB）
+<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a>（2026-12-22，8.2 KB）
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_261217.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_20261222-201356.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
 
@@ -73,8 +78,10 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_261217.uf2" download>czmao_rush87_weld_via_261217.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-17 | 52 KB |
-| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA 键位定义（键盘名 Rush87-Weld），在线驱动不需要 | 2026-12-17 | 7.6 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2" download>czmao_rush87_weld_via_20261222-201356.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-22 | 53 KB |
+| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA 键位定义（键盘名 Rush87-Weld），在线驱动不需要 | 2026-12-22 | 8.2 KB |
+
+旧版 `czmao_rush87_weld_via_261217.uf2`（2026-12-17）已下架；已刷旧版的用户直接升级到上表新版即可，键位与配置不会丢。
 
 ## 8.适配外壳
 
