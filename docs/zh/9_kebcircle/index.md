@@ -321,6 +321,7 @@
 
 ### 动态记录
 <!-- dynamics:kbdfans:start -->
+- 2026-12-21：[「GB」Cat60 键盘套件 支持Wooting60HE改装](https://www.zfrontier.com/app/flow/7G9RMd35mP5p)
 - 2026-12-18：[KBDfans](https://www.zfrontier.com/app/brand/345/post)
 - 2026-12-20：[Diseño de un teclado mecánico de alta gama](https://riunet.upv.es/bitstream/handle/10251/173731/Martinez%20-%20diseno%20de%20un%20teclado%20mecanico%20de%20alta%20gama.pdf)
 - 2026-12-20：[Механические клавиатуры и места их обитания](https://psv4.vkuserphoto.ru/s/v1/d/VBABQJuY1fVusCplD4bDuBcRY435t7zVwxQSg-HDKu9fXFBiO9ETFR-lsDCJmFhKkQ3zKcs8iD4tCSUXD1mgdYA0ClhS_M9PT_pwq0mS5GtDe-os/Lebovski_mekh_gayd_v1_2.pdf)
@@ -436,6 +437,7 @@
 
 ### 动态记录
 <!-- dynamics:neo:start -->
+- 2026-12-21：[Keyboard Stock Tracker — KeebTracker](https://keebtracker.org/stock-tracker)
 - 2026-12-20：[KeyPro | Mechanical Keyboard, Keycap, Switch and Keyboard Accessories Store –...](https://keyprokb.com/en)
 - 2026-12-13：[磁轴快人一步-淘宝逛一逛](https://guangtao.taobao.com/topic-187100924.html)
 - 2026-12-14：[KeyPro | ร้าน Mechanical Keyboard, Keycap, Switch และอุปกรณ์คีย์บอร์ด – Keypro](https://keyprokb.com/)
@@ -616,6 +618,65 @@
 
 ### 动态记录
 <!-- dynamics:circle:start -->
+- 2026-12-20：[[GB]超新星Supernova 60%](https://www.zfrontier.com/app/flow/VlByJVEp7ygr)
+- 2026-12-21：[【GB】GRIM TKL](https://www.zfrontier.com/app/flow/yjkPyqk3RPEZ)
+- 2026-12-21：[【GB】Katina TKL](https://www.zfrontier.com/app/flow/QPm5brY9jZGv)
+- 2026-12-22：[zFrontier-Your Key to Unlocking the Final Frontier](https://en.zfrontier.com/?aff=4)
+- 2026-12-22：[【GB】NEX40 - 尝试下40吗](https://www.zfrontier.com/app/flow/6NyqGYRx7Kw8)
+- 2026-12-21：[装备前线 zFrontier](https://www.zfrontier.com/app)
+- 2026-12-20：[[GB]G·WORKS 01: TYPE-70 INFINITE](https://www.zfrontier.com/app/flow/ZR8XdpaYRGrr)
+- 2026-12-22：[[IC] RHINO60 Custom Keyboard - JACKY DESIGN](https://geekhack.org/index.php&topic=127131.0)
+- 2026-12-22：[[IC] GMK CYL Purple. \| GB October 10 - November 10 2026](https://geekhack.org/index.php&topic=126580.0)
+- 2026-12-22：[[IC] GMK CYL Hephaestus](https://geekhack.org/index.php&topic=127114.0)
+- 2026-12-22：[[IC] KKB Chocomint (was epbt) \| Novelty hot fixed\|CA vendor confirmed!\|](https://geekhack.org/index.php&topic=116215.0)
+- 2026-12-22：[[IC] GMK CYL Zombie - Update - GB in October](https://geekhack.org/index.php&topic=125947.0)
+- 2026-12-22：[[IC] GMK CYL OBON \| New Kits](https://geekhack.org/index.php&topic=126920.0)
+- 2026-12-22：[[IC] GMK CYL VPE](https://geekhack.org/index.php&topic=126955.0)
+- 2026-12-22：[[IC] KeyMaze Eden Sin](https://geekhack.org/index.php&topic=127126.0)
+- 2026-12-22：[[IC] DCS Nights](https://geekhack.org/index.php&topic=126959.0)
+- 2026-12-22：[[IC] GMK CYL Cleopatra : The Last Pharaoh! GB SOON!](https://geekhack.org/index.php&topic=125747.0)
+- 2026-12-22：[[IC] GMK CYL 9_0pcode_0verflow_9](https://geekhack.org/index.php&topic=126539.0)
+- 2026-12-22：[[IC] Code:002 TKL Keyboard](https://geekhack.org/index.php&topic=126879.0)
+- 2026-12-22：[[IC] GMK Knight](https://geekhack.org/index.php&topic=126906.0)
+- 2026-12-22：[[IC] GMK CYL Icon Beige](https://geekhack.org/index.php&topic=125671.0)
+- 2026-12-22：[[IC] MW Datenshi](https://geekhack.org/index.php&topic=126968.0)
+- 2026-12-22：[[IC] GMK CYL Draco](https://geekhack.org/index.php&topic=127089.0)
+- 2026-12-22：[[IC] PBTfans IDOL TENSHI ♥\3](https://geekhack.org/index.php&topic=127113.0)
+- 2026-12-22：[[IC] PBTfans Luna](https://geekhack.org/index.php&topic=127059.0)
+- 2026-12-22：[[IC] KeyKobo - Retro Red Light \| Tripleshot](https://geekhack.org/index.php&topic=120439.0)
+- 2026-12-22：[[IC] SA SAIL R2](https://geekhack.org/index.php&topic=127104.0)
+- 2023-07-07：赞   1
+- 2023-06-13：237   1253
+- 2023-05-26：98   68
+- 2023-05-21：66   35
+- 2023-05-20：10   13
+- 2023-05-20：152   120
+- 2023-05-01：48   68
+- 2023-04-07：96   85
+- 2023-03-25：33   31
+- 2026-12-22：[[GB] GMK Distortion - Punk Rock Inspired Keyset](https://geekhack.org/index.php&topic=126849.0)
+- 2026-12-22：[[GB] Rukia - polycarb - round 2](https://geekhack.org/index.php&topic=105770.0)
+- 2026-12-22：[[GB] Evolv \| Four years later, it's here](https://geekhack.org/index.php&topic=122525.0)
+- 2026-12-22：[[GB] Ursus - EC & MX 65% \| GB ending on January 10. (2027)](https://geekhack.org/index.php&topic=127337.0)
+- 2026-12-22：[[GB] Last Day to Join Dec 18! DCS Nights \| Collab Board](https://geekhack.org/index.php&topic=127328.0)
+- 2026-12-22：[[GB] NP-R - Numpad Retro. UNITS ARE BEING DELIVERED TO VENDORS CH FORWARDERS](https://geekhack.org/index.php&topic=126401.0)
+- 2026-12-22：[[GB] GMK CYL Blanks](https://geekhack.org/index.php&topic=127218.0)
+- 2026-12-22：[[GB] GMK Denim](https://geekhack.org/index.php&topic=101077.0)
+- 2026-12-22：[[GB] F104+SSK+122+62+77+50+Ergo orders now open! Kishsaver+Industrial Model F](https://geekhack.org/index.php&topic=79141.0)
+- 2026-12-22：[[GB] DCS Blurplish - 40's Kit \| Group buy live to 12/9/26](https://geekhack.org/index.php&topic=127322.0)
+- 2026-12-22：[[GB] GMK CYL Prussian Alert \| Completed](https://geekhack.org/index.php&topic=126687.0)
+- 2026-12-22：[[GB] GMK Salamander](https://geekhack.org/index.php&topic=127233.0)
+- 2026-12-22：[[GB] MW Meteor Dreams](https://geekhack.org/index.php&topic=126884.0)
+- 2026-12-22：[[GB] TMK Alps64 - 60% PCB for Alps](https://geekhack.org/index.php&topic=69740.0)
+- 2026-12-22：[[GB] GMK CYL Selene \| Production Complete](https://geekhack.org/index.php&topic=126681.0)
+- 2026-12-22：[[GB] GMK CYL Purple. \| MoQ reached!](https://geekhack.org/index.php&topic=127128.0)
+- 2026-12-22：[[GB] SA Paperwork - a 40% Keyset](https://geekhack.org/index.php&topic=127326.0)
+- 2026-12-22：[[GB] GMK Just Beachy - Now Delivering!](https://geekhack.org/index.php&topic=125359.0)
+- 2026-12-22：[[GB] KKB Cobalt - Khor custom cable available!](https://geekhack.org/index.php&topic=127068.0)
+- 2026-12-22：[[GB] GMK CYL Zombie](https://geekhack.org/index.php&topic=127320.0)
+- 2026-12-21：[Custom Keyboard - Mechanical Keyboards Custom - RGB, Hot Swap](https://www.alibaba.com/discover/mechanical-keyboards-custom_3.html?category=202220243)
+- 2026-12-20：[【IC/GB】KoiLab Healer60%正式开团](https://www.zfrontier.com/app/flow/pvE6kRqwl315)
+- 2026-12-22：[review](https://kbd.news/column/review/)
 - 2026-12-21：[WOOTING满改键盘-WOOTING满改键盘促销价格、WOOTING满改键盘品牌 - 淘宝](https://guangtao.taobao.com/product-6880d3dcb1ff0e579b5f271e00248f4aedcba83ab9745bda3c2f13501fa890bb.html)
 - 2026-12-18：[[IC] Horizon TKL](https://www.zfrontier.com/app/flow/nnR3bgnr6Jpv)
 - 2026-12-20：[H1s, Obsidians, and more Switch Drama](https://www.theremingoat.com/s/H1s-Obsidians-and-more-Switch-Drama.pdf)
@@ -707,7 +768,6 @@
 - 2026-12-13：[[选色 & GB预告] Horizon TKL](https://www.zfrontier.com/app/flow/PlR9qmzxRPO1)
 - 2026-12-14：[Grand TKL 客制化机械键盘套件](https://www.zfrontier.com/app/mch/oepby9k4aVaP)
 - 2026-12-13：[[GB] Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr)
-- 2026-12-12：[[GB]VisionDN87 套件|机械/磁轴](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj)
 - 2026-12-13：[【GB】FOXORA Sunday 98|全铝三模98配列|9.4 20:00正式开团](https://www.zfrontier.com/app/flow/rEW81qQly7B3)
 - 2026-12-09：[Akuma60的预购团](https://www.zfrontier.com/app/flow/BQq6Wl9JlwOV)
 - 2026-12-14：[【GB】再一次的初见——1TAP R60](https://m.zfrontier.com/app/flow/ZNvbjBLa9E0y)
@@ -945,7 +1005,7 @@
 - 2026-12-01：[(有抽奖)汇报原创细黑线盲订团进度情报非复刻,还有关于某人所做之事的回应](https://m.zfrontier.com/app/flow/XMBdyA8Xb67A)
 - 2026-12-03：[【GB 团购开启】Linedge 65% - 圆润时代的锐利异类](https://www.zfrontier.com/app/flow/Yy8VABwAoZ01)
 - 2026-11-30：[[选色 & GB预告] Horizon TKL](https://www.zfrontier.com/app/flow/PlR9qmzxRPO1)
-- 2026-11-28：[【GB现货团】折纸100 大配列套件（截团 10-07 · 预计10月底出货）](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
+- 2026-11-28：[【GB现货团】折纸100 大配列套件](https://www.zfrontier.com/app/flow/ywBAonGbpdWd)
 - 2026-12-03：[[GB] Horizon TKL](https://www.zfrontier.com/app/flow/BXN9nQLn36Yr)
 - 2026-11-29：[Milkyway MASS 80](https://m.zfrontier.com/app/eqp/flows/0Bx1G5zYveeY)
 - 2026-11-30：[【GB】Syrin TKL 准现货发售](https://m.zfrontier.com/app/flow/xW6BVXqmA9lp)
@@ -1027,14 +1087,9 @@
 - 2026-12-03：[Discover features](https://keycaplendar.com/image)
 - 2026-12-03：资源库初版上线。本周圈层动态详见周报存档。
 
-<details class="keb-archive"><summary>已归档（6）</summary>
+<details class="keb-archive"><summary>已归档（1）</summary>
 
-- 2026-12-13：[[GB] DCS Nights Alps & MX | Collab Board Announced! Ends Dec 18（截团 12-18）](https://geekhack.org/index.php?topic=127328.msg3220975)
-- 2026-12-03：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
-- 2026-12-08：[【GB】Wind-bonre60（开团 06-29 · 截团 07-14）](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
-- 2026-12-02：[【GB】D.CR-8 早鸟开启!（开团 05-26 · 截团 06-26）](https://www.zfrontier.com/app/flow/J9q0ygv3KAvN)
-- 2026-12-02：[【GB】Dock77团购延期公告（截团 10-30）](https://www.zfrontier.com/app/flow/vEBAEwlZEVEN)
-- 2026-12-03：[【GB】Wind-bonre60（开团 06-29 · 截团 07-14）](https://www.zfrontier.com/app/flow/KobaOnKbaGqP)
+- 2026-12-12：[[GB]VisionDN87 套件|机械/磁轴（开团 06-02 · 截团 06-26）](https://www.zfrontier.com/app/flow/v6g73a0oY5Bj)
 </details>
 <!-- dynamics:circle:end -->
 <!-- circle-feed:end -->
