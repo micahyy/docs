@@ -1,0 +1,118 @@
+# Rush87-TL
+
+[QQ Group]
+
+    677654482
+
+## 2. Specifications
+
+| Item          | Value        | Note                                                  |
+| ------------- | ------------ | ----------------------------------------------------- |
+| Layout        | TKL full size, 87 keys | Standard ANSI, single F-row footprint         |
+| MCU           | AT32F405     | LQFP64, STM32F405 pin compatible                       |
+| Polling       | 8 kHz        | USB OTG-HS, bInterval=1                                |
+| Latency       | 0.125 ms     | Measured scan rate ~19800/s, 2.5x margin for 8K         |
+| Debounce      | 1~5 ms, 5 steps | Driver "Controls > Input"; default 1 ms, saved on device |
+| N-Key Rollover| Supported    | Toggle on the driver "Features" page, USB only          |
+| Lighting      | 91 per-key + 26 back-lit bar | PC6 → WS2812 (per-key), PC8 → WS2812 (bar), both hard PWM + DMA |
+| Connector     | Type-C       |                                                        |
+| Mode          | Wired only   | No BT / 2.4G                                           |
+| Remappable    | Yes          | 4 layers, saved on device                              |
+| Driver name   | Rush87-TL    | VID 0x4A17 / PID 0x544C                                |
+
+## 3. Shortcuts (factory keymap)
+
+Two bottom-row Fn keys: **Fn** is the Right GUI position (`MO(1)`), **Fn2** is the Right Alt position (`MO(2)`). The Right Ctrl position stays as `KC_RCTL`. `KC_RALT` moves to the Fn layer on the same key (Fn + Right Alt = Alt).
+
+### 3.1 Fn layer (lighting / media)
+
+| Shortcut             | Function                                          | QMK keycode |
+| -------------------- | ------------------------------------------------- | ----------- |
+| FN + Right Shift     | Per-key lighting on/off                            | `RM_TOGG`   |
+| FN + Z               | Per-key effect next                                | `RM_NEXT`   |
+| FN + A / S / D / F   | Brightness / Hue / Saturation / Speed up           | `RM_VALU/HUEU/SATU/SPDU` |
+| FN + X / C / V / B   | Brightness / Hue / Saturation / Speed down         | `RM_VALD/HUED/SATD/SPDD` |
+| FN + P               | Play / Pause                                       | `KC_MPLY`   |
+| FN + ←               | Previous track                                     | `KC_MPRV`   |
+| FN + →               | Next track                                         | `KC_MNXT`   |
+| FN + ↑               | Volume up                                          | `KC_VOLU`   |
+| FN + ↓               | Volume down                                        | `KC_VOLD`   |
+| FN + Backspace       | Open Calculator                                    | `KC_CALC`   |
+| FN + Right Alt       | Restore Alt                                        | `KC_RALT`   |
+| FN + Right GUI       | Game mode (locks Win key)                          | `GU_TOGG`   |
+| FN + PAUS            | Enter bootloader                                   | `QK_BOOT`   |
+
+The F-row keeps its existing media / system bindings on the Fn layer: `FN + F1..F12` = brightness down/up, My Computer, Find, Media Select, Prev/Play/Next, Mute/Volume down/Volume up, Calculator.
+
+### 3.2 Fn2 layer (system / back-lit bar)
+
+| Shortcut             | Function                                                          | QMK keycode    |
+| -------------------- | ----------------------------------------------------------------- | -------------- |
+| FN2 + ESC            | Factory reset                                                     | `EE_CLR`       |
+| FN2 + Left Ctrl      | Enter bootloader                                                  | `QK_BOOT`      |
+| FN2 + N              | N-Key Rollover toggle                                             | `NK_TOGG`      |
+| FN2 + Left Shift     | Back-lit bar on/off (re-press returns to last effect)              | `CZMB_TOGG`    |
+| FN2 + Z              | Back-lit bar effect next (skips off)                              | `CZMB_NEXT`    |
+
+Unmapped keys on the Fn2 layer keep their base function (`_______`), so typing still works while the layer is held.
+
+## 4. Lighting
+
+- **91 per-key LEDs**: 36 QMK `rgb_matrix` effects, brightness / speed / color on the driver "Lighting › Per-key" page. Default brightness 140, cap 170 (91 LEDs at full would exceed the USB 500 mA limit).
+- **26 back-lit bar LEDs**: 12 effects on the driver "Lighting › Back Bar" page, independent of the per-key layer. Power-on default is rainbow-swirl at brightness 120, non-persistent (not saved to EEPROM).
+- **Status indicators reuse per-key LEDs**: Caps Lock lights the 2 LEDs under the Caps key, Scroll Lock lights the ScrLock key, holding Fn lights the Fn key. All white; disabled while host is suspended.
+- **Status LEDs stay on after per-key lighting is off** (customer requirement): `Fn+LSFT` turns off the 91-LED effect layer, but status LEDs are refreshed by `matrix_scan_kb()` on state change plus a 200 ms safety net.
+- **Multi-LED keys light up fully**: Space (5 LEDs) and Caps (2 LEDs) light every LED in the key, not just the last one hit (reactive / splash / typing effect family).
+
+## 5. Driver
+
+No JSON file is needed with the online drivers:
+
+[cat.micah.vip](https://cat.micah.vip/) (recommended)
+
+[via.micah.vip](https://via.micah.vip/)
+
+[micahyy.github.io](https://micahyy.github.io/) (overseas)
+
+The driver "Features" page exposes: N-Key Rollover toggle, Factory reset, Enter Bootloader.
+
+The driver "Controls › Input" page offers a 1 / 2 / 3 / 4 / 5 ms debounce selector: lower is faster, higher absorbs more switch chatter. A keypress is reported on the frame it is detected (`sym_eager_pk`), so the setting only controls how long the key is ignored afterwards - reducing it does not add first-key latency. The selection is stored on the keyboard and survives a power cycle; "Factory reset" returns it to 1 ms.
+
+With the official VIA app, download the JSON definition (keyboard name Rush87-TL) and follow the VIA guide:
+
+<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> (2026-12-22, 6.1 KB)
+
+## 6. Flashing
+
+- Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
+  `czmao_rush87_tl_via_20261222-215020.uf2` from the table below into it
+- Or click "Enter Bootloader" on the driver "Features" page, same result
+- Firmware updates keep your keymap and settings; only "Factory reset" clears them
+
+## 7. Firmware downloads
+
+| File | Purpose | Date | Size |
+| :-- | :-- | :-- | :-- |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-215020.uf2" download>czmao_rush87_tl_via_20261222-215020.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-22 | 78 KB |
+| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-22 | 6.1 KB |
+
+Changes vs the earlier 2026-12-22 build: `Fn2` moved from the Right Ctrl position to the Right Alt position, Right Ctrl restored to `KC_RCTL`, `KC_RALT` relocated onto the Fn layer's same physical key. All shortcuts follow the finalized "87-key common" table (see §3).
+
+## 8. Rush87-TL vs Rush87-Weld
+
+| Item        | Rush87-TL                                          | Rush87-Weld                             |
+| ----------- | -------------------------------------------------- | --------------------------------------- |
+| Lighting    | 91 per-key + 26 back bar (WS2812 PWM+DMA)          | None (only Caps / Scroll Lock indicators) |
+| Layers      | 4 (Base / Fn / Fn2 / spare)                        | 2 (Base / Fn)                           |
+| Fn2 layer   | Yes: `EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` | Not implemented                     |
+| F-row       | Standard 12-key                                    | 12 / 13-key overlapping footprints      |
+| Right-bottom| Right GUI = `MO(1)`, Right Alt = `MO(2)`, Right Ctrl = `KC_RCTL` | Two `MO(1)` keys (right of RShift and between RAlt/RCtl) |
+| Driver name | Rush87-TL / VID 0x4A17 / PID 0x544C                | Rush87-Weld / VID 0x4A17 / PID 0x4A87   |
+
+Different PCB and case; the firmware is not interchangeable. What the two boards share is the 8 kHz MCU stack (AT32F405 + CherryUF2 bootloader + 1~5 ms adjustable debounce).
+
+## 9. Compatible case
+
+| Product | Case | Status |
+| :-- | :-- | :-- |
+| RUSH87-TL | Seal80 | Verified |
