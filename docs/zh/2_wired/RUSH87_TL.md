@@ -85,7 +85,7 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261224-150004.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261224-160000.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
 
@@ -93,10 +93,10 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **第一版固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 77 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-160000.uf2" download>czmao_rush87_tl_via_20261224-160000.uf2</a> | **第一版固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 87 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-24 | 6.9 KB |
 
-本固件为 Rush87-TL 的**第一版（v1.0）**，出厂与首次刷写均用此件。快捷键以 §3 定稿表为准：Fn 层顶行 F1~F12 透传（Fn+F 键 = 原 F 键）、Fn 层右 Alt 位 = `MO(2)`（`Fn+右Alt` 进入 Fn2）、Fn2 层背部灯带亮度/色相/饱和/速度四个参数加减齐全（共 10 个 `CZMB_*` 键码）。
+本固件为 Rush87-TL 的**第一版（v1.0）**，出厂与首次刷写均用此件。快捷键以 §3 定稿表为准：Fn 层顶行 F1~F12 透传（Fn+F 键 = 原 F 键）、Fn 层右 Alt 位 = `MO(2)`（`Fn+右Alt` 进入 Fn2）、Fn2 层背部灯带亮度/色相/饱和/速度四个参数加减齐全（共 10 个 `CZMB_*` 键码）。本版同时修正了背部灯带「关不掉」（选「关闭」/按开关后停在最后一帧），并内置了 HID 调试输出（QMK Toolbox 可每秒读回报率/扫描率/去抖）。
 
 ## 8.Rush87-TL 与 Rush87-Weld 的区别
 
