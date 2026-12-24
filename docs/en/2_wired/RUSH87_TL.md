@@ -9,7 +9,6 @@
 | Item          | Value        | Note                                                  |
 | ------------- | ------------ | ----------------------------------------------------- |
 | Layout        | TKL full size, 87 keys | Standard ANSI, single F-row footprint         |
-| MCU           | AT32F405     | LQFP64, STM32F405 pin compatible                       |
 | Polling       | 8 kHz        | USB OTG-HS, bInterval=1                                |
 | Latency       | 0.125 ms     | Measured scan rate ~19800/s, 2.5x margin for 8K         |
 | Debounce      | 1~5 ms, 5 steps | Driver "Controls > Input"; default 1 ms, saved on device |

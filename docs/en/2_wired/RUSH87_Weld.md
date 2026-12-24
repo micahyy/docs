@@ -9,7 +9,6 @@
 | Item          | Value        | Note                                                  |
 | ------------- | ------------ | ----------------------------------------------------- |
 | Layout        | TKL full size | Top F-row has 12 / 13 key footprints, see section 4    |
-| MCU           | AT32F405     | LQFP64, STM32F405 pin compatible                       |
 | Polling       | 8 kHz        | USB OTG-HS, bInterval=1                                |
 | Latency       | 0.125 ms     |                                                        |
 | Debounce      | 1~5 ms, 5 steps | Driver "Controls > Input"; default 1 ms, saved on device |
