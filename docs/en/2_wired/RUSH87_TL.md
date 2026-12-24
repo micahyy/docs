@@ -94,10 +94,10 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-160000.uf2" download>czmao_rush87_tl_via_20261224-160000.uf2</a> | **First release (v1.0)**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 87 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-160000.uf2" download>czmao_rush87_tl_via_20261224-160000.uf2</a> | **v1.1 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 87 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
-This is the **first release (v1.0)** of the Rush87-TL - use it for both factory and first-time flashing. Shortcuts follow the finalized table in §3: the Fn-layer top-row F1~F12 are transparent (`Fn + F-key` = plain `F-key`), the Fn-layer Right Alt key is `MO(2)` (Fn + Right Alt enters Fn2), and the Fn2-layer back bar exposes all four parameters (brightness / hue / saturation / speed) up and down (10 `CZMB_*` keycodes in total). This build also fixes the back bar not turning off ("Off" / the toggle used to freeze on the last frame), and ships with HID debug output so QMK Toolbox prints report rate / scan rate / debounce once per second.
+This is the **v1.1 update firmware** of the Rush87-TL (upgrades the v1.0 that shipped on the boards). Fixed / added: (1) the back contour light bar could not be turned off ("Off" / `Fn2 + Left Shift` used to freeze on the last frame) - it now turns off correctly; (2) HID debug output is added, so connecting QMK Toolbox prints report rate / scan rate / debounce once per second. Shortcuts and the light-bar keys are unchanged, and updating keeps your saved keymap and settings. Shortcuts follow the finalized table in §3: the Fn-layer top-row F1~F12 are transparent (`Fn + F-key` = plain `F-key`), the Fn-layer Right Alt key is `MO(2)` (Fn + Right Alt enters Fn2), and the Fn2-layer back bar exposes all four parameters (brightness / hue / saturation / speed) up and down (10 `CZMB_*` keycodes in total).
 
 ## 8. Rush87-TL vs Rush87-Weld
 
