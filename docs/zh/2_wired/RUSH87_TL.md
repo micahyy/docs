@@ -83,7 +83,7 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261222-215020.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261224-144859.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
 
@@ -91,10 +91,10 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-215020.uf2" download>czmao_rush87_tl_via_20261222-215020.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-22 | 78 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-144859.uf2" download>czmao_rush87_tl_via_20261224-144859.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 78 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-22 | 6.1 KB |
 
-本版变化（对比 2026-12-22 早批次）：`Fn2` 从右下「右 Ctrl」位搬至「右 Alt」位，最右那颗（右 Ctrl 位）还原 `KC_RCTL`；`KC_RALT` 挪到 Fn 层同一颗；顶部快捷键全部按「87 键通用」表定稿（详见 §3）。
+本版变化：快捷键按「87 键通用」表完整定稿（详见 §3）——`Fn2` 从右下「右 Ctrl」位搬至「右 Alt」位，最右那颗（右 Ctrl 位）还原 `KC_RCTL`；`KC_RALT` 挪到 Fn 层同一颗。若之前刷的是 2026-12-22 的旧批次（`...215020` 及更早），其键位早于本次定稿的源码修改，快捷键会与本表不符，请刷本件覆盖。
 
 ## 8.Rush87-TL 与 Rush87-Weld 的区别
 

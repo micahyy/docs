@@ -84,7 +84,7 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_tl_via_20261222-215020.uf2` from the table below into it
+  `czmao_rush87_tl_via_20261224-144859.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
 
@@ -92,10 +92,10 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-215020.uf2" download>czmao_rush87_tl_via_20261222-215020.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-22 | 78 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-144859.uf2" download>czmao_rush87_tl_via_20261224-144859.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 78 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-22 | 6.1 KB |
 
-Changes vs the earlier 2026-12-22 build: `Fn2` moved from the Right Ctrl position to the Right Alt position, Right Ctrl restored to `KC_RCTL`, `KC_RALT` relocated onto the Fn layer's same physical key. All shortcuts follow the finalized "87-key common" table (see §3).
+Changes: all shortcuts follow the finalized "87-key common" table (see §3) - `Fn2` moved from the Right Ctrl position to the Right Alt position, Right Ctrl restored to `KC_RCTL`, `KC_RALT` relocated onto the Fn layer's same physical key. If you previously flashed a 2026-12-22 build (`...215020` or earlier), its keymap predates the finalized source edit and its shortcuts will not match this table - flash this build to overwrite.
 
 ## 8. Rush87-TL vs Rush87-Weld
 
