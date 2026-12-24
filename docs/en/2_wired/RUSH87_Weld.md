@@ -17,7 +17,7 @@
 | Lighting      | None         | No WS2812 on board; only Caps Lock / Scroll Lock LEDs   |
 | Connector     | Type-C       |                                                        |
 | Mode          | Wired only   | No BT / 2.4G                                           |
-| Remappable    | Yes          | 4 layers, saved on device                              |
+| Remappable    | Yes          | 3 layers (Base / Fn / Fn2), saved on device                |
 | Driver name   | Rush87-Weld  | VID 0x4A17 / PID 0x4A87                                |
 
 ## 3. Shortcuts (factory keymap)
