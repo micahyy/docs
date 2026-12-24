@@ -61,7 +61,8 @@ jobs:
               "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2" \
               "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-215020.uf2" \
               "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-201356.uf2" \
-              "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-213540.uf2"; do
+              "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-213540.uf2" \
+              "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-144859.uf2"; do
               if [ -e "$f" ]; then rm -f "$f"; echo "PURGED $f"; else echo "PURGE_SKIP $f"; fi
             done
             test -f "$TARGET/index.html" || { echo "ERROR: index.html missing after sync"; exit 1; }

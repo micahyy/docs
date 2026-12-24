@@ -21,7 +21,7 @@
 
 ## 3.快捷键（出厂默认键层）
 
-Fn 有两颗：右下「右 Alt」位为 Fn2（`MO(2)`），右下「右 GUI」位为 Fn（`MO(1)`），最右「右 Ctrl」位保持 `KC_RCTL` 不变。被 Fn2 占掉的 `KC_RALT` 放在 Fn 层同一颗（`Fn + 右Alt = Alt`）。
+Fn 有两颗：右下「右 Alt」位为 Fn2（`MO(2)`），右下「右 GUI」位为 Fn（`MO(1)`），最右「右 Ctrl」位保持 `KC_RCTL` 不变。Fn 层的同一颗「右 Alt」位已改为 `MO(2)`（`Fn + 右Alt` 进入 Fn2 层）。
 
 ### 3.1 Fn 层（灯效 / 媒体）
 
@@ -37,11 +37,11 @@ Fn 有两颗：右下「右 Alt」位为 Fn2（`MO(2)`），右下「右 GUI」�
 | FN + ↑              | 音量 +              | `KC_VOLU`   |
 | FN + ↓              | 音量 −              | `KC_VOLD`   |
 | FN + Backspace      | 打开计算器             | `KC_CALC`   |
-| FN + 右 Alt          | 恢复 Alt 功能         | `KC_RALT`   |
+| FN + 右 Alt          | 进入 Fn2 层         | `MO(2)`     |
 | FN + 右 GUI          | 游戏模式（锁 Win 键）      | `GU_TOGG`   |
 | FN + PAUS           | 进入 Bootloader     | `QK_BOOT`   |
 
-顶行 F 区在 Fn 层同时保留了原有媒体 / 系统键：`FN + F1~F12` 依次是亮度减 / 加、我的电脑、查找、选择、上一曲 / 播放 / 下一曲、静音 / 音量减 / 音量加、计算器。
+顶行 F1~F12 的媒体 / 系统快捷键已全部取消（Fn 层为透传，`Fn + F 键` = 原 `F 键`）；仅 `Fn + PAUS` 保留进 Bootloader。
 
 ### 3.2 Fn2 层（系统 / 背部灯带）
 
@@ -52,6 +52,8 @@ Fn 有两颗：右下「右 Alt」位为 Fn2（`MO(2)`），右下「右 GUI」�
 | FN2 + N            | 全键无冲开 / 关          | `NK_TOGG`       |
 | FN2 + 左 Shift      | 背部轮廓灯带开关（关后再按回到上次灯效） | `CZMB_TOGG`     |
 | FN2 + Z            | 背部轮廓灯带灯效切换（跳过关闭）    | `CZMB_NEXT`     |
+| FN2 + A / S / D / F  | 灯带 亮度 / 色相 / 饱和 / 速度 加 | `CZMB_VALU/HUEU/SATU/SPDU` |
+| FN2 + X / C / V / B  | 灯带 亮度 / 色相 / 饱和 / 速度 减 | `CZMB_VALD/HUED/SATD/SPDD` |
 
 Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符。
 
@@ -79,11 +81,11 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 使用官方 VIA 驱动时需下载 JSON（键盘名 Rush87-TL），并参照 VIA 使用教程：
 
-<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a>（2026-12-22，6.1 KB）
+<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a>（2026-12-24，6.9 KB）
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261224-144859.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261224-150004.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
 
@@ -91,10 +93,10 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-144859.uf2" download>czmao_rush87_tl_via_20261224-144859.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 78 KB |
-| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-22 | 6.1 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 77 KB |
+| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-24 | 6.9 KB |
 
-本版变化：快捷键按「87 键通用」表完整定稿（详见 §3）——`Fn2` 从右下「右 Ctrl」位搬至「右 Alt」位，最右那颗（右 Ctrl 位）还原 `KC_RCTL`；`KC_RALT` 挪到 Fn 层同一颗。若之前刷的是 2026-12-22 的旧批次（`...215020` 及更早），其键位早于本次定稿的源码修改，快捷键会与本表不符，请刷本件覆盖。
+本版变化：① 取消 Fn 层顶行 F1~F12 的媒体/系统快捷键（恢复透传）；② Fn 层右 Alt 位由 `KC_RALT` 改为 `MO(2)`（`Fn+右Alt` 进入 Fn2）；③ Fn2 层背部灯带补齐亮度/色相/饱和/速度四个参数的加减，与 Fn 层轴灯同布局。若之前刷的是 2026-12-22 及 `...144859` 旧批次，快捷键与本表不符，请刷本件覆盖。
 
 ## 8.Rush87-TL 与 Rush87-Weld 的区别
 

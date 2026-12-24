@@ -21,7 +21,7 @@
 
 ## 3. Shortcuts (factory keymap)
 
-Two bottom-row Fn keys: **Fn** is the Right GUI position (`MO(1)`), **Fn2** is the Right Alt position (`MO(2)`). The Right Ctrl position stays as `KC_RCTL`. `KC_RALT` moves to the Fn layer on the same key (Fn + Right Alt = Alt).
+Two bottom-row Fn keys: **Fn** is the Right GUI position (`MO(1)`), **Fn2** is the Right Alt position (`MO(2)`). The Right Ctrl position stays as `KC_RCTL`. On the Fn layer the same Right Alt key is now `MO(2)` (Fn + Right Alt enters the Fn2 layer).
 
 ### 3.1 Fn layer (lighting / media)
 
@@ -37,11 +37,11 @@ Two bottom-row Fn keys: **Fn** is the Right GUI position (`MO(1)`), **Fn2** is t
 | FN + ↑               | Volume up                                          | `KC_VOLU`   |
 | FN + ↓               | Volume down                                        | `KC_VOLD`   |
 | FN + Backspace       | Open Calculator                                    | `KC_CALC`   |
-| FN + Right Alt       | Restore Alt                                        | `KC_RALT`   |
+| FN + Right Alt       | Enter Fn2 layer                                    | `MO(2)`     |
 | FN + Right GUI       | Game mode (locks Win key)                          | `GU_TOGG`   |
 | FN + PAUS            | Enter bootloader                                   | `QK_BOOT`   |
 
-The F-row keeps its existing media / system bindings on the Fn layer: `FN + F1..F12` = brightness down/up, My Computer, Find, Media Select, Prev/Play/Next, Mute/Volume down/Volume up, Calculator.
+The top-row `FN + F1..F12` media / system bindings have been removed (transparent on the Fn layer, so `FN + F-key` = plain `F-key`); only `FN + PAUS` is kept to enter the bootloader.
 
 ### 3.2 Fn2 layer (system / back-lit bar)
 
@@ -52,6 +52,8 @@ The F-row keeps its existing media / system bindings on the Fn layer: `FN + F1..
 | FN2 + N              | N-Key Rollover toggle                                             | `NK_TOGG`      |
 | FN2 + Left Shift     | Back-lit bar on/off (re-press returns to last effect)              | `CZMB_TOGG`    |
 | FN2 + Z              | Back-lit bar effect next (skips off)                              | `CZMB_NEXT`    |
+| FN2 + A / S / D / F  | Bar brightness / hue / saturation / speed up                       | `CZMB_VALU/HUEU/SATU/SPDU` |
+| FN2 + X / C / V / B  | Bar brightness / hue / saturation / speed down                     | `CZMB_VALD/HUED/SATD/SPDD` |
 
 Unmapped keys on the Fn2 layer keep their base function (`_______`), so typing still works while the layer is held.
 
@@ -79,12 +81,12 @@ The driver "Controls › Input" page offers a 1 / 2 / 3 / 4 / 5 ms debounce sele
 
 With the official VIA app, download the JSON definition (keyboard name Rush87-TL) and follow the VIA guide:
 
-<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> (2026-12-22, 6.1 KB)
+<a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> (2026-12-24, 6.9 KB)
 
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_tl_via_20261224-144859.uf2` from the table below into it
+  `czmao_rush87_tl_via_20261224-150004.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
 
@@ -92,10 +94,10 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-144859.uf2" download>czmao_rush87_tl_via_20261224-144859.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 78 KB |
-| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-22 | 6.1 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 77 KB |
+| <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
-Changes: all shortcuts follow the finalized "87-key common" table (see §3) - `Fn2` moved from the Right Ctrl position to the Right Alt position, Right Ctrl restored to `KC_RCTL`, `KC_RALT` relocated onto the Fn layer's same physical key. If you previously flashed a 2026-12-22 build (`...215020` or earlier), its keymap predates the finalized source edit and its shortcuts will not match this table - flash this build to overwrite.
+Changes in this build: ① the Fn-layer top-row F1~F12 media / system shortcuts are removed (restored to transparent); ② the Fn-layer Right Alt key changed from `KC_RALT` to `MO(2)` (Fn + Right Alt enters Fn2); ③ the Fn2-layer back-lit bar now exposes all four parameters (brightness / hue / saturation / speed) up/down, matching the Fn-layer per-key layout. If you previously flashed the 2026-12-22 builds (`...215020` or earlier) or `...144859`, their keymaps do not match this table - flash this build to overwrite.
 
 ## 8. Rush87-TL vs Rush87-Weld
 
