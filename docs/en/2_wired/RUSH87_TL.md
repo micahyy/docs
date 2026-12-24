@@ -103,10 +103,10 @@ Changes vs the earlier 2026-12-22 build: `Fn2` moved from the Right Ctrl positio
 | Item        | Rush87-TL                                          | Rush87-Weld                             |
 | ----------- | -------------------------------------------------- | --------------------------------------- |
 | Lighting    | 91 per-key + 26 back bar (WS2812 PWM+DMA)          | None (only Caps / Scroll Lock indicators) |
-| Layers      | 4 (Base / Fn / Fn2 / spare)                        | 2 (Base / Fn)                           |
-| Fn2 layer   | Yes: `EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` | Not implemented                     |
+| Layers      | 4 (Base / Fn / Fn2 / spare)                        | 3 (Base / Fn / Fn2)                    |
+| Fn2 layer   | Yes: `EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` | Yes: `EE_CLR` / `QK_BOOT` / `NK_TOGG` (no lighting) |
 | F-row       | Standard 12-key                                    | 12 / 13-key overlapping footprints      |
-| Right-bottom| Right GUI = `MO(1)`, Right Alt = `MO(2)`, Right Ctrl = `KC_RCTL` | Two `MO(1)` keys (right of RShift and between RAlt/RCtl) |
+| Right-bottom| Right GUI = `MO(1)`, Right Alt = `MO(2)`, Right Ctrl = `KC_RCTL` | Key right of RShift = `MO(2)` (PCB "Fn2"), key between RAlt/RCtl = `MO(1)` (PCB "Fn") |
 | Driver name | Rush87-TL / VID 0x4A17 / PID 0x544C                | Rush87-Weld / VID 0x4A17 / PID 0x4A87   |
 
 Different PCB and case; the firmware is not interchangeable. What the two boards share is the 8 kHz MCU stack (AT32F405 + CherryUF2 bootloader + 1~5 ms adjustable debounce).

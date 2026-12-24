@@ -22,7 +22,7 @@
 
 ## 3.快捷键（出厂默认键层）
 
-Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那颗，按住生效。
+Fn 有两颗：右 Shift 右侧那颗标注“Fn2”，以及右下 R Alt 与 R Ctrl 之间那颗标注“Fn”，按住生效。
 
 | 快捷键           | 功能            | 备注              |
 | ------------- | ------------- | --------------- |
@@ -31,9 +31,16 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 | FN + F5       | 媒体选择          |                 |
 | FN + F6 / F7 / F8 | 上一曲 / 播放暂停 / 下一曲 |             |
 | FN + F10 / F11 / F12 | 静音 / 音量减 / 音量加 |                 |
-| FN + 顶行最右列   | 打开计算器         | 13 键配列的 F13 位置  |
+| FN + P        | 播放 / 暂停         | Consumer 页 HID   |
+| FN + Backspace | 打开计算器        |                 |
+| FN + ←        | 上一曲            |                 |
+| FN + →        | 下一曲            |                 |
+| FN + ↑        | 音量 +             |                 |
+| FN + ↓        | 音量 −             |                 |
 | FN + ScrLk    | 进入 Bootloader | 等效驱动里的「进入 BOOT」  |
-| FN + ↑ ← ↓ →  | 方向键           | 方向键在两个键层都是原功能   |
+| FN2 + ESC     | 恢复出厂设置      |                 |
+| FN2 + 左 Ctrl   | 进入 Bootloader |                 |
+| FN2 + N       | 全键无冲开 / 关   |                 |
 
 默认键层没有灯光快捷键（本板无灯效）。需要更多功能时，可在驱动里把任意空闲键
 改成媒体键、系统键或层切换键，改完即存盘。
@@ -70,7 +77,7 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_20261222-201356.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_20261224-094643.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
 
@@ -78,10 +85,10 @@ Fn 有两颗：右 Shift 右侧那颗，以及右下 R Alt 与 R Ctrl 之间那�
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2" download>czmao_rush87_weld_via_20261222-201356.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-22 | 53 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261224-094643.uf2" download>czmao_rush87_weld_via_20261224-094643.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 54 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA 键位定义（键盘名 Rush87-Weld），在线驱动不需要 | 2026-12-22 | 8.2 KB |
 
-旧版 `czmao_rush87_weld_via_261217.uf2`（2026-12-17）已下架；已刷旧版的用户直接升级到上表新版即可，键位与配置不会丢。
+旧版 `czmao_rush87_weld_via_20261222-201356.uf2`（2026-12-22）已下架；已刷旧版的用户直接升级到上表新版即可，键位与配置不会丢。
 
 ## 8.适配外壳
 

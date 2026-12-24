@@ -57,7 +57,8 @@ jobs:
             # 后服务器上仍会残留，这里按名单显式清掉（名单内路径不存在则跳过）。
             for f in \
               "$TARGET/downloads/firmware/RUSH87Weld/ba_czmao_rush87_weld_combined_261217.hex" \
-              "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_boot_261217.hex"; do
+              "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_boot_261217.hex" \
+              "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2"; do
               if [ -e "$f" ]; then rm -f "$f"; echo "PURGED $f"; else echo "PURGE_SKIP $f"; fi
             done
             test -f "$TARGET/index.html" || { echo "ERROR: index.html missing after sync"; exit 1; }

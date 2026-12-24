@@ -22,8 +22,8 @@
 
 ## 3. Shortcuts (factory keymap)
 
-There are two Fn keys: the one right of Right Shift, and the one between Right Alt
-and Right Ctrl in the bottom row.
+There are two Fn keys: the one right of Right Shift (labeled "Fn2" on PCB), and the one between Right Alt
+and Right Ctrl in the bottom row (labeled "Fn").
 
 | Shortcut               | Function                 | Note                    |
 | ---------------------- | ------------------------ | ----------------------- |
@@ -32,9 +32,16 @@ and Right Ctrl in the bottom row.
 | FN + F5                | Media select             |                         |
 | FN + F6 / F7 / F8      | Previous / Play-Pause / Next |                     |
 | FN + F10 / F11 / F12   | Mute / Volume down / Volume up |                 |
-| FN + top-right column  | Calculator               | the F13 position        |
+| FN + P                 | Play / Pause             | Consumer page           |
+| FN + Backspace         | Calculator               |                         |
+| FN + ←                | Previous track           |                         |
+| FN + →                | Next track               |                         |
+| FN + ↑                | Volume up                |                         |
+| FN + ↓                | Volume down              |                         |
 | FN + ScrLk             | Enter bootloader         | same as the driver button |
-| FN + Up Left Down Right | Arrow keys              | arrows keep their function on both layers |
+| FN2 + ESC              | Factory reset            |                         |
+| FN2 + Left Ctrl        | Enter bootloader         |                         |
+| FN2 + N                | N-Key Rollover toggle    |                         |
 
 No lighting shortcuts exist because the board has no lighting. Bind any spare key to a
 media, system or layer key in the driver if you need more.
@@ -77,7 +84,7 @@ follow the VIA guide:
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_weld_via_20261222-201356.uf2` from the table below into it
+  `czmao_rush87_weld_via_20261224-094643.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
 
@@ -85,10 +92,10 @@ follow the VIA guide:
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2" download>czmao_rush87_weld_via_20261222-201356.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-22 | 53 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261224-094643.uf2" download>czmao_rush87_weld_via_20261224-094643.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 54 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA keymap definition (keyboard name Rush87-Weld); not needed with the online drivers | 2026-12-22 | 8.2 KB |
 
-The previous `czmao_rush87_weld_via_261217.uf2` (2026-12-17) has been withdrawn; upgrading from it
+The previous `czmao_rush87_weld_via_20261222-201356.uf2` (2026-12-22) has been withdrawn; upgrading from it
 keeps your keymap and settings.
 
 ## 8. Compatible case

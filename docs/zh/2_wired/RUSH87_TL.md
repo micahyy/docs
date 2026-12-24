@@ -102,10 +102,10 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 | 项目        | Rush87-TL                              | Rush87-Weld                          |
 | --------- | -------------------------------------- | ------------------------------------ |
 | 灯光        | 91 颗轴灯 + 26 颗背部轮廓灯带（WS2812 PWM+DMA）     | 无（只有 Caps / Scroll Lock 两颗指示灯）        |
-| 层数        | 4 层（Base / Fn / Fn2 / 备用）                | 2 层（Base / Fn）                       |
-| Fn2 层     | 有：`EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` 一整套 | 无                                   |
+| 层数        | 4 层（Base / Fn / Fn2 / 备用）                | 3 层（Base / Fn / Fn2）                       |
+| Fn2 层     | 有：`EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` 一整套 | 有：`EE_CLR` / `QK_BOOT` / `NK_TOGG`（无灯光相关） |
 | F 区配列     | 标准 12 键                                | 12 / 13 键双 footprint                  |
-| 右下 Fn 位   | 右 GUI 位 `MO(1)`、右 Alt 位 `MO(2)`、右 Ctrl 位 `KC_RCTL` | 右 Shift 右一颗 + 右下 R Alt 与 R Ctrl 之间那颗，都是 `MO(1)` |
+| 右下 Fn 位   | 右 GUI 位 `MO(1)`、右 Alt 位 `MO(2)`、右 Ctrl 位 `KC_RCTL` | 右 Shift 右一颗 = `MO(2)`（PCB 标注 Fn2），右下 R Alt 与 R Ctrl 之间那颗 = `MO(1)`（PCB 标注 Fn） |
 | 驱动识别      | Rush87-TL / VID 0x4A17 / PID 0x544C       | Rush87-Weld / VID 0x4A17 / PID 0x4A87 |
 
 两块板 PCB 与外壳均不同，固件不通用；共用的只有 8 kHz 主控方案（AT32F405 + CherryUF2 引导 + 1~5 ms 去抖五档）。
