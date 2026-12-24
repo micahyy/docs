@@ -94,10 +94,10 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 77 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **First release (v1.0)**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 77 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
-Changes in this build: ① the Fn-layer top-row F1~F12 media / system shortcuts are removed (restored to transparent); ② the Fn-layer Right Alt key changed from `KC_RALT` to `MO(2)` (Fn + Right Alt enters Fn2); ③ the Fn2-layer back-lit bar now exposes all four parameters (brightness / hue / saturation / speed) up/down, matching the Fn-layer per-key layout. If you previously flashed the 2026-12-22 builds (`...215020` or earlier) or `...144859`, their keymaps do not match this table - flash this build to overwrite.
+This is the **first release (v1.0)** of the Rush87-TL - use it for both factory and first-time flashing. Shortcuts follow the finalized table in §3: the Fn-layer top-row F1~F12 are transparent (`Fn + F-key` = plain `F-key`), the Fn-layer Right Alt key is `MO(2)` (Fn + Right Alt enters Fn2), and the Fn2-layer back bar exposes all four parameters (brightness / hue / saturation / speed) up and down (10 `CZMB_*` keycodes in total).
 
 ## 8. Rush87-TL vs Rush87-Weld
 

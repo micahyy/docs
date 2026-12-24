@@ -93,10 +93,10 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 77 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-150004.uf2" download>czmao_rush87_tl_via_20261224-150004.uf2</a> | **第一版固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 77 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-24 | 6.9 KB |
 
-本版变化：① 取消 Fn 层顶行 F1~F12 的媒体/系统快捷键（恢复透传）；② Fn 层右 Alt 位由 `KC_RALT` 改为 `MO(2)`（`Fn+右Alt` 进入 Fn2）；③ Fn2 层背部灯带补齐亮度/色相/饱和/速度四个参数的加减，与 Fn 层轴灯同布局。若之前刷的是 2026-12-22 及 `...144859` 旧批次，快捷键与本表不符，请刷本件覆盖。
+本固件为 Rush87-TL 的**第一版（v1.0）**，出厂与首次刷写均用此件。快捷键以 §3 定稿表为准：Fn 层顶行 F1~F12 透传（Fn+F 键 = 原 F 键）、Fn 层右 Alt 位 = `MO(2)`（`Fn+右Alt` 进入 Fn2）、Fn2 层背部灯带亮度/色相/饱和/速度四个参数加减齐全（共 10 个 `CZMB_*` 键码）。
 
 ## 8.Rush87-TL 与 Rush87-Weld 的区别
 
