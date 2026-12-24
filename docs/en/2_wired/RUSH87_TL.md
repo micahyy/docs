@@ -115,4 +115,4 @@ Different PCB and case; the firmware is not interchangeable. What the two boards
 
 | Product | Case | Status |
 | :-- | :-- | :-- |
-| RUSH87-TL | Seal80 | Verified |
+| RUSH87-TL | Swagkeys Transition Lite | Dedicated PCB, not compatible with other cases |
