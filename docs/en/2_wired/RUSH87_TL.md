@@ -86,7 +86,7 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_tl_via_20261224-160000.uf2` from the table below into it
+  `czmao_rush87_tl_via_20261227-120000.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
 
@@ -94,10 +94,10 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261224-160000.uf2" download>czmao_rush87_tl_via_20261224-160000.uf2</a> | **v1.1 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 87 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261227-120000.uf2" download>czmao_rush87_tl_via_20261227-120000.uf2</a> | **v1.2 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-27 | 86 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
-This is the **v1.1 update firmware** of the Rush87-TL (upgrades the v1.0 that shipped on the boards). Fixed / added: (1) the back contour light bar could not be turned off ("Off" / `Fn2 + Left Shift` used to freeze on the last frame) - it now turns off correctly; (2) HID debug output is added, so connecting QMK Toolbox prints report rate / scan rate / debounce once per second. Shortcuts and the light-bar keys are unchanged, and updating keeps your saved keymap and settings. Shortcuts follow the finalized table in §3: the Fn-layer top-row F1~F12 are transparent (`Fn + F-key` = plain `F-key`), the Fn-layer Right Alt key is `MO(2)` (Fn + Right Alt enters Fn2), and the Fn2-layer back bar exposes all four parameters (brightness / hue / saturation / speed) up and down (10 `CZMB_*` keycodes in total).
+This is the **v1.2 update firmware** of the Rush87-TL (upgrades v1.1; v1.0 shipped on the boards). Fixed / added: (1) **key chatter when RGB is on** - the matrix sampled the columns almost immediately after selecting a row, and the RGB current slowed the column pull-down, so at the high scan rate a held key was misread as down/up/down in sustained bursts (raising the debounce could not mask it); a settling delay is now inserted before reading the columns, and on real hardware the scan rate stays ~11700/s (>=8K) with no more chatter; (2) the back contour light bar now turns off correctly; (3) HID debug output is added, so connecting QMK Toolbox prints report rate / scan rate / debounce once per second. Shortcuts and the light-bar keys are unchanged, and updating keeps your saved keymap and settings. Shortcuts follow the finalized table in §3: the Fn-layer top-row F1~F12 are transparent (`Fn + F-key` = plain `F-key`), the Fn-layer Right Alt key is `MO(2)` (Fn + Right Alt enters Fn2), and the Fn2-layer back bar exposes all four parameters (brightness / hue / saturation / speed) up and down (10 `CZMB_*` keycodes in total).
 
 ## 8. Rush87-TL vs Rush87-Weld
 
