@@ -60,7 +60,7 @@ Unmapped keys on the Fn2 layer keep their base function (`_______`), so typing s
 ## 4. Lighting
 
 - **91 per-key LEDs**: 36 QMK `rgb_matrix` effects, brightness / speed / color on the driver "Lighting › Per-key" page. Default brightness 140, cap 170 (91 LEDs at full would exceed the USB 500 mA limit).
-- **26 back-lit bar LEDs**: 12 effects on the driver "Lighting › Back Bar" page, independent of the per-key layer. Power-on default is rainbow-swirl at brightness 120, non-persistent (not saved to EEPROM).
+- **26 back-lit bar LEDs**: 12 effects on the driver "Lighting › Back Bar" page, independent of the per-key layer. Power-on default is rainbow-swirl at brightness 120; after you switch effects or turn the bar off, that setting is remembered across a power cycle (brightness and color return to defaults on power-up).
 - **Status indicators reuse per-key LEDs**: Caps Lock lights the 2 LEDs under the Caps key, Scroll Lock lights the ScrLock key, holding Fn lights the Fn key. All white; disabled while host is suspended.
 - **Status LEDs stay on after per-key lighting is off** (customer requirement): `Fn+LSFT` turns off the 91-LED effect layer, but status LEDs are refreshed by `matrix_scan_kb()` on state change plus a 200 ms safety net.
 - **Multi-LED keys light up fully**: Space (5 LEDs) and Caps (2 LEDs) light every LED in the key, not just the last one hit (reactive / splash / typing effect family).
@@ -97,7 +97,12 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 | <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261227-164500.uf2" download>czmao_rush87_tl_via_20261227-164500.uf2</a> | **v1.3 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-27 | 86 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
-This is the **v1.3 update firmware** of the Rush87-TL (upgrades v1.2; v1.0 shipped on the boards). Fixed / added: (1) **the back contour light bar turned itself back on after a power cycle when it had been switched off** - the bar mode was never stored in EEPROM, so every power-on reset it to the default effect; the bar mode (including "Off") is now saved to EEPROM and restored after a power cycle (brightness / speed / color still return to defaults); (2) key chatter when RGB is on (fixed in v1.2 by adding a settling delay before reading the columns, real hardware keeps the scan rate ~11700/s >= 8K); (3) the back contour light bar turns off correctly; (4) HID debug output (connect QMK Toolbox to print report rate / scan rate / debounce once per second). Shortcuts and the light-bar keys are unchanged, and updating keeps your saved keymap and settings. Shortcuts follow the finalized table in §3: the Fn-layer top-row F1~F12 are transparent (`Fn + F-key` = plain `F-key`), the Fn-layer Right Alt key is `MO(2)` (Fn + Right Alt enters Fn2), and the Fn2-layer back bar exposes all four parameters (brightness / hue / saturation / speed) up and down (10 `CZMB_*` keycodes in total).
+**Changelog**
+
+- v1.3 (2026-12-27): the back light bar no longer turns itself back on after a power cycle when you switched it off; your chosen bar effect is also remembered.
+- v1.2 (2026-12-27): fixed key chatter (one press sending multiple taps) when RGB lighting is on.
+- v1.1 (2026-12-24): fixed the back light bar not turning off; added debug output.
+- v1.0: first release, shipped on the boards.
 
 ## 8. Rush87-TL vs Rush87-Weld
 
