@@ -21,7 +21,7 @@
 
 ## 3.快捷键（出厂默认键层）
 
-Fn 有两颗：右下「右 Alt」位为 Fn2（`MO(2)`），右下「右 GUI」位为 Fn（`MO(1)`），最右「右 Ctrl」位保持 `KC_RCTL` 不变。Fn 层的同一颗「右 Alt」位已改为 `MO(2)`（`Fn + 右Alt` 进入 Fn2 层）。
+右下「右 GUI」位为 Fn（`MO(1)`），右下「右 Alt」位是普通 Alt（`KC_RALT`），最右「右 Ctrl」位保持 `KC_RCTL`。Fn2 通过 **`Fn + 右 Alt`** 进入（Fn 层的「右 Alt」位为 `MO(2)`）。
 
 ### 3.1 Fn 层（灯效 / 媒体）
 
@@ -85,19 +85,21 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261227-164500.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261228-103000.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
+- 本版调整了默认键位（右 Alt 恢复为普通 Alt）；若你之前自己改过键，需先点「恢复出厂设置」才会吃到新版默认
 
 ## 7.固件下载
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261227-164500.uf2" download>czmao_rush87_tl_via_20261227-164500.uf2</a> | **v1.3 更新固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-27 | 86 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261228-103000.uf2" download>czmao_rush87_tl_via_20261228-103000.uf2</a> | **v1.4 更新固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-28 | 86 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-24 | 6.9 KB |
 
 **更新记录**
 
+- v1.4（2026-12-28）：右 Alt 恢复为普通 Alt；Fn2 改为用 `Fn + 右 Alt` 进入。
 - v1.3（2026-12-27）：背部灯带关闭后，断电重启不会再自动打开；切好的灯带效果也会记住。
 - v1.2（2026-12-27）：修复开着 RGB 灯效时按键连击（按一下出多下）。
 - v1.1（2026-12-24）：修复背部灯带关不掉；新增调试信息输出。
@@ -111,7 +113,7 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 | 层数        | 4 层（Base / Fn / Fn2 / 备用）                | 3 层（Base / Fn / Fn2）                       |
 | Fn2 层     | 有：`EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` 一整套 | 有：`EE_CLR` / `QK_BOOT` / `NK_TOGG`（无灯光相关） |
 | F 区配列     | 标准 12 键                                | 12 / 13 键双 footprint                  |
-| 右下 Fn 位   | 右 GUI 位 `MO(1)`、右 Alt 位 `MO(2)`、右 Ctrl 位 `KC_RCTL` | 右 Shift 右一颗 = `MO(2)`（PCB 标注 Fn2），右下 R Alt 与 R Ctrl 之间那颗 = `MO(1)`（PCB 标注 Fn） |
+| 右下 Fn 位   | 右 GUI 位 Fn `MO(1)`、右 Alt 位普通 `KC_RALT`（Fn2 用 `Fn + 右 Alt` 进入）、右 Ctrl 位 `KC_RCTL` | 右 Shift 右一颗 = `MO(2)`（PCB 标注 Fn2），右下 R Alt 与 R Ctrl 之间那颗 = `MO(1)`（PCB 标注 Fn） |
 | 驱动识别      | Rush87-TL / VID 0x4A17 / PID 0x544C       | Rush87-Weld / VID 0x4A17 / PID 0x4A87 |
 
 两块板 PCB 与外壳均不同，固件不通用；共用的只有 8 kHz 主控方案（AT32F405 + CherryUF2 引导 + 1~5 ms 去抖五档）。

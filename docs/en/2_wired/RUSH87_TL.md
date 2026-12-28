@@ -21,7 +21,7 @@
 
 ## 3. Shortcuts (factory keymap)
 
-Two bottom-row Fn keys: **Fn** is the Right GUI position (`MO(1)`), **Fn2** is the Right Alt position (`MO(2)`). The Right Ctrl position stays as `KC_RCTL`. On the Fn layer the same Right Alt key is now `MO(2)` (Fn + Right Alt enters the Fn2 layer).
+**Fn** is the Right GUI position (`MO(1)`), the Right Alt position is a normal Alt (`KC_RALT`), and the Right Ctrl position stays `KC_RCTL`. **Fn2** is entered with **Fn + Right Alt** (on the Fn layer the Right Alt position is `MO(2)`).
 
 ### 3.1 Fn layer (lighting / media)
 
@@ -86,19 +86,21 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_tl_via_20261227-164500.uf2` from the table below into it
+  `czmao_rush87_tl_via_20261228-103000.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
+- This version changes the default keymap (Right Alt becomes a normal Alt again); if you had remapped keys before, click "Factory reset" to get the new defaults
 
 ## 7. Firmware downloads
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261227-164500.uf2" download>czmao_rush87_tl_via_20261227-164500.uf2</a> | **v1.3 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-27 | 86 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261228-103000.uf2" download>czmao_rush87_tl_via_20261228-103000.uf2</a> | **v1.4 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-28 | 86 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
 **Changelog**
 
+- v1.4 (2026-12-28): the Right Alt key is a normal Alt again; Fn2 is now entered with Fn + Right Alt.
 - v1.3 (2026-12-27): the back light bar no longer turns itself back on after a power cycle when you switched it off; your chosen bar effect is also remembered.
 - v1.2 (2026-12-27): fixed key chatter (one press sending multiple taps) when RGB lighting is on.
 - v1.1 (2026-12-24): fixed the back light bar not turning off; added debug output.
@@ -112,7 +114,7 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 | Layers      | 4 (Base / Fn / Fn2 / spare)                        | 3 (Base / Fn / Fn2)                    |
 | Fn2 layer   | Yes: `EE_CLR` / `QK_BOOT` / `NK_TOGG` / `CZMB_TOGG/NEXT` | Yes: `EE_CLR` / `QK_BOOT` / `NK_TOGG` (no lighting) |
 | F-row       | Standard 12-key                                    | 12 / 13-key overlapping footprints      |
-| Right-bottom| Right GUI = `MO(1)`, Right Alt = `MO(2)`, Right Ctrl = `KC_RCTL` | Key right of RShift = `MO(2)` (PCB "Fn2"), key between RAlt/RCtl = `MO(1)` (PCB "Fn") |
+| Right-bottom| Right GUI = Fn `MO(1)`, Right Alt = normal `KC_RALT` (Fn2 via Fn + Right Alt), Right Ctrl = `KC_RCTL` | Key right of RShift = `MO(2)` (PCB "Fn2"), key between RAlt/RCtl = `MO(1)` (PCB "Fn") |
 | Driver name | Rush87-TL / VID 0x4A17 / PID 0x544C                | Rush87-Weld / VID 0x4A17 / PID 0x4A87   |
 
 Different PCB and case; the firmware is not interchangeable. What the two boards share is the 8 kHz MCU stack (AT32F405 + CherryUF2 bootloader + 1~5 ms adjustable debounce).
