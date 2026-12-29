@@ -85,20 +85,20 @@ Fn2 层未映射的键保持原功能（`_______`），可以盲打常规字符�
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261228-103000.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_tl_via_20261229-153000.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
 - 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
-- 本版调整了默认键位（右 Alt 恢复为普通 Alt）；若你之前自己改过键，需先点「恢复出厂设置」才会吃到新版默认
 
 ## 7.固件下载
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261228-103000.uf2" download>czmao_rush87_tl_via_20261228-103000.uf2</a> | **v1.4 更新固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-28 | 86 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261229-153000.uf2" download>czmao_rush87_tl_via_20261229-153000.uf2</a> | **v1.5 更新固件**：只含应用、保留引导，拖进 UF2 盘即可 | 2026-12-29 | 86 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA 键位定义（键盘名 Rush87-TL），在线驱动不需要 | 2026-12-24 | 6.9 KB |
 
 **更新记录**
 
+- v1.5（2026-12-29）：进一步减少偶尔出现的按键重复（按一下出多下）；修复电脑睡眠唤醒后键盘没反应、要拔插线才能用的问题；电脑睡眠时背部灯带会自动熄灭。
 - v1.4（2026-12-28）：右 Alt 恢复为普通 Alt；Fn2 改为用 `Fn + 右 Alt` 进入。
 - v1.3（2026-12-27）：背部灯带关闭后，断电重启不会再自动打开；切好的灯带效果也会记住。
 - v1.2（2026-12-27）：修复开着 RGB 灯效时按键连击（按一下出多下）。

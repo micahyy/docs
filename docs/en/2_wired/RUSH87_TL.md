@@ -86,20 +86,20 @@ With the official VIA app, download the JSON definition (keyboard name Rush87-TL
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_tl_via_20261228-103000.uf2` from the table below into it
+  `czmao_rush87_tl_via_20261229-153000.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
 - Firmware updates keep your keymap and settings; only "Factory reset" clears them
-- This version changes the default keymap (Right Alt becomes a normal Alt again); if you had remapped keys before, click "Factory reset" to get the new defaults
 
 ## 7. Firmware downloads
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261228-103000.uf2" download>czmao_rush87_tl_via_20261228-103000.uf2</a> | **v1.4 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-28 | 86 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261229-153000.uf2" download>czmao_rush87_tl_via_20261229-153000.uf2</a> | **v1.5 update firmware**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-29 | 86 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_tl.json" download>czmao_rush87_tl.json</a> | VIA keymap definition (keyboard name Rush87-TL); not needed with the online drivers | 2026-12-24 | 6.9 KB |
 
 **Changelog**
 
+- v1.5 (2026-12-29): further reduced occasional key chatter (one press typing multiple taps); fixed the keyboard going dead after the PC wakes from sleep unless you unplug and replug it; the back light bar now turns off automatically while the PC sleeps.
 - v1.4 (2026-12-28): the Right Alt key is a normal Alt again; Fn2 is now entered with Fn + Right Alt.
 - v1.3 (2026-12-27): the back light bar no longer turns itself back on after a power cycle when you switched it off; your chosen bar effect is also remembered.
 - v1.2 (2026-12-27): fixed key chatter (one press sending multiple taps) when RGB lighting is on.
