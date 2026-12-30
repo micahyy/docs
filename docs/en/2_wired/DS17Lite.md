@@ -13,7 +13,7 @@ A 17-key wired numpad (no knob), running our own non-QMK firmware. It is the tri
 | Lighting | RGB switch lights, 17 WS2812 | |
 | Firmware | Custom v2 (non-QMK) | |
 | Remap driver | VIA (cat.micah.vip / via.micah.vip) | driver-free, auto-detected online |
-| N-key rollover | Supported | |
+| Rollover | 6-key rollover | No N-key rollover (NKRO) |
 | Polling rate | ~200 Hz | |
 | Switches | Mechanical / 3-pin / 5-pin | hot-swap sockets |
 | VID / PID | 0x4A17 / 0x4A52 | |
@@ -92,14 +92,26 @@ Click the **“Factory reset”** button on the driver's **System** page to clea
 
 ## 8. Difference from the standard DS17 (R6)
 
-The DS17 family has two versions with different firmware and hardware that **cannot be cross-flashed**:
+The DS17 family has two versions with different firmware and hardware that **cannot be cross-flashed** — don't buy or flash the wrong one:
 
 | Item | DS17Lite (this page) | DS17 standard (R6) |
 | :-- | :-- | :-- |
-| Firmware | Custom v2 (non-QMK) | QMK |
+| Main chip | WCH CH552T | STM32F103 |
+| Firmware | Custom v2 (non-QMK, SDCC) | QMK |
+| Keys / matrix | 17 keys, 5×4 (3 empty) | 17 keys, 5×4 |
+| Matrix scan | COL2ROW, 5 ms software debounce | COL2ROW, QMK matrix scan |
+| Layers | 4 (0–3, layers 2/3 ship empty) | 8 |
+| Polling / scan | ~200 Hz (5 ms per round) | 1000 Hz |
+| Rollover | 6-key rollover (no NKRO) | N-key rollover (NKRO) |
 | Light effects | 5 | 48 |
+| Lighting | 17 WS2812, custom effects | RGB Matrix (QMK) |
+| NumLock indicator | Yes (the NUM key) | Yes |
+| Layer indicator | No | No |
+| USB speed | Full-speed 12 Mbps | Full-speed 12 Mbps |
 | Flashing | CH552 ISP + WCHISPTool | UF2 drag / QMK Toolbox |
-| Layer indicator | None (uses NumLock indicator) | Yes |
-| USB VID / PID | 0x4A17 / 0x4A52 | 0x4A17 / 0x4A19, etc. |
+| Remap driver | cat / via auto-detect (custom def) | Standard VIA |
+| USB VID / PID | 0x4A17 / 0x4A52 | 0x4A17 / 0x4A19 (UF2) |
+
+The main chip, bootloader and lighting engine are entirely different, so **firmware cannot be cross-flashed**. Tell them apart by the model name in the driver: the one with “Lite” is this board.
 
 See the [DS17 manual](/en/2_wired/DS17) for the standard version.
