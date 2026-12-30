@@ -281,6 +281,7 @@ html.dark .vp-doc .czm-matrix .czm-tag.czm-tag-clear {
 .vp-doc .czm-matrix td.czm-product.czm-status-clear { background: rgba(234, 88, 12, 0.08); }
 html.dark .vp-doc .czm-matrix td.czm-product.czm-status-clear { background: rgba(251, 146, 60, 0.10); }
 
+
 /* "已开源"标签：蓝色 */
 .vp-doc .czm-matrix .czm-tag.czm-tag-open {
   color: #2563eb;
@@ -322,6 +323,21 @@ html.dark .vp-doc .czm-matrix td.czm-product.czm-status-none {
   color: #6b7280;
   background: rgba(156, 163, 175, 0.06);
 }
+
+/* “预售”标签：琥珀色，区别于在售主色和清仓橙 */
+.vp-doc .czm-matrix .czm-tag.czm-tag-presale {
+  color: #b45309;
+  background: rgba(217, 119, 6, 0.14);
+}
+
+html.dark .vp-doc .czm-matrix .czm-tag.czm-tag-presale {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.14);
+}
+
+/* 预售格底色：极浅琥珀 */
+.vp-doc .czm-matrix td.czm-product.czm-status-presale { background: rgba(217, 119, 6, 0.07); }
+html.dark .vp-doc .czm-matrix td.czm-product.czm-status-presale { background: rgba(217, 119, 6, 0.10); }
 
 /* 套餐演示表：包含项打勾，绿底深绿字醒目 */
 .vp-doc .czm-matrix tr.czm-spec td.czm-check {

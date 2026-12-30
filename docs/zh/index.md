@@ -196,7 +196,7 @@
       <td rowspan="2" class="czm-axis">80%</td>
       <td class="czm-layout">TKL</td>
       <td class="czm-na">IO数量限制<br>不开发</td>
-      <td class="czm-empty">—</td>
+      <td class="czm-product czm-status-presale">DS87 焊接版（CHERRY MX 8.0 专用）<br><a class="czm-pill czm-pill-buy czm-pill-mall" href="https://shop.micah.vip/#/kit/KIT-DS87-CHERRY80" target="_blank" rel="noopener">商城</a><br><span class="czm-tag czm-tag-presale">预售</span></td>
       <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
