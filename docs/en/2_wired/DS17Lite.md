@@ -109,7 +109,6 @@ The DS17 family has two versions with different firmware and hardware that **can
 | Layer indicator | No | No |
 | USB speed | Full-speed 12 Mbps | Full-speed 12 Mbps |
 | Flashing | CH552 ISP + WCHISPTool | UF2 drag / QMK Toolbox |
-| Remap driver | cat / via auto-detect (custom def) | Standard VIA |
 | USB VID / PID | 0x4A17 / 0x4A52 | 0x4A17 / 0x4A19 (UF2) |
 
 The main chip, bootloader and lighting engine are entirely different, so **firmware cannot be cross-flashed**. Tell them apart by the model name in the driver: the one with “Lite” is this board.
