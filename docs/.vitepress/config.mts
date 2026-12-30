@@ -203,7 +203,8 @@ const config: any = {
               { text: 'DS34 v2（b23）',     link: '/zh/1_PCB/b23_ds34_v2' },
               { text: 'G80-3000',    link: '/zh/1_PCB/g80_3000' },
               { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' },
-              { text: 'G613-108', link: '/zh/1_PCB/G613-108' }
+              { text: 'G613-108', link: '/zh/1_PCB/G613-108' },
+              { text: 'W200 改装 G613', link: '/zh/1_PCB/W200' }
             ]
           },
           {
@@ -357,7 +358,9 @@ const config: any = {
               { text: 'DS21 4-Knob (b70)', link: '/en/1_PCB/b70_ds21_encoder' },
               { text: 'DS34 v2 (b23)', link: '/en/1_PCB/b23_ds34_v2' },
               { text: 'G80-3000', link: '/en/1_PCB/g80_3000' },
-              { text: 'Ow_vento 8K', link: '/en/1_PCB/Ow_vento_8K' }
+              { text: 'Ow_vento 8K', link: '/en/1_PCB/Ow_vento_8K' },
+              { text: 'G613-108', link: '/en/1_PCB/G613-108' },
+              { text: 'W200 G613 Conversion', link: '/en/1_PCB/W200' }
             ]
           },
           {
