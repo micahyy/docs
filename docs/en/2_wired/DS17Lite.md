@@ -96,7 +96,7 @@ The DS17 family has two versions with different firmware and hardware that **can
 
 | Item | DS17Lite (this page) | DS17 standard (R6) |
 | :-- | :-- | :-- |
-| Main chip | WCH CH552T | STM32F103 |
+| Main chip | WCH CH552T | APM32FC03 |
 | Firmware | Custom v2 (non-QMK, SDCC) | QMK |
 | Keys / matrix | 17 keys, 5×4 (3 empty) | 17 keys, 5×4 |
 | Matrix scan | COL2ROW, 5 ms software debounce | COL2ROW, QMK matrix scan |
