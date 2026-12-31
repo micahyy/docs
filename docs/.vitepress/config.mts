@@ -185,27 +185,54 @@ const config: any = {
             ]
           },
           {
-            text: '有线单模',
+            text: 'DS Lite 系列（WCH CH552）',
+            collapsed: false,
+            items: [
+              { text: 'DS17Lite', link: '/zh/2_wired/DS17Lite' },
+              { text: 'DS21Lite', link: '/zh/2_wired/ds21' }
+            ]
+          },
+          {
+            text: 'DS 系列（QMK 原生）',
             collapsed: false,
             items: [
               { text: 'DS17',     link: '/zh/2_wired/DS17' },
               { text: 'DS17 梦幻西游游戏版', link: '/zh/2_wired/DS17_game' },
-              { text: 'DS17Lite', link: '/zh/2_wired/DS17Lite' },
-              { text: 'DS21Lite', link: '/zh/2_wired/ds21' },
               { text: 'DS22',     link: '/zh/2_wired/DS22' },
               { text: 'DS87',     link: '/zh/2_wired/DS87' },
-              { text: 'left64（65%）', link: '/zh/2_wired/left64' },
               { text: 'Gamer', link: '/zh/2_wired/gamer' },
-              { text: 'Rush60(8K回报率)',     link: '/zh/2_wired/gh60_8K' },
-              { text: 'Rush68(8K回报率)',     link: '/zh/2_wired/RUSH68' },
-              { text: 'Rush87-Weld(8K回报率)', link: '/zh/2_wired/RUSH87_Weld' },
-              { text: 'Rush87-TL(8K回报率/灯光板)', link: '/zh/2_wired/RUSH87_TL' },
+              { text: 'left64（65%）', link: '/zh/2_wired/left64' },
               { text: 'DS21 四旋钮（b70）', link: '/zh/1_PCB/b70_ds21_encoder' },
               { text: 'DS34 v2（b23）',     link: '/zh/1_PCB/b23_ds34_v2' },
               { text: 'G80-3000',    link: '/zh/1_PCB/g80_3000' },
+              { text: 'Swagkeys EAVE',               link: '/zh/5_Swagkeys/Eave' },
+              { text: 'Swagkeys Transition Lite 87', link: '/zh/5_Swagkeys/TransitionLite87' }
+            ]
+          },
+          {
+            text: 'RUSH 系列（8K 有线）',
+            collapsed: false,
+            items: [
+              { text: 'Rush60(8K回报率)', link: '/zh/2_wired/gh60_8K' },
+              { text: 'Rush68(8K回报率)', link: '/zh/2_wired/RUSH68' },
               { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' },
               { text: 'G613-108', link: '/zh/1_PCB/G613-108' },
               { text: 'W200 改装 G613', link: '/zh/1_PCB/W200' }
+            ]
+          },
+          {
+            text: 'Ripple 系列（三模·默认1K）',
+            collapsed: false,
+            items: [
+              { text: 'DC22（开发中）',   link: '/zh/4_Tri-mode/4.2_dc22' }
+            ]
+          },
+          {
+            text: 'Ripple Rush（8K 三模）',
+            collapsed: false,
+            items: [
+              { text: 'Rush87-Weld(8K回报率)', link: '/zh/2_wired/RUSH87_Weld' },
+              { text: 'Rush87-TL(8K回报率/灯光板)', link: '/zh/2_wired/RUSH87_TL' }
             ]
           },
           {
@@ -217,26 +244,11 @@ const config: any = {
             ]
           },
           {
-            text: 'DZ 系列无线蓝牙',
+            text: 'DZ 系列（ZMK 开源）',
             collapsed: false,
             items: [
               { text: 'DZ17', link: '/zh/3_DZ/DZ17' },
               { text: 'DZ87', link: '/zh/3_DZ/DZ87' }
-            ]
-          },
-          {
-            text: 'WCH三模',
-            collapsed: false,
-            items: [
-              { text: 'DC22（开发中）',   link: '/zh/4_Tri-mode/4.2_dc22' }
-            ]
-          },
-          {
-            text: 'Swagkeys',
-            collapsed: false,
-            items: [
-              { text: 'EAVE',                link: '/zh/5_Swagkeys/Eave' },
-              { text: 'Transition Lite 87',  link: '/zh/5_Swagkeys/TransitionLite87' }
             ]
           },
           {
