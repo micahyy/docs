@@ -25,18 +25,7 @@
   </thead>
   <tbody>
     <tr class="czm-spec">
-      <td rowspan="6" class="czm-axis czm-axis-spec">方案参数</td>
-      <td>芯片</td>
-      <td>CH552T</td>
-      <td>APM32F103CBT6</td>
-      <td>APM32F103CBT6</td>
-      <td>AT32F405RCT7-7</td>
-      <td>CH582M</td>
-      <td>CH585M</td>
-      <td>CH585M</td>
-      <td>NRF52840</td>
-    </tr>
-    <tr class="czm-spec">
+      <td rowspan="5" class="czm-axis czm-axis-spec">方案参数</td>
       <td>定位</td>
       <td>极致性价比</td>
       <td>满血QMK</td>
