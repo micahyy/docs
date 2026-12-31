@@ -215,6 +215,8 @@ const config: any = {
             items: [
               { text: 'Rush60(8K回报率)', link: '/zh/2_wired/gh60_8K' },
               { text: 'Rush68(8K回报率)', link: '/zh/2_wired/RUSH68' },
+              { text: 'Rush87-Weld(8K回报率)', link: '/zh/2_wired/RUSH87_Weld' },
+              { text: 'Rush87-TL(8K回报率/灯光板)', link: '/zh/2_wired/RUSH87_TL' },
               { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' }
             ]
           },
@@ -223,14 +225,6 @@ const config: any = {
             collapsed: false,
             items: [
               { text: 'DC22',   link: '/zh/4_Tri-mode/4.2_dc22' }
-            ]
-          },
-          {
-            text: 'Ripple Rush（8K 三模）',
-            collapsed: false,
-            items: [
-              { text: 'Rush87-Weld(8K回报率)', link: '/zh/2_wired/RUSH87_Weld' },
-              { text: 'Rush87-TL(8K回报率/灯光板)', link: '/zh/2_wired/RUSH87_TL' }
             ]
           },
           {

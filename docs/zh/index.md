@@ -122,7 +122,7 @@
       <td class="czm-product czm-status-none">无计划</td>
       <td class="czm-product czm-status-todo">RUSH_Gamer<br><span class="czm-tag">待开发</span></td>
       <td class="czm-empty">—</td>
-      <td class="czm-product">Gamer</td>
+      <td class="czm-empty">—</td>
       <td class="czm-product czm-status-dev">HE_Gamer<br><span class="czm-tag czm-tag-wip">开发中</span></td>
       <td class="czm-empty">—</td>
     </tr>
@@ -187,9 +187,9 @@
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product czm-status-presale">DS87 焊接版（CHERRY MX 8.0 专用）<br><a class="czm-pill" href="/zh/2_wired/DS87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-mall" href="https://shop.micah.vip/#/kit/KIT-DS87-CHERRY80" target="_blank" rel="noopener">商城</a><br><span class="czm-tag czm-tag-presale">预售</span></td>
       <td class="czm-product czm-status-none">无计划</td>
-      <td class="czm-empty">—</td>
-      <td class="czm-empty">—</td>
       <td class="czm-product czm-status-sale">RUSH87-焊接多配列<br><a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&id=1110007300969" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
+      <td class="czm-empty">—</td>
+      <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
     </tr>
@@ -198,9 +198,9 @@
       <td class="czm-na">IO数量限制<br>不开发</td>
       <td class="czm-product czm-status-off">SW Transition Lite 87<br><a class="czm-pill" href="/zh/5_Swagkeys/TransitionLite87">说明书</a><br><span class="czm-tag czm-tag-off">停售</span></td>
       <td class="czm-product czm-status-sale">EC87_TL<br><a class="czm-pill" href="/zh/7_EC/EC87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-mall" href="https://shop.micah.vip/#/kit/EC87-KIT" target="_blank" rel="noopener">商城</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=1092120748142" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
-      <td class="czm-empty">—</td>
-      <td class="czm-empty">—</td>
       <td class="czm-product czm-status-dev">RUSH87-TL<br><span class="czm-tag czm-tag-dev">开发中</span></td>
+      <td class="czm-empty">—</td>
+      <td class="czm-empty">—</td>
       <td class="czm-empty">—</td>
       <td class="czm-product czm-status-sale">DZ87-TL<br><a class="czm-pill" href="/zh/3_DZ/DZ87">说明书</a> <a class="czm-pill czm-pill-buy czm-pill-taobao" href="https://item.taobao.com/item.htm?ft=t&amp;id=962342017714" target="_blank" rel="noopener">淘宝</a><br><span class="czm-tag czm-tag-sale">在售</span></td>
     </tr>
