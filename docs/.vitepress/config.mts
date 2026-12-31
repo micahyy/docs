@@ -215,9 +215,7 @@ const config: any = {
             items: [
               { text: 'Rush60(8K回报率)', link: '/zh/2_wired/gh60_8K' },
               { text: 'Rush68(8K回报率)', link: '/zh/2_wired/RUSH68' },
-              { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' },
-              { text: 'G613-108', link: '/zh/1_PCB/G613-108' },
-              { text: 'W200 改装 G613', link: '/zh/1_PCB/W200' }
+              { text: 'Ow_vento 8K', link: '/zh/1_PCB/Ow_vento_8K' }
             ]
           },
           {
@@ -249,6 +247,14 @@ const config: any = {
             items: [
               { text: 'DZ17', link: '/zh/3_DZ/DZ17' },
               { text: 'DZ87', link: '/zh/3_DZ/DZ87' }
+            ]
+          },
+          {
+            text: 'G613 改装系列（停产·清库存）',
+            collapsed: false,
+            items: [
+              { text: 'G613-108', link: '/zh/1_PCB/G613-108' },
+              { text: 'W200 改装 G613', link: '/zh/1_PCB/W200' }
             ]
           },
           {
