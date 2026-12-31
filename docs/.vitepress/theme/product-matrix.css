@@ -68,6 +68,20 @@
   border-bottom: 2px solid var(--vp-c-brand-1);
 }
 
+/* 系列表头第二行小字（系列定位说明） */
+.vp-doc .czm-matrix thead th .czm-th-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--vp-c-text-3);
+}
+
+html.dark .vp-doc .czm-matrix thead th .czm-th-sub {
+  color: var(--vp-c-text-3);
+}
+
 /* 配列列（第一列，rowspan 分组）：整列加深，一眼看出分组边界 */
 .vp-doc .czm-matrix td.czm-axis {
   font-size: 14px;
@@ -184,6 +198,9 @@ html.dark .vp-doc .czm-matrix .czm-tag.czm-tag-wip {
   .vp-doc .czm-matrix th,
   .vp-doc .czm-matrix td {
     padding: 7px 9px;
+  }
+  .vp-doc .czm-matrix thead th .czm-th-sub {
+    font-size: 9px;
   }
 }
 

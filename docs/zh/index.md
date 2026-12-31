@@ -13,14 +13,14 @@
     <tr>
       <th>配列</th>
       <th>布局</th>
-      <th>方案一</th>
-      <th>方案二</th>
-      <th>方案三</th>
-      <th>方案四</th>
-      <th>方案五</th>
-      <th>方案六</th>
-      <th>方案七</th>
-      <th>方案八</th>
+      <th>DS Lite<br><span class="czm-th-sub">WCH CH552</span></th>
+      <th>DS<br><span class="czm-th-sub">QMK 原生</span></th>
+      <th>EC<br><span class="czm-th-sub">静电容</span></th>
+      <th>RUSH<br><span class="czm-th-sub">8K 有线</span></th>
+      <th>Ripple<br><span class="czm-th-sub">三模 · 默认1K</span></th>
+      <th>Ripple Rush<br><span class="czm-th-sub">8K 三模</span></th>
+      <th>HE<br><span class="czm-th-sub">磁轴</span></th>
+      <th>DZ<br><span class="czm-th-sub">ZMK 开源</span></th>
     </tr>
   </thead>
   <tbody>
