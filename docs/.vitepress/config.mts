@@ -181,7 +181,8 @@ const config: any = {
             text: '键圈资源库',
             collapsed: false,
             items: [
-              { text: '资源总览（按品牌）', link: '/zh/9_kebcircle/' }
+              { text: '资源总览（按品牌）', link: '/zh/9_kebcircle/' },
+              { text: '工艺与市场报告', link: '/zh/9_kebcircle/market_report' }
             ]
           },
           {
