@@ -222,7 +222,7 @@ const config: any = {
             text: 'Ripple 系列（三模·默认1K）',
             collapsed: false,
             items: [
-              { text: 'DC22（开发中）',   link: '/zh/4_Tri-mode/4.2_dc22' }
+              { text: 'DC22',   link: '/zh/4_Tri-mode/4.2_dc22' }
             ]
           },
           {
@@ -403,7 +403,7 @@ const config: any = {
             text: 'WCH Tri-mode',
             collapsed: false,
             items: [
-              { text: 'DC22 (work in progress)', link: '/en/4_Tri-mode/4.2_dc22' }
+              { text: 'DC22', link: '/en/4_Tri-mode/4.2_dc22' }
             ]
           },
           {
