@@ -76,18 +76,23 @@ Fn 有两颗：右 Shift 右侧那颗标注“Fn2”，以及右下 R Alt 与 R 
 
 ## 6.刷写与升级
 
-- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_20261224-094643.uf2` 直接拖进去
+- 数据线插入时按住左上角 `Esc` 键 → 出现 UF2 可移动磁盘，把下表 `czmao_rush87_weld_via_20270101-095800.uf2` 直接拖进去
 - 或驱动「系统功能」页点「进入 Bootloader」，效果相同
-- 升级不会清除已保存的改键和配置；「恢复出厂设置」才会清空
+- 刷 2027-01-01 这版前，先在驱动里把自定义键位导出备份：这一版升级会把键位重置一次，之后再升级就不会了
 
 ## 7.固件下载
 
 | 文件 | 用途 | 日期 | 大小 |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261224-094643.uf2" download>czmao_rush87_weld_via_20261224-094643.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2026-12-24 | 54 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20270101-095800.uf2" download>czmao_rush87_weld_via_20270101-095800.uf2</a> | **日常升级**：只更新应用、保留引导，拖进 UF2 盘即可 | 2027-01-01 | 53 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA 键位定义（键盘名 Rush87-Weld），在线驱动不需要 | 2026-12-22 | 8.2 KB |
 
-旧版 `czmao_rush87_weld_via_20261222-201356.uf2`（2026-12-22）已下架；已刷旧版的用户直接升级到上表新版即可，键位与配置不会丢。
+旧版 `czmao_rush87_weld_via_20261224-094643.uf2`（2026-12-24）与更早的 `..._20261222-201356.uf2` 已下架。
+
+### 更新记录
+
+- 2027-01-01：修复快速连按偶尔多出一下的问题；修复电脑睡眠唤醒后键盘要拔插才恢复的问题。注意：刷这版会把自定义键位重置一次，请先导出备份。
+- 2026-12-24：新增 Fn2 层，常用快捷键按 87 键通用定稿。
 
 ## 8.适配外壳
 

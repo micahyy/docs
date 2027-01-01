@@ -59,6 +59,7 @@ jobs:
               "$TARGET/downloads/firmware/RUSH87Weld/ba_czmao_rush87_weld_combined_261217.hex" \
               "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_boot_261217.hex" \
               "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261222-201356.uf2" \
+              "$TARGET/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261224-094643.uf2" \
               "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-215020.uf2" \
               "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-201356.uf2" \
               "$TARGET/downloads/firmware/RUSH87TL/czmao_rush87_tl_via_20261222-213540.uf2" \

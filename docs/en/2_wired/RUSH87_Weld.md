@@ -83,19 +83,27 @@ follow the VIA guide:
 ## 6. Flashing
 
 - Hold the top-left `Esc` key while plugging in USB - a UF2 drive appears, drop
-  `czmao_rush87_weld_via_20261224-094643.uf2` from the table below into it
+  `czmao_rush87_weld_via_20270101-095800.uf2` from the table below into it
 - Or click "Enter Bootloader" on the driver "Features" page, same result
-- Firmware updates keep your keymap and settings; only "Factory reset" clears them
+- Before flashing the 2027-01-01 build, export your custom keymap from the driver as a
+  backup: this particular update resets saved keymaps once; later updates will not
 
 ## 7. Firmware downloads
 
 | File | Purpose | Date | Size |
 | :-- | :-- | :-- | :-- |
-| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20261224-094643.uf2" download>czmao_rush87_weld_via_20261224-094643.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2026-12-24 | 54 KB |
+| <a href="https://docs.micah.vip/downloads/firmware/RUSH87Weld/czmao_rush87_weld_via_20270101-095800.uf2" download>czmao_rush87_weld_via_20270101-095800.uf2</a> | **Regular upgrade**: application only, bootloader kept; drop it into the UF2 drive | 2027-01-01 | 53 KB |
 | <a href="https://docs.micah.vip/downloads/definitions/czmao_rush87_weld.json" download>czmao_rush87_weld.json</a> | VIA keymap definition (keyboard name Rush87-Weld); not needed with the online drivers | 2026-12-22 | 8.2 KB |
 
-The previous `czmao_rush87_weld_via_20261222-201356.uf2` (2026-12-22) has been withdrawn; upgrading from it
-keeps your keymap and settings.
+The previous `czmao_rush87_weld_via_20261224-094643.uf2` (2026-12-24) and the older
+`..._20261222-201356.uf2` have been withdrawn.
+
+### Changelog
+
+- 2027-01-01: fixed occasional double keypresses when typing fast; fixed the keyboard needing
+  to be unplug/replug after the PC wakes from sleep. Note: this update resets custom keymaps
+  once - export a backup before flashing.
+- 2026-12-24: added the Fn2 layer; shortcuts finalized for 87-key layout.
 
 ## 8. Compatible case
 
